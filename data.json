@@ -1,7 +1,7 @@
 {
  "site": "搞钱项目库",
  "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
- "exportedAt": "2026-11-27T10:44:48+08:00",
+ "exportedAt": "2026-11-29T10:45:13+08:00",
  "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
  "categories": [
   {
@@ -236,6 +236,13 @@
    "date": "2026-11-27",
    "projectCount": 13,
    "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 12,
+   "date": "2026-11-29",
+   "projectCount": 6,
+   "warningCount": 0,
    "status": "done"
   }
  ],
@@ -3357,7 +3364,7 @@
    "matchReason": "可复用DOIN小游戏门户分发经验、小游戏开发底座、AI自动化流水线与付费/免费模型生产能力。",
    "categoryId": 5,
    "issueDate": "2026-11-27",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "Inven Global（专访报道，源头为开发者 X 发帖与 Steam 数据）",
     "grade": "B",
@@ -3626,6 +3633,138 @@
     "name": "AISIDE WEEKLY 第 33 期（2026-11-09—11-15），转述 Reddit 案例 @lazarbetterrun",
     "grade": "C",
     "url": "https://aiside.day/zh/weekly/week-2026-11-09"
+   }
+  },
+  {
+   "id": 155,
+   "boardId": 193,
+   "title": "给单一买家开发小型AI产品（B2B微SaaS）",
+   "what": "针对细分B2B买家痛点，开发单一功能的小型AI工具/SaaS产品，通过订阅制收费。",
+   "moneyLogic": "B2B客户为解决具体业务问题付费订阅，中位数月费190美元，头部可达3000美元+/月；买家为企业或专业人士，付费意愿强于C端。",
+   "incomeEvidence": "TrustMRR支付核实数据（2026-11-19，13700+家公司）：付费AI产品中位数MRR 190美元，24.5%≥1000美元，5.4%≥10000美元，12.4%≈3000美元；B2B中位数216美元，B2C 133美元；SEO/营销工具中位数371美元，代码构建器110美元。",
+   "cost": "约0-5000元，含域名、服务器、AI API调用额度、基础开发工具订阅；若复用现有代码库与自动化流水线可压缩至百元级。",
+   "timeCost": "每周10-20小时，持续6-12周完成MVP并上线；后期维护每周3-5小时。",
+   "risks": "中位数收入极低，多数产品无法盈利；获客与分发是核心瓶颈，而非技术实现；单一买家依赖度高，流失风险大；市场竞争加剧导致定价下行。",
+   "firstStep": "从现有内容站用户画像中挑选3个高频痛点，用AI在48小时内生成原型Demo并发帖测试付费意愿。",
+   "matchScore": 85,
+   "matchReason": "拥有中文内容站与DOIN小游戏门户可作分发渠道，具备开发经验与AI自动化流水线可复用，极大降低技术与获客成本。",
+   "categoryId": 4,
+   "issueDate": "2026-11-29",
+   "featured": true,
+   "source": {
+    "name": "BigIdeasDB / TrustMRR",
+    "grade": "B",
+    "url": "https://bigideasdb.com/ai-side-hustles"
+   }
+  },
+  {
+   "id": 156,
+   "boardId": 190,
+   "title": "Open Code Review 代码评审外包服务",
+   "what": "基于阿里开源工具Open Code Review，以确定性流水线+LLM Agent对客户代码库逐行评审，输出评审报告作为付费交付件。",
+   "moneyLogic": "向企业客户收取代码评审服务费，客户因合规、质量把关或缺乏人力付费；委托模式下复用客户自有模型，服务商仅收人工复核与交付成本。",
+   "incomeEvidence": "",
+   "cost": "约0-5000元，含服务器/CI运行成本、人工复核工时、合同法务模板；无需额外购买模型API（委托模式）。",
+   "timeCost": "每单评审2-8小时（含跑流水线、人工复核、出报告），周均视单量而定。",
+   "risks": "评审质量需人工复核背书，若漏判致线上故障承担连带责任；客户代码保密与责任边界需合同严格约定；工具本身开源免费，护城河仅在人工复核SOP与交付标准化。",
+   "firstStep": "今天用 npx @alibaba-group/open-code-review 对自有或开源项目跑一次全量评审，产出样板报告并计时。",
+   "matchScore": 78,
+   "matchReason": "拥有中文内容站与开发经验，可复用技术评测/教程流量获客，且熟悉AI工具链能快速搭建标准化评审流水线。",
+   "categoryId": 23,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "Shadow Agent AI / 阿里开源",
+    "grade": "B",
+    "url": "https://shadowagent.ai/labs/"
+   }
+  },
+  {
+   "id": 157,
+   "boardId": 191,
+   "title": "TikTok UGC 创作者变现（无需粉丝量，按内容收费）",
+   "what": "为品牌制作 UGC 视频供其自投放，单条 500-3000 美元，常含月度合作；或通过品牌合作、TikTok Shop 分佣、Creator Fund 多渠道变现。",
+   "moneyLogic": "品牌付费购买 UGC 视频用于广告投放（按内容质量付费）；品牌方按粉丝量支付合作费；TikTok Shop 带货分佣；平台 Creator Fund 按播放量补贴。",
+   "incomeEvidence": "UGC 单条 500-3000 美元（简单演示约 500 美元，多场景 testimonial 1500-2500 美元）；品牌合作约 100 美元/万粉/条，100 万粉以上单条 1-2.5 万美元；TikTok Shop 分佣 3%-8%；Creator Fund 千次播放 0.02-0.04 美元（HookMafia 2026 行业指南口径，非单一核实案例）",
+   "cost": "启动成本约 0-2000 元：主要为样片制作成本（手机拍摄+剪辑软件）、作品集准备、平台注册时间；无需购买流量或设备投入。",
+   "timeCost": "前期准备作品集约 1-2 周；持续产出每条视频 2-6 小时（含沟通、拍摄、剪辑、修改）；月度合作需稳定产能。",
+   "risks": "平台算法变动导致流量不稳；品牌方支付周期长（常 30-60 天账期）；UGC 竞争加剧单价下行；需持续产出高质量内容且面临修改返工风险；Creator Fund 收入极低不可依赖。",
+   "firstStep": "今天用手机拍1条15-30秒UGC样片（开箱口播），剪辑成作品集第一条。",
+   "matchScore": 75,
+   "matchReason": "拥有中文内容站与小游戏门户，可复用内容生产流水线与 AI 剪辑工具批量产出样片；开发经验可搭建自动化投稿/交付系统；缺口在于短视频实拍演示能力与海外品牌沟通经验。",
+   "categoryId": 34,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "HookMafia",
+    "grade": "B",
+    "url": "https://www.hookmafia.io/blog/how-to-make-money-on-tiktok-in-2026-real-creator-income-data"
+   }
+  },
+  {
+   "id": 158,
+   "boardId": 189,
+   "title": "无人脸AI频道收入参考",
+   "what": "用vidIQ、ElevenLabs、CapCut等AI工具制作并运营无人脸长视频频道",
+   "moneyLogic": "靠YouTube广告分成赚钱；原文未披露具体分成口径，收入数字均为创作者自报。",
+   "incomeEvidence": "E'Calm自报2026年10月月入65000美元；Romayroh自报2026年10月63天收入20000美元、2026年7月月入10000美元；Chris Barrera自报2026年9月30天收入7981美元；Joe Sappy自报2026年6月一个月17700美元；单个视频最低47.20美元，最高月入65000美元；数字均为创作者自报，未按播放量推算",
+   "cost": "原文未披露启动成本，涉及vidIQ、ElevenLabs、CapCut等AI工具",
+   "timeCost": "原文未披露具体工时；需持续选题、脚本、制作与发布",
+   "risks": "YouTube对批量模板化、无真实价值内容有限流与取消变现政策；多数频道从未达到变现门槛",
+   "firstStep": "先在vidIQ或CapCut中制作一条无人脸AI测试视频并上传YouTube观察流量",
+   "matchScore": 70,
+   "matchReason": "可复用AI工具与自动化流水线及内容站运营经验，但需面对YouTube平台政策与无人脸视频制作缺口",
+   "categoryId": 13,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "Starbelo",
+    "grade": "C",
+    "url": "https://starbelo.com/guides/how-much-do-faceless-ai-channels-make/"
+   }
+  },
+  {
+   "id": 159,
+   "boardId": 192,
+   "title": "Saparo AI购物助手",
+   "what": "将商品链接或购物需求转为购买方案，对比优惠券、返现、信用卡奖励、礼品卡折扣、运费税费，逐层展示可叠加省钱方案，用户确认后下单",
+   "moneyLogic": "购物返佣/CPS分成与增值订阅；商家或联盟平台付佣金，用户或付费订阅增值功能",
+   "incomeEvidence": "",
+   "cost": "启动成本约几万元，包含网页版开发、Chrome扩展开发、商家/联盟数据接入、基础服务器费用",
+   "timeCost": "每周投入20-30小时（开发维护、商家对接、用户运营）",
+   "risks": "目前聚焦美国商店覆盖范围有限；夹在用户与结账之间信任与合规要求高；Beta阶段用户留存未验证；变现模型未跑通",
+   "firstStep": "今天注册Product Hunt体验Saparo Beta，抓取其前3层省钱逻辑（优惠券→返现→信用卡奖励）做竞品拆解文档",
+   "matchScore": 65,
+   "matchReason": "可复用内容站SEO与分发能力切入导购赛道，但缺电商联盟/CPS与跨境合规经验需从零补课",
+   "categoryId": 20,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "OpenAI Master / Product Hunt",
+    "grade": "B",
+    "url": "https://openaimaster.ai/7-new-ai-tools-week-47-november-2026/"
+   }
+  },
+  {
+   "id": 160,
+   "boardId": 188,
+   "title": "Fleeep免费AI笔记灵感应用",
+   "what": "面向设计师/创作者的免费笔记应用，提供截图、语音转写、链接保存、配色板、稍后读等功能，支持多端离线使用",
+   "moneyLogic": "目前完全免费无收入，计划先获客后推付费档或团队版变现，目标用户为设计师、作者、视频创作者与小团队",
+   "incomeEvidence": "",
+   "cost": "开发成本极低，单人开发约3个月，主要为时间投入，采用本地优先架构无服务器费用",
+   "timeCost": "单人全职开发约3个月（2026.8-11），上线后需持续维护迭代",
+   "risks": "上线仅数日无独立评测，无公开路线图和付费计划，功能缺失会议转录/长文AI写作，变现不确定性高，单人开发可持续性存疑",
+   "firstStep": "注册Fleeep体验核心功能，分析其语音转写与离线架构，评估是否可复刻或接入现有内容站作为导流工具",
+   "matchScore": 65,
+   "matchReason": "可复用内容站分发渠道与AI自动化流水线推广获客，但笔记工具赛道红海且变现路径未跑通",
+   "categoryId": 2,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "PickMyApp / Product Hunt",
+    "grade": "B",
+    "url": "https://pickmyapp.github.io/blog/fleeep-explained-free-ai-notes-app-2026/"
    }
   }
  ],

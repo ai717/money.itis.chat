@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-11-27T10:44:48+08:00",
+ "exportedAt": "2026-11-29T10:45:13+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -236,6 +236,13 @@
    "date": "2026-11-27",
    "projectCount": 13,
    "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 12,
+   "date": "2026-11-29",
+   "projectCount": 6,
+   "warningCount": 0,
    "status": "done"
   }
  ],
@@ -3357,7 +3364,7 @@
    "matchReason": "Can reuse DOIN mini-game portal distribution experience, the mini-game development base, AI automation pipelines, and paid/free model production capacity.",
    "categoryId": 5,
    "issueDate": "2026-11-27",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "Inven Global (interview report; original source: developer's X posts and Steam data)",
     "grade": "B",
@@ -3626,6 +3633,138 @@
     "name": "AISIDE WEEKLY Issue 33 (2026-11-09–11-15), retelling Reddit case @lazarbetterrun",
     "grade": "C",
     "url": "https://aiside.day/zh/weekly/week-2026-11-09"
+   }
+  },
+  {
+   "id": 155,
+   "boardId": 193,
+   "title": "Build Small AI Products for a Single Buyer (B2B Micro-SaaS)",
+   "what": "Build a single-feature AI tool/SaaS product targeting a niche B2B buyer's pain point, and charge for it via subscription.",
+   "moneyLogic": "B2B customers pay a subscription to solve a specific business problem; the median monthly fee is $190, with top products reaching $3,000+/month; buyers are businesses or professionals, whose willingness to pay is stronger than consumers'.",
+   "incomeEvidence": "TrustMRR payment-verified data (2026-11-19, 13,700+ companies): the median MRR of paid AI products is $190; 24.5% are ≥$1,000, 5.4% ≥$10,000, 12.4% ≈$3,000; the B2B median is $216, B2C $133; SEO/marketing tools median $371, code builders $110.",
+   "cost": "Around ¥0–5,000, covering domain, servers, AI API credits, and basic dev-tool subscriptions; reusing an existing codebase and automation pipeline can compress this to the hundreds of yuan.",
+   "timeCost": "10–20 hours per week for 6–12 weeks to build and launch an MVP; 3–5 hours per week for maintenance afterwards.",
+   "risks": "Median revenue is extremely low and most products never turn a profit; customer acquisition and distribution are the core bottleneck, not technical implementation; high dependence on a single buyer means high churn risk; intensifying competition pushes pricing down.",
+   "firstStep": "Pick 3 high-frequency pain points from your existing content site's user profile, use AI to generate a prototype demo within 48 hours, and post it to test willingness to pay.",
+   "matchScore": 85,
+   "matchReason": "Owns a Chinese content site and the DOIN mini-game portal as distribution channels, has development experience and a reusable AI automation pipeline, which greatly lowers technical and customer-acquisition costs.",
+   "categoryId": 4,
+   "issueDate": "2026-11-29",
+   "featured": true,
+   "source": {
+    "name": "BigIdeasDB / TrustMRR",
+    "grade": "B",
+    "url": "https://bigideasdb.com/ai-side-hustles"
+   }
+  },
+  {
+   "id": 156,
+   "boardId": 190,
+   "title": "Open Code Review Code-Review Outsourcing Service",
+   "what": "Use Alibaba's open-source Open Code Review tool to review client codebases line by line with a deterministic pipeline plus LLM agents, and deliver the review report as a paid deliverable.",
+   "moneyLogic": "Charge enterprise clients a code-review service fee; clients pay for compliance, quality assurance, or lack of in-house staff; under the delegated model the client's own models are reused, and the provider only charges for manual review and delivery.",
+   "incomeEvidence": "",
+   "cost": "Around ¥0–5,000, covering server/CI running costs, manual review hours, and contract/legal templates; no extra model API purchases needed (delegated model).",
+   "timeCost": "2–8 hours per review (running the pipeline, manual review, writing the report); weekly hours depend on order volume.",
+   "risks": "Review quality must be backed by manual review; a missed defect that causes a production incident carries joint liability; client code confidentiality and liability boundaries must be strictly defined in contracts; the tool itself is open-source and free, so the moat is only the manual-review SOP and standardized delivery.",
+   "firstStep": "Run a full review with npx @alibaba-group/open-code-review on your own or an open-source project today, produce a sample report, and time it.",
+   "matchScore": 78,
+   "matchReason": "Owns a Chinese content site and development experience, can reuse tech-review/tutorial traffic for customer acquisition, and is familiar with the AI toolchain to quickly build a standardized review pipeline.",
+   "categoryId": 23,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "Shadow Agent AI / Alibaba Open Source",
+    "grade": "B",
+    "url": "https://shadowagent.ai/labs/"
+   }
+  },
+  {
+   "id": 157,
+   "boardId": 191,
+   "title": "TikTok UGC Creator Monetization (No Follower Count Needed, Paid per Video)",
+   "what": "Produce UGC videos for brands to run as their own ads, typically $500–$3,000 per video, often with monthly retainers; or monetize through brand partnerships, TikTok Shop commissions, and the Creator Fund.",
+   "moneyLogic": "Brands pay for UGC videos to use in ad placements (paid by content quality); brands pay partnership fees based on follower count; TikTok Shop affiliate commissions; the platform's Creator Fund pays per view.",
+   "incomeEvidence": "UGC videos pay $500–$3,000 each (simple demos around $500, multi-scene testimonials $1,500–$2,500); brand partnerships pay about $100 per 10,000 followers per video, $10,000–$25,000 per video above 1,000,000 followers; TikTok Shop commissions are 3%–8%; Creator Fund pays $0.02–$0.04 per 1,000 views (HookMafia 2026 industry guide figures, not a single verified case).",
+   "cost": "Startup cost around ¥0–2,000: mainly sample-video production (phone filming + editing software), portfolio preparation, and platform registration time; no paid traffic or equipment investment needed.",
+   "timeCost": "About 1–2 weeks to prepare a portfolio; each video takes 2–6 hours (communication, filming, editing, revisions); monthly partnerships require steady output.",
+   "risks": "Platform algorithm changes make traffic unstable; brands often pay on long cycles (30–60 day payment terms); intensifying UGC competition pushes per-video prices down; requires sustained high-quality output and faces revision/rework risk; Creator Fund income is extremely low and cannot be relied on.",
+   "firstStep": "Film a 15–30 second UGC sample (unboxing talking-head) on your phone today and edit it into the first piece of your portfolio.",
+   "matchScore": 75,
+   "matchReason": "Owns a Chinese content site and mini-game portal, can reuse the content production pipeline and AI editing tools to batch-produce samples; development experience can support an automated submission/delivery system; gaps are short-video filming/demo skills and overseas brand communication experience.",
+   "categoryId": 34,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "HookMafia",
+    "grade": "B",
+    "url": "https://www.hookmafia.io/blog/how-to-make-money-on-tiktok-in-2026-real-creator-income-data"
+   }
+  },
+  {
+   "id": 158,
+   "boardId": 189,
+   "title": "Faceless AI Channel Income Reference",
+   "what": "Use AI tools such as vidIQ, ElevenLabs, and CapCut to produce and run faceless long-form video channels.",
+   "moneyLogic": "Earn money from YouTube ad revenue share; the original article does not disclose specific revenue-share terms, and all income figures are self-reported by creators.",
+   "incomeEvidence": "E'Calm self-reported $65,000 in October 2026; Romayroh self-reported $20,000 in 63 days in October 2026 and $10,000 in July 2026; Chris Barrera self-reported $7,981 in 30 days in September 2026; Joe Sappy self-reported $17,700 in one month in June 2026; a single video earned as little as $47.20, and the highest monthly income was $65,000; all figures are creator self-reports, not derived from view counts.",
+   "cost": "The original article does not disclose startup costs; involves AI tools such as vidIQ, ElevenLabs, and CapCut.",
+   "timeCost": "The original article does not disclose specific hours; requires ongoing topic selection, scripting, production, and publishing.",
+   "risks": "YouTube limits reach and demonetizes bulk templated content with no real value; most channels never reach the monetization threshold.",
+   "firstStep": "Make one faceless AI test video in vidIQ or CapCut and upload it to YouTube to observe traffic.",
+   "matchScore": 70,
+   "matchReason": "Can reuse AI tools, automation pipelines, and content-site operating experience, but faces YouTube platform policy risks and a gap in faceless video production.",
+   "categoryId": 13,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "Starbelo",
+    "grade": "C",
+    "url": "https://starbelo.com/guides/how-much-do-faceless-ai-channels-make/"
+   }
+  },
+  {
+   "id": 159,
+   "boardId": 192,
+   "title": "Saparo AI Shopping Assistant",
+   "what": "Turns a product link or shopping request into a purchase plan, comparing coupons, cashback, credit-card rewards, gift-card discounts, shipping, and taxes, showing stackable savings layer by layer for the user to confirm before ordering.",
+   "moneyLogic": "Shopping cashback/CPS commissions and premium subscriptions; merchants or affiliate platforms pay commissions, and users pay for premium features via subscription.",
+   "incomeEvidence": "",
+   "cost": "Startup cost around tens of thousands of yuan, covering web development, Chrome extension development, merchant/affiliate data integration, and basic server costs.",
+   "timeCost": "20–30 hours per week (development and maintenance, merchant onboarding, user operations).",
+   "risks": "Currently focused on US stores with limited coverage; sitting between users and checkout carries high trust and compliance requirements; still in beta with unproven user retention; monetization model not yet validated.",
+   "firstStep": "Register for the Saparo beta on Product Hunt today and map its first 3 layers of savings logic (coupons → cashback → credit-card rewards) into a competitor teardown document.",
+   "matchScore": 65,
+   "matchReason": "Can reuse content-site SEO and distribution strengths to enter the shopping-guide space, but lacks e-commerce affiliate/CPS and cross-border compliance experience and must learn from scratch.",
+   "categoryId": 20,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "OpenAI Master / Product Hunt",
+    "grade": "B",
+    "url": "https://openaimaster.ai/7-new-ai-tools-week-47-november-2026/"
+   }
+  },
+  {
+   "id": 160,
+   "boardId": 188,
+   "title": "Fleeep Free AI Notes & Inspiration App",
+   "what": "A free notes app for designers and creators offering screenshots, voice transcription, link saving, color palettes, and read-later, with multi-device offline support.",
+   "moneyLogic": "Currently completely free with no revenue; plans to acquire users first, then introduce paid tiers or a team plan. Target users are designers, writers, video creators, and small teams.",
+   "incomeEvidence": "",
+   "cost": "Extremely low development cost; about 3 months of solo development, mainly time investment, using a local-first architecture with no server costs.",
+   "timeCost": "About 3 months of full-time solo development (Aug–Nov 2026); ongoing maintenance and iteration after launch.",
+   "risks": "Launched only days ago with no independent reviews, no public roadmap or paid plan; missing meeting transcription and long-form AI writing features; monetization highly uncertain; solo-developer sustainability questionable.",
+   "firstStep": "Sign up for Fleeep to try its core features, analyze its voice transcription and offline architecture, and assess whether it can be replicated or plugged into your existing content site as a traffic tool.",
+   "matchScore": 65,
+   "matchReason": "Can reuse content-site distribution channels and AI automation pipelines to promote and acquire users, but the notes-app space is a red ocean and the monetization path is unproven.",
+   "categoryId": 2,
+   "issueDate": "2026-11-29",
+   "featured": false,
+   "source": {
+    "name": "PickMyApp / Product Hunt",
+    "grade": "B",
+    "url": "https://pickmyapp.github.io/blog/fleeep-explained-free-ai-notes-app-2026/"
    }
   }
  ],
