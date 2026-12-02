@@ -1,7 +1,7 @@
 window.FALLBACK_DATA = {
   "site": "搞钱项目库",
   "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
-  "exportedAt": "2026-11-29T10:45:13+08:00",
+  "exportedAt": "2026-12-02T10:43:46+08:00",
   "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
   "categories": [
     {
@@ -243,6 +243,13 @@ window.FALLBACK_DATA = {
       "date": "2026-11-29",
       "projectCount": 6,
       "warningCount": 0,
+      "status": "done"
+    },
+    {
+      "id": 13,
+      "date": "2026-12-02",
+      "projectCount": 14,
+      "warningCount": 3,
       "status": "done"
     }
   ],
@@ -3650,7 +3657,7 @@ window.FALLBACK_DATA = {
       "matchReason": "拥有中文内容站与DOIN小游戏门户可作分发渠道，具备开发经验与AI自动化流水线可复用，极大降低技术与获客成本。",
       "categoryId": 4,
       "issueDate": "2026-11-29",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "BigIdeasDB / TrustMRR",
         "grade": "B",
@@ -3765,6 +3772,314 @@ window.FALLBACK_DATA = {
         "name": "PickMyApp / Product Hunt",
         "grade": "B",
         "url": "https://pickmyapp.github.io/blog/fleeep-explained-free-ai-notes-app-2026/"
+      }
+    },
+    {
+      "id": 161,
+      "boardId": 204,
+      "title": "HTML5休闲小游戏上架门户变现",
+      "what": "用低代码工具开发HTML5休闲游戏，上架CrazyGames、Poki、GameDistribution等网页游戏门户，靠激励视频广告与内购分成赚钱",
+      "moneyLogic": "平台卖激励视频广告与内购道具，按开发者分成结算：CrazyGames广告60%、内购70%，Poki自带流量100%、平台流量五五开，GameDistribution约33%",
+      "incomeEvidence": "开发者公开案例：体面休闲游戏约每月50-1500美元，多数在低端；一个CrazyGames小游戏早期每天50美元、后来跌到每天约5美元；一个Construct 3游戏在CrazyGames累计约400美元；激励视频eCPM美国15-28美元、欧洲8-15美元、三线市场1-3美元，横幅仅0.2-1.5美元；作者首作Merge Fish 2048收入0美元",
+      "cost": "原文未披露；同类估算约700-1200元起步，含Construct 3个人版年费约99美元/年与素材费用，发布审核免费",
+      "timeCost": "原文未披露；作者建议预留3-6个月零收入期",
+      "risks": "多数作品月入仅两位数；流量衰减极快，早期每天50美元可跌至每天5美元；平台分成条款可单方面调整；靠平台分发流量不可控；同质化导致留存低",
+      "firstStep": "用Construct 3新建一个极简休闲原型，接入CrazyGames SDK，走完提交审核到上线全流程，验证分成到账",
+      "matchScore": 88,
+      "matchReason": "DOIN小游戏门户与AI自动化流水线可直接复用，自有流量变现边际成本极低",
+      "categoryId": 5,
+      "issueDate": "2026-12-02",
+      "featured": true,
+      "source": {
+        "name": "Pixel Game Craft",
+        "grade": "C",
+        "url": "https://pixelgamecraft.com/blog/html5-game-income/"
+      }
+    },
+    {
+      "id": 162,
+      "boardId": 207,
+      "title": "AI辅助制作在线课程上架Udemy与Teachable",
+      "what": "用AI生成大纲、讲稿与习题，做幻灯片与配音，6天完成12讲课程同步上架Udemy与Teachable",
+      "moneyLogic": "课程销售分成：Udemy自有流量分成后得25-37%，Teachable自带流量可留80-97%，学员为职场AI提效技能付费",
+      "incomeEvidence": "文中真实案例：一名YouTuber用ChatGPT做12讲《AI Productivity for the Modern Workplace》课程，首月67人报名、总收入1240美元，制作耗时6天、工具零成本（免费版）；同文另有少儿编程辅导案例月入1092美元，未计入本条收入证据",
+      "cost": "原文未披露；同类估算约0-200元，含工具免费版额度，平台入驻免费",
+      "timeCost": "案例制作期6天高强度，上架后维护约每周2-4小时（估算）",
+      "risks": "平台流量不稳定；课程同质化竞争激烈；免费工具额度有限；须持续更新维持评分；Udemy大促期分成极低",
+      "firstStep": "今天用AI把现有中文内容站的热门专题拆成12讲大纲，再生成首讲幻灯片草稿",
+      "matchScore": 85,
+      "matchReason": "可复用中文内容站的内容生产能力与分发渠道；缺口在课程化包装与海外平台运营经验",
+      "categoryId": 15,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "DuckDBLab",
+        "grade": "C",
+        "url": "https://www.duckdblab.com/en/post/ai-education-side-hustle/"
+      }
+    },
+    {
+      "id": 163,
+      "boardId": 200,
+      "title": "无代码AI客服聊天机器人搭建服务",
+      "what": "用ChatGPT API、Botpress与Make.com为小商家搭建无代码客服机器人，自动回答运费、成分、产品等重复咨询",
+      "moneyLogic": "向小商家收一次性搭建费加月度维护费，客户为省下重复客服人力付费",
+      "incomeEvidence": "作者自述：第1位客户付300美元打磨上线，后续客户一次性250-500美元搭建费加每月50美元维护费；第2个月已有6个付费客户、收入超1000美元（Side Hustle School第3075期，单一来源）",
+      "cost": "原文未披露；同类估算约500-2000元，含Botpress云版、Make.com付费套餐与AI API额度",
+      "timeCost": "原文未披露",
+      "risks": "机器人答错或跑题导致客诉；律所等行业担心隐私合规拒用；餐厅等场景体感价值低；并非所有行业都适配，须逐客评估",
+      "firstStep": "今天在Botpress注册免费账号，用Make.com跑通“网页表单→AI分类→机器人回复→邮箱通知”最小闭环，做一个护肤品牌Demo",
+      "matchScore": 85,
+      "matchReason": "可复用AI工具与自动化流水线，把服务标准化模板化交付；内容站与DOIN门户可作流量入口",
+      "categoryId": 1,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "Side Hustle School",
+        "grade": "C",
+        "url": "https://sidehustleschool.com/guides/ai-side-hustles/"
+      }
+    },
+    {
+      "id": 164,
+      "boardId": 194,
+      "title": "Marky：面向自写作者的AI社媒内容工具",
+      "what": "用AI为自写作者生成符合品牌调性的社媒帖子并定时发布，2023年由Coad兄弟在美国奥斯汀创立",
+      "moneyLogic": "订阅制SaaS，自写作者为省下社媒内容创作时间付费订阅",
+      "incomeEvidence": "TrustMRR经Stripe核实：2026年11月30日MRR 20400美元，450个订阅，约45美元/个，累计收入103万美元；2026年10月MRR 22200美元",
+      "cost": "原文未披露；同类小工具估算约0-5000元，含域名、服务器与AI API调用",
+      "timeCost": "原文未披露；开发与维护视团队规模而定",
+      "risks": "获客依赖Meta广告与Facebook；AI API成本随用量上涨；社媒平台规则变化；同类竞品多；收入在下滑（10月22200美元降至11月底20400美元）",
+      "firstStep": "今天列出摸鱼杂货店读者最常见的3类社媒发帖痛点，对照Marky功能写一版中文MVP功能清单",
+      "matchScore": 80,
+      "matchReason": "可复用AI自动化流水线与内容站分发；缺口在中文社媒生态与创作者付费习惯不同",
+      "categoryId": 2,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/marky/"
+      }
+    },
+    {
+      "id": 165,
+      "boardId": 206,
+      "title": "无脸AI长视频频道组合",
+      "what": "用AI生成脚本与画面、合成配音、自动剪辑合成，批量产出6小时级“无聊历史”助眠纪录片长视频，矩阵化运营5个无脸YouTube频道",
+      "moneyLogic": "YouTube AdSense广告分成，观众为助眠与背景音观看超长视频产生高播放时长，广告主按展示付费",
+      "incomeEvidence": "Fortune审过其后台截图与AdSense打款记录：年收入约70万美元、约每月4-6万美元，是毛收入，未扣制作成本、合伙人分成与税；属头部幸存者案例",
+      "cost": "原文未披露总启动成本；单条视频制作成本约60美元，冷启动5条视频加工具搭建估算约3000-5000元",
+      "timeCost": "每天约2小时打理（原文披露）",
+      "risks": "YouTube对低质AI模板内容有取消变现与限流政策；幸存者偏差极大，多数同类频道接近零收入；合伙人分成与制作成本侵蚀净利；长视频留存与算法推荐不确定",
+      "firstStep": "今天搭建最小闭环：用AI写一条10分钟助眠历史脚本，生成配音与画面，人工剪辑后发布到视频号或B站测试完播率",
+      "matchScore": 78,
+      "matchReason": "可复用AI内容生产与自动化流水线；缺口在YouTube与国内平台生态、变现路径须重新适配",
+      "categoryId": 13,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "Solopreneurship.eu 转述 Fortune",
+        "grade": "B",
+        "url": "https://solopreneurship.eu/articles/case-lab-faceless-ai-youtube-700k/"
+      }
+    },
+    {
+      "id": 166,
+      "boardId": 197,
+      "title": "AI Workflow Weekly付费Newsletter",
+      "what": "前SaaS产品经理运营的B2B科技Newsletter，每周一期讲实用AI工具与自动化流程，Beehiiv平台免费加付费订阅制",
+      "moneyLogic": "付费订阅9美元/月、赞助位800-1200美元/次、联盟佣金、数字产品与少量咨询五路收入，B2B受众为AI落地方法付费",
+      "incomeEvidence": "文中称第18个月12000订阅、月收入8000美元，分项为付费订阅3200美元（356人×9美元）、赞助2500美元、联盟1300美元、数字产品800美元、咨询200美元，合计8000美元；第12个月7500订阅时月入3200美元。作者为化名、无后台截图，单方案例不可独立核实；文中另称付费转化12,000人到456人、净约356人，口径略有出入",
+      "cost": "原文未披露；同类Newsletter估算约0-500美元，含域名与Beehiiv免费额度",
+      "timeCost": "原文未披露；同类周更深度Newsletter通常每周10-15小时",
+      "risks": "化名作者、无后台，收入真实性无法验证；单一信源无第三方交叉验证；赞助与联盟依赖平台算法；付费转化仅约3%，流量停滞即收入断崖",
+      "firstStep": "今天在Beehiiv注册Newsletter，导入现有10篇高质量AI工作流文章作种子内容，设置免费与付费双层",
+      "matchScore": 78,
+      "matchReason": "选题与受众与现有AI内容站高度重合，可复用素材库与分发渠道；缺口在英文受众冷启动与付费订阅转化经验",
+      "categoryId": 7,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "EarnifyHub",
+        "grade": "C",
+        "url": "https://earnifyhub.com/creator-economy/newsletter-creator-8k-month-case-study"
+      }
+    },
+    {
+      "id": 167,
+      "boardId": 196,
+      "title": "GainFrame：AI健身进度照片对比App",
+      "what": "用AI编码工具开发的健身进度照片对比应用，上传前后照片自动生成对比图，主打视觉化进度追踪",
+      "moneyLogic": "订阅制，健身爱好者为可视化进度追踪付费，解决“镜子里看不出变化”的痛点",
+      "incomeEvidence": "RevenueCat经TrustMRR核实：2026年11月16日MRR 2460美元，481个订阅，累计收入20833美元；收入不是利润",
+      "cost": "原文未披露；同类AI独开发健身App估算约0.5-2万元，含开发者账号、AI工具订阅与少量推广测试",
+      "timeCost": "原文未披露",
+      "risks": "依赖TikTok自然流量，算法一变即断流；健身App留存普遍低、订阅流失快；功能无护城河，极易被复制；扣除平台分成与工具成本后净利更低",
+      "firstStep": "今天用AI编码工具2小时跑通“上传两张照片→自动对齐裁剪→生成对比图→导出分享”最小闭环，验证技术可行性",
+      "matchScore": 78,
+      "matchReason": "可复用AI独开发与短视频获客流水线；缺口在健身垂类非核心赛道",
+      "categoryId": 4,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "AI Paid Me / TrustMRR",
+        "grade": "A",
+        "url": "https://aipaidme.com/guides/how-much-do-ai-built-apps-make/"
+      }
+    },
+    {
+      "id": 168,
+      "boardId": 205,
+      "title": "卖Notion模板：一次性买断的数字产品",
+      "what": "在Gumroad上架一次性买断的Notion工作区模板，定价5-129美元，买家付费下载复制到自己工作区",
+      "moneyLogic": "买家为节省搭建Notion系统的时间付费，一次制作多次销售，边际成本趋近零；Gumroad抽成10%加0.5美元/单",
+      "incomeEvidence": "InsightRaider 2026年统计365个带公开销量计数器的定价模板：中位数终身收入约520美元，49%不足500美元，前10%为7560美元及以上，仅2个超10万美元，31个超1万美元；头部Ultimate Brain约15093单×129美元约190万美元（毛收入）。注意：中位数为终身收入非月收入，样本偏向有销量模板，真实中位数可能更低",
+      "cost": "原文未披露；同类估算约0-500元，含封面图外包，Gumroad无月费仅按单抽成",
+      "timeCost": "原文未披露；文中测算口径为单个模板约40小时全周期投入",
+      "risks": "市场极度长尾，中位数终身收入仅约520美元；样本存活偏差导致预期偏高；Gumroad抽成高；须持续更新兼容Notion新功能；流量须靠搜索与社媒自行获取",
+      "firstStep": "今天注册Gumroad账号，研究榜单前50个模板的结构、定价与封面文案，输出一份竞品拆解表",
+      "matchScore": 75,
+      "matchReason": "中文内容站可作流量入口，AI工具加速模板制作；缺口在从零建立Notion模板权威度与搜索流量",
+      "categoryId": 3,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "GigMath / InsightRaider",
+        "grade": "B",
+        "url": "https://gigmath.org/how-much-people-make-selling-notion-templates/"
+      }
+    },
+    {
+      "id": 169,
+      "boardId": 195,
+      "title": "Deeplead：AI外联获客自动化工具",
+      "what": "输入目标网址后自动找匹配企业、核验联系人、用AI按对方网站与LinkedIn写个性化邮件并用预热邮箱发送，可加Instagram私信与LinkedIn跟进",
+      "moneyLogic": "订阅制SaaS，入门37美元/月含2000积分约1000封邮件，B2B销售团队为获客效率付费",
+      "incomeEvidence": "TrustMRR经Stripe核实：2026年12月1日MRR 37400美元，960个订阅，约39美元/个，近30天收入47900美元，累计11.8万美元；2026年9月MRR仅5700美元，10月收入18400美元，11月截至27日40700美元，增长仅两个月，持续性待观察；第三方X帖称月入6万美元与Stripe数据冲突，不可采信",
+      "cost": "原文未披露；同类AI外联SaaS估算约1-5万元，含模型API、邮箱预热与服务器",
+      "timeCost": "原文未披露",
+      "risks": "高增长仅持续两个月；冷邮件送达率与反垃圾邮件合规风险；Instagram与LinkedIn自动化有平台规则风险；依赖上游模型与邮箱基础设施成本",
+      "firstStep": "注册Deeplead试用账号，跑通“输入网址→生成邮件→发送”全流程，拆解其提示词模板与邮箱预热策略",
+      "matchScore": 72,
+      "matchReason": "可复用AI工具与自动化流水线经验；缺口在B2B销售外联经验与海外合规门槛",
+      "categoryId": 2,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/deeplead/"
+      }
+    },
+    {
+      "id": 170,
+      "boardId": 203,
+      "title": "Tally：无广告免融资的表单SaaS",
+      "what": "提供无广告、极简体验的在线表单构建工具，支持条件逻辑与支付集成，2020年在比利时创立，无广告、无融资做到超250万用户",
+      "moneyLogic": "免费增值订阅制，免费版覆盖多数需求，付费版解锁团队协作、自定义域名与高级功能，创业者与营销团队为体验与隐私友好付费",
+      "incomeEvidence": "截至2026年9月ARR约600万美元（创始人自述，未经TrustMRR或Stripe核实，按自述口径计）；团队10人，超250万用户",
+      "cost": "原文未披露；同类表单SaaS估算约3-15万元，含开发、服务器与合规",
+      "timeCost": "原文未披露",
+      "risks": "收入未经第三方核实；表单赛道巨头林立，Typeform、Google Forms等竞争激烈；无融资模式下扩张受现金流限制；10人团队支撑250万用户的运维压力大",
+      "firstStep": "今天注册Tally免费版，搭建一个“内容选题征集”或“游戏测试招募”表单嵌入站点，跑通“表单→Webhook→通知”自动化闭环",
+      "matchScore": 70,
+      "matchReason": "表单工具可复用于内容站线索收集与游戏门户反馈，Webhook易接入现有自动化流水线；缺口在表单赛道竞品成熟、非核心赛道",
+      "categoryId": 4,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "GetLeadWave",
+        "grade": "C",
+        "url": "https://getleadwave.io/blog/saas-indie-hackers"
+      }
+    },
+    {
+      "id": 171,
+      "boardId": 202,
+      "title": "AI内容代运营机构",
+      "what": "用AI起草初稿、人工编辑把关，为企业提供博客、社媒、邮件等内容的产品化月度代运营套餐",
+      "moneyLogic": "企业按月订阅内容套餐付费，因缺乏内部内容团队或想压缩生产成本而外包，获得稳定产出",
+      "incomeEvidence": "作者自述：6个客户，每月订阅2000-3500美元，合计MRR 15500美元；套餐为8篇博客/月2000美元、15篇加社媒3500美元、企业版5000美元；工具400美元/月、外包编辑6000美元/月，利润9100美元/月；6×2000-3500美元区间为12000-21000美元，15500美元在区间内自洽，但均为单方自述，无第三方核查",
+      "cost": "原文未披露启动成本；同类估算约7000-20000元，含建站、工具订阅与样稿制作；原文披露运营成本为工具400美元/月、外包编辑6000美元/月",
+      "timeCost": "原文称每周20小时，可外包",
+      "risks": "单方自述无核实；AI内容质量波动导致客户流失；外包编辑管理成本高且难标准化；仅6个客户，集中度高；英文交付须母语级把关",
+      "firstStep": "梳理现有AI内容生产SOP，产出3篇英文样稿（博客、社媒、邮件各1篇），在Upwork发布服务测试询盘",
+      "matchScore": 70,
+      "matchReason": "可复用AI内容生产流水线与内容站运营经验；缺口在B2B企业销售、外包团队管理与英文内容交付能力",
+      "categoryId": 22,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "DEV.to 作者自述",
+        "grade": "C",
+        "url": "https://dev.to/aiavantage/10-ai-side-hustles-that-actually-pay-in-2026-tested-ranked-7nl"
+      }
+    },
+    {
+      "id": 172,
+      "boardId": 199,
+      "title": "用RankSpot卖“让ChatGPT提到你”代运营服务",
+      "what": "通过MCP把RankSpot接进Claude或ChatGPT，查品牌在AI回答中的提及情况，写文章发布到客户博客并找编辑邮箱做外联，2026年11月17日Product Hunt重新上线拿当日第一",
+      "moneyLogic": "向本地小商家卖“让ChatGPT提到你”服务，文中建议定价每篇99美元或每月299元套餐，成本每篇仅3美元；该定价为作者建议，非已核实收入",
+      "incomeEvidence": "",
+      "cost": "原文未披露；起步约10美元充值即可试用，RankSpot官方FAQ称多数站点默认设置每月花30-90美元，另需自备ChatGPT Plus约20美元/月",
+      "timeCost": "原文未披露",
+      "risks": "AI搜索结果变化慢，数周才见效，绝不能承诺几天内被引用；效果无独立测试验证；外联邮件送达率低；本地商家付费意愿未验证；须人工审核每篇文章，错价与错电话会丢客户",
+      "firstStep": "注册RankSpot领取1美元体验金，跑通“品牌AI可见度检查→生成文章→发布→编辑邮箱挖掘”全链路，产出1份样板报告",
+      "matchScore": 70,
+      "matchReason": "可复用AI自动化流水线、内容生成与发布流程；缺口在B2B本地商家销售渠道",
+      "categoryId": 24,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "AI Extra Cash / RankSpot官网定价页",
+        "grade": "C",
+        "url": "https://aiextracash.com/tools/rankspot/rankspot-guide/"
+      }
+    },
+    {
+      "id": 173,
+      "boardId": 201,
+      "title": "AI简历优化服务：面向新兴市场求职者",
+      "what": "用AI在10分钟内生成ATS优化简历要点，在LinkedIn每天免费点评简历引流，首评免费后续收费，服务印度、尼日利亚、越南等新兴市场求职者",
+      "moneyLogic": "求职者为简历优化服务付费，首次免费点评建立信任，后续按次或套餐收费，按当地货币定价降低支付门槛",
+      "incomeEvidence": "作者自述：第1个月140美元、第2个月890美元、第3个月2400美元，90天合计约3430美元，投入约180小时，时效约19美元/小时；第3个月后称12个活跃客户、收入趋向每月3500-4000美元、净约3200美元。注意：第3个月分项（印度44000卢比、尼日利亚480000奈拉、越南300万盾、印尼试用客户）按常规汇率换算与2400美元对不上，原文口径不一致；作者同时推广其AI Money Kit，有卖课利益关联",
+      "cost": "约50美元工具成本（原文披露90天合计），含AI工具订阅",
+      "timeCost": "每天约2小时，90天合计约180小时（原文披露）",
+      "risks": "收入为单方自述且分项换算对不上；作者有卖课利益关联，可能夸大收益；依赖LinkedIn免费引流，平台规则变化风险高；新兴市场支付与汇率波动；AI简历同质化竞争加剧",
+      "firstStep": "今天用AI批量生成10份不同岗位的ATS简历范例，在LinkedIn发3条免费点评，测试引流转化",
+      "matchScore": 65,
+      "matchReason": "可复用AI提示词与批量生成能力；缺口在海外求职服务运营经验与新兴市场支付渠道",
+      "categoryId": 1,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "DEV.to 作者自述",
+        "grade": "C",
+        "url": "https://dev.to/lw_y_cc0e8114599c56bc1b44/i-made-2400month-in-90-days-with-an-ai-side-hustle-heres-exactly-what-worked-and-what-didnt-cjf"
+      }
+    },
+    {
+      "id": 174,
+      "boardId": 198,
+      "title": "Darknet Diaries黑客题材播客",
+      "what": "制作讲述黑客与网络安全真实故事的音频播客，通过Patreon会员订阅与广告变现",
+      "moneyLogic": "听众经Patreon月费支持，广告主按CPM购买主持人口播广告位，2026年预录CPM约15-30美元、口播25-40美元",
+      "incomeEvidence": "Patreon数据2026年10月5日读取：Darknet Diaries每月6331美元，来自1906名支持者，未计广告收入；该频道广告收入原文未披露，同页通用测算口径为每集1000下载、每月4集、两个口播位约月入200-320美元，属推算非实收",
+      "cost": "原文未披露；同类播客估算约1500-3500元，含麦克风、接口与托管订阅",
+      "timeCost": "原文未披露",
+      "risks": "长尾极陡：中位数单集首周仅27次下载，85%独立播客不赚钱；调查、采访与剪辑门槛高；广告收入依赖下载量规模；Patreon存在流失",
+      "firstStep": "本周选定3个细分安全故事题材，用AI生成大纲与开场白，录制5分钟试播集上传免费托管平台测试流程",
+      "matchScore": 55,
+      "matchReason": "选题、脚本与分发可复用AI内容流水线；缺口在音频制作与播客运营经验",
+      "categoryId": 14,
+      "issueDate": "2026-12-02",
+      "featured": false,
+      "source": {
+        "name": "Castos",
+        "grade": "B",
+        "url": "https://castos.com/how-much-money-can-podcasters-make/"
       }
     }
   ],
@@ -4139,6 +4454,42 @@ window.FALLBACK_DATA = {
       "source": {
         "name": "有赞",
         "url": "https://www.youzan.com/cms/article/79105.html"
+      }
+    },
+    {
+      "id": 32,
+      "boardId": 47,
+      "title": "Meshia自称4周收入10万美元，未经核实",
+      "reason": "仅凭创始人在Product Hunt一条评论自称4周收入10万美元，无支付数据、记者或文件核实，未说明是否含转售算力收入，Aiolum定为D级单一信源；其官网另有未核实的大厂客户logo墙，不可当作已核实收入引用",
+      "categoryId": 2,
+      "issueDate": "2026-12-02",
+      "source": {
+        "name": "Aiolum",
+        "url": "https://aiolum.com/story/meshia/"
+      }
+    },
+    {
+      "id": 33,
+      "boardId": 46,
+      "title": "AI任务刷单骗局：先存钱才能提现",
+      "reason": "FTC所述“游戏化任务骗局”：先给小额回报建立信任，再以充值或加密存款解锁提现为名骗钱，2024年上半年美国此类举报约2万起、损失超2.2亿美元；凡要先存钱才能提现的都是骗局，群里晒收益多为托",
+      "categoryId": null,
+      "issueDate": "2026-12-02",
+      "source": {
+        "name": "Rubric / FTC",
+        "url": "https://www.rubric.world/guides/ai-training-job-scams"
+      }
+    },
+    {
+      "id": 34,
+      "boardId": 45,
+      "title": "AI训练岗位先收费骗局",
+      "reason": "正规AI训练平台免费入职、按周或双周经Stripe、Wise或PayPal付款；凡先收注册费、培训费、保证金或设备费，要银行登录或社保号，只在Telegram或WhatsApp面试的均为诈骗，钱只应流向求职者",
+      "categoryId": null,
+      "issueDate": "2026-12-02",
+      "source": {
+        "name": "AI Training Jobs Finder",
+        "url": "https://www.aitrainingjobsfinder.com/blog/ai-training-job-scams-2026"
       }
     }
   ]
