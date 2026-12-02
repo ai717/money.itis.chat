@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-11-29T10:45:13+08:00",
+ "exportedAt": "2026-12-02T10:43:46+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -243,6 +243,13 @@
    "date": "2026-11-29",
    "projectCount": 6,
    "warningCount": 0,
+   "status": "done"
+  },
+  {
+   "id": 13,
+   "date": "2026-12-02",
+   "projectCount": 14,
+   "warningCount": 3,
    "status": "done"
   }
  ],
@@ -3650,7 +3657,7 @@
    "matchReason": "Owns a Chinese content site and the DOIN mini-game portal as distribution channels, has development experience and a reusable AI automation pipeline, which greatly lowers technical and customer-acquisition costs.",
    "categoryId": 4,
    "issueDate": "2026-11-29",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "BigIdeasDB / TrustMRR",
     "grade": "B",
@@ -3765,6 +3772,314 @@
     "name": "PickMyApp / Product Hunt",
     "grade": "B",
     "url": "https://pickmyapp.github.io/blog/fleeep-explained-free-ai-notes-app-2026/"
+   }
+  },
+  {
+   "id": 161,
+   "boardId": 204,
+   "title": "Monetizing HTML5 Casual Games by Publishing on Portals",
+   "what": "Build HTML5 casual games with low-code tools and publish them on web game portals such as CrazyGames, Poki, and GameDistribution, earning money through rewarded video ad and in-app purchase revenue shares",
+   "moneyLogic": "The platforms sell rewarded video ads and in-app purchase items and settle with developers on a revenue-share basis: CrazyGames 60% on ads and 70% on in-app purchases; Poki 100% on its own traffic and a 50/50 split on platform traffic; GameDistribution about 33%",
+   "incomeEvidence": "Publicly shared developer cases: decent casual games earn about $50-1,500 per month, with most at the low end; one CrazyGames mini-game earned $50 a day early on and later dropped to about $5 a day; one Construct 3 game has accumulated about $400 on CrazyGames; rewarded video eCPM is $15-28 in the US, $8-15 in Europe, and $1-3 in third-tier markets, while banners are only $0.2-1.5; the author's first title, Merge Fish 2048, earned $0",
+   "cost": "Not disclosed in the original; comparable estimates put the startup cost at about ¥700-1,200, including the Construct 3 personal edition annual fee of about $99/year plus asset costs; publishing and review are free",
+   "timeCost": "Not disclosed in the original; the author recommends budgeting for 3-6 months with zero income",
+   "risks": "Most titles earn only two figures per month; traffic decays extremely fast, with early earnings of $50 a day able to fall to $5 a day; platforms can unilaterally change revenue-share terms; reliance on platform distribution traffic is uncontrollable; homogenization leads to low retention",
+   "firstStep": "Create a minimal casual prototype in Construct 3, integrate the CrazyGames SDK, go through the full flow from submission and review to launch, and verify that the revenue share arrives",
+   "matchScore": 88,
+   "matchReason": "The DOIN mini-game portal and AI automation pipeline can be reused directly, and the marginal cost of monetizing owned traffic is extremely low",
+   "categoryId": 5,
+   "issueDate": "2026-12-02",
+   "featured": true,
+   "source": {
+    "name": "Pixel Game Craft",
+    "grade": "C",
+    "url": "https://pixelgamecraft.com/blog/html5-game-income/"
+   }
+  },
+  {
+   "id": 162,
+   "boardId": 207,
+   "title": "Create an Online Course with AI and Publish on Udemy and Teachable",
+   "what": "Use AI to generate outlines, scripts, and quizzes, produce slides and voiceover, and in 6 days finish a 12-lesson course published simultaneously on Udemy and Teachable",
+   "moneyLogic": "Course sales revenue share: on Udemy, after the platform's own traffic share you keep 25-37%; on Teachable, traffic you bring yourself lets you keep 80-97%; learners pay for workplace AI productivity skills",
+   "incomeEvidence": "A real case in the article: a YouTuber used ChatGPT to build a 12-lesson course titled 'AI Productivity for the Modern Workplace'; in the first month 67 people enrolled for total revenue of $1240, production took 6 days, and tool cost was zero (free tier); the same article also has a kids' coding tutoring case earning $1092 a month, which is not counted in this entry's income evidence",
+   "cost": "Not disclosed in the original; a comparable estimate is about ¥0-200, including free-tier tool quotas, with free platform onboarding",
+   "timeCost": "6 days of intensive work during the case's production period; after publishing, maintenance is about 2-4 hours per week (estimate)",
+   "risks": "Unstable platform traffic; fierce competition from similar courses; limited free-tier tool quotas; ratings must be maintained through continuous updates; Udemy's big sale periods offer very low revenue share",
+   "firstStep": "Today, use AI to break the top topics from your existing Chinese content site into a 12-lesson outline, then generate a draft of the first lesson's slides",
+   "matchScore": 85,
+   "matchReason": "Reuses the content production capacity and distribution channels of the Chinese content site; the gap is course packaging and experience running overseas platforms",
+   "categoryId": 15,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "DuckDBLab",
+    "grade": "C",
+    "url": "https://www.duckdblab.com/en/post/ai-education-side-hustle/"
+   }
+  },
+  {
+   "id": 163,
+   "boardId": 200,
+   "title": "No-Code AI Customer Service Chatbot Setup Service",
+   "what": "Uses the ChatGPT API, Botpress, and Make.com to build no-code customer service bots for small merchants, automatically answering repetitive inquiries about shipping, ingredients, products, and more",
+   "moneyLogic": "Charges small merchants a one-time setup fee plus a monthly maintenance fee; clients pay to save the labor of handling repetitive customer service",
+   "incomeEvidence": "Author's own account: the 1st client paid $300 to polish and launch; later clients pay a one-time setup fee of $250-500 plus $50/month maintenance; by the 2nd month there were already 6 paying clients and revenue exceeded $1,000 (Side Hustle School episode 3075, single source)",
+   "cost": "Not disclosed in the original; comparable estimates run about ¥500-2000, including Botpress cloud plan, a paid Make.com plan, and AI API credits",
+   "timeCost": "Not disclosed in the original",
+   "risks": "Bots giving wrong or off-topic answers lead to customer complaints; industries such as law firms refuse to use them over privacy compliance concerns; scenarios like restaurants offer low perceived value; not every industry is a fit, so each client must be assessed individually",
+   "firstStep": "Sign up for a free Botpress account today, use Make.com to get a minimal loop working—web form → AI classification → bot reply → email notification—and build a demo for a skincare brand",
+   "matchScore": 85,
+   "matchReason": "Reuses AI tools and automation pipelines, delivering the service in standardized, templated form; content sites and the DOIN portal can serve as traffic entry points",
+   "categoryId": 1,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "Side Hustle School",
+    "grade": "C",
+    "url": "https://sidehustleschool.com/guides/ai-side-hustles/"
+   }
+  },
+  {
+   "id": 164,
+   "boardId": 194,
+   "title": "Marky: An AI social media content tool for self-published authors",
+   "what": "Uses AI to generate on-brand social media posts for self-published authors and schedule them for publishing; founded in 2023 by the Coad brothers in Austin, Texas, USA",
+   "moneyLogic": "Subscription SaaS; self-published authors pay to subscribe in order to save time on social media content creation",
+   "incomeEvidence": "Verified by TrustMRR via Stripe: as of November 30, 2026, MRR was $20,400 with 450 subscribers, about $45 each, and cumulative revenue of $1.03 million; October 2026 MRR was $22,200",
+   "cost": "Not disclosed in the original; comparable small tools are estimated at about ¥0–¥5,000, including domain, hosting, and AI API calls",
+   "timeCost": "Not disclosed in the original; development and maintenance depend on team size",
+   "risks": "Customer acquisition relies on Meta ads and Facebook; AI API costs rise with usage; social platform rule changes; many similar competitors; revenue is declining (from $22,200 in October to $20,400 at the end of November)",
+   "firstStep": "Today, list the 3 most common social media posting pain points among Moyu Zahuodian (摸鱼杂货店) readers, and write a Chinese-language MVP feature list measured against Marky's features",
+   "matchScore": 80,
+   "matchReason": "Reuses an AI automation pipeline and content-site distribution; the gap is that the Chinese social media ecosystem and creators' willingness to pay are different",
+   "categoryId": 2,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/marky/"
+   }
+  },
+  {
+   "id": 165,
+   "boardId": 206,
+   "title": "Faceless AI Long-Form Video Channel Portfolio",
+   "what": "Use AI to generate scripts and visuals, synthesize voiceover, and auto-edit/assemble them, mass-producing 6-hour-scale “boring history” sleep-aid documentary long videos, and running a matrix of 5 faceless YouTube channels",
+   "moneyLogic": "YouTube AdSense ad revenue share; viewers watch ultra-long videos for sleep and background sound, generating high watch time, and advertisers pay per impression",
+   "incomeEvidence": "Fortune reviewed their backend screenshots and AdSense payout records: annual revenue of about $700,000, roughly $40,000–60,000 per month; this is gross income, before deducting production costs, partner splits, and taxes; it is a top-tier survivor case",
+   "cost": "The original does not disclose total startup costs; production cost per video is about $60, and cold-starting with 5 videos plus tooling setup is estimated at about ¥3,000–5,000",
+   "timeCost": "About 2 hours a day of upkeep (as disclosed in the original)",
+   "risks": "YouTube has demonetization and traffic-throttling policies for low-quality AI template content; survivorship bias is extreme, and most similar channels earn close to zero; partner splits and production costs erode net profit; long-video retention and algorithmic recommendation are uncertain",
+   "firstStep": "Build a minimum closed loop today: use AI to write a 10-minute sleep-aid history script, generate voiceover and visuals, manually edit it, and publish to WeChat Channels or Bilibili to test completion rate",
+   "matchScore": 78,
+   "matchReason": "Reuses AI content production and automation pipelines; the gap is the YouTube and domestic platform ecosystems, and the monetization path must be re-adapted",
+   "categoryId": 13,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "Solopreneurship.eu, relaying Fortune",
+    "grade": "B",
+    "url": "https://solopreneurship.eu/articles/case-lab-faceless-ai-youtube-700k/"
+   }
+  },
+  {
+   "id": 166,
+   "boardId": 197,
+   "title": "AI Workflow Weekly Paid Newsletter",
+   "what": "A B2B tech newsletter run by a former SaaS product manager, one issue per week covering practical AI tools and automation workflows, on the Beehiiv platform with a free plus paid subscription model",
+   "moneyLogic": "Five revenue streams: paid subscriptions at $9/month, sponsorship slots at $800-1200 per placement, affiliate commissions, digital products, and a small amount of consulting; the B2B audience pays for methods to put AI into practice",
+   "incomeEvidence": "The article claims 12000 subscribers and $8,000 in monthly revenue at month 18, broken down as paid subscriptions $3,200 (356 people × $9), sponsorships $2,500, affiliates $1,300, digital products $800, and consulting $200, totaling $8,000; at month 12, with 7,500 subscribers, monthly revenue was $3,200. The author is pseudonymous with no backend screenshots, so this single case cannot be independently verified; the article elsewhere says paid conversion went from 12,000 people to 456, netting about 356, so the figures are slightly inconsistent.",
+   "cost": "Not disclosed in the original; estimated at about $0-500 for similar newsletters, including the domain and Beehiiv's free tier",
+   "timeCost": "Not disclosed in the original; similar weekly in-depth newsletters typically take 10-15 hours per week",
+   "risks": "Pseudonymous author with no backend, so the authenticity of the income cannot be verified; a single source with no third-party cross-validation; sponsorships and affiliates depend on platform algorithms; paid conversion is only about 3%, so a traffic stall means an income cliff",
+   "firstStep": "Register the newsletter on Beehiiv today, import the existing 10 high-quality AI workflow articles as seed content, and set up free and paid tiers",
+   "matchScore": 78,
+   "matchReason": "The topic and audience overlap heavily with the existing AI content site, so the content library and distribution channels can be reused; the gap is cold-starting an English-speaking audience and experience with paid subscription conversion",
+   "categoryId": 7,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "EarnifyHub",
+    "grade": "C",
+    "url": "https://earnifyhub.com/creator-economy/newsletter-creator-8k-month-case-study"
+   }
+  },
+  {
+   "id": 167,
+   "boardId": 196,
+   "title": "GainFrame: AI Fitness Progress Photo Comparison App",
+   "what": "A fitness progress photo comparison app built with AI coding tools; upload before-and-after photos to automatically generate a comparison image, focused on visualized progress tracking",
+   "moneyLogic": "Subscription model; fitness enthusiasts pay for visualized progress tracking, solving the pain point of \"not seeing changes in the mirror\"",
+   "incomeEvidence": "RevenueCat verified by TrustMRR: as of November 16, 2026, MRR of $2,460, 481 subscriptions, cumulative revenue of $20,833; revenue is not profit",
+   "cost": "Not disclosed in the original; similar AI indie-developed fitness apps are estimated at roughly ¥5,000-20,000, including developer accounts, AI tool subscriptions, and a small amount of promotional testing",
+   "timeCost": "Not disclosed in the original",
+   "risks": "Relies on TikTok organic traffic; a single algorithm change can cut it off; fitness apps generally have low retention and fast subscription churn; the feature has no moat and is very easy to copy; net profit is lower after deducting platform cuts and tool costs",
+   "firstStep": "Today, use AI coding tools to spend 2 hours getting the minimum loop working: \"upload two photos → automatically align and crop → generate comparison image → export and share\", validating technical feasibility",
+   "matchScore": 78,
+   "matchReason": "Reuses the AI indie development and short-video customer acquisition pipeline; the gap is that fitness is a non-core vertical",
+   "categoryId": 4,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "AI Paid Me / TrustMRR",
+    "grade": "A",
+    "url": "https://aipaidme.com/guides/how-much-do-ai-built-apps-make/"
+   }
+  },
+  {
+   "id": 168,
+   "boardId": 205,
+   "title": "Selling Notion Templates: One-Time Purchase Digital Products",
+   "what": "List one-time purchase Notion workspace templates on Gumroad, priced from $5 to $129; buyers pay to download and copy them into their own workspace",
+   "moneyLogic": "Buyers pay to save the time it takes to build a Notion system; build once and sell many times, with marginal cost approaching zero; Gumroad takes a 10% cut plus $0.5 per order",
+   "incomeEvidence": "InsightRaider's 2026 analysis of 365 priced templates with public sales counters: median lifetime revenue of about $520, 49% below $500, the top 10% at $7,560 and above, only 2 above $100,000, and 31 above $10,000; the leader, Ultimate Brain, has about 15,093 sales × $129, roughly $1.9 million (gross revenue). Note: the median is lifetime revenue, not monthly revenue, and the sample is skewed toward templates with sales, so the true median may be lower",
+   "cost": "Not disclosed in the original; comparable estimates run about ¥0-500, including outsourced cover images; Gumroad has no monthly fee and only takes a per-order cut",
+   "timeCost": "Not disclosed in the original; the article's own estimate is about 40 hours of full-cycle work per template",
+   "risks": "The market is extremely long-tailed, with median lifetime revenue of only about $520; survivorship bias in the sample pushes expectations too high; Gumroad's cut is high; templates must be continually updated to stay compatible with new Notion features; traffic must be acquired on your own through search and social media",
+   "firstStep": "Register a Gumroad account today, study the structure, pricing, and cover copy of the top 50 templates on the leaderboard, and produce a competitor breakdown table",
+   "matchScore": 75,
+   "matchReason": "Chinese-language content sites can serve as a traffic entry point, and AI tools speed up template production; the gap is building Notion template authority and search traffic from scratch",
+   "categoryId": 3,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "GigMath / InsightRaider",
+    "grade": "B",
+    "url": "https://gigmath.org/how-much-people-make-selling-notion-templates/"
+   }
+  },
+  {
+   "id": 169,
+   "boardId": 195,
+   "title": "Deeplead: AI Outreach Lead Generation Automation Tool",
+   "what": "After you enter a target URL, it automatically finds matching companies, verifies contacts, uses AI to write personalized emails based on the recipient's website and LinkedIn, and sends them via a warmed-up inbox; Instagram DMs and LinkedIn follow-ups can be added",
+   "moneyLogic": "Subscription SaaS; the entry tier is $37/month and includes 2,000 credits, roughly 1,000 emails; B2B sales teams pay for lead generation efficiency",
+   "incomeEvidence": "TrustMRR, verified via Stripe: MRR of $37,400 on December 1, 2026, 960 subscriptions, about $39 each, revenue of $47,900 in the last 30 days, $118,000 cumulative; in September 2026 MRR was only $5,700, October revenue was $18,400, and November through the 27th was $40,700 — growth has lasted only two months, so sustainability remains to be seen; a third-party X post claiming $60,000 in monthly income conflicts with the Stripe data and is not credible",
+   "cost": "Not disclosed in the original; comparable AI outreach SaaS is estimated at ¥10,000–50,000, including model API, inbox warming, and servers",
+   "timeCost": "Not disclosed in the original",
+   "risks": "High growth has lasted only two months; cold email deliverability and anti-spam compliance risk; Instagram and LinkedIn automation carries platform policy risk; dependence on upstream model and email infrastructure costs",
+   "firstStep": "Sign up for a Deeplead trial account, run the full 'enter URL → generate email → send' flow end to end, and break down its prompt templates and inbox warming strategy",
+   "matchScore": 72,
+   "matchReason": "Reusable AI tool and automation pipeline experience; the gaps are B2B sales outreach experience and overseas compliance barriers",
+   "categoryId": 2,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/deeplead/"
+   }
+  },
+  {
+   "id": 170,
+   "boardId": 203,
+   "title": "Tally: An Ad-Free, Bootstrapped Form SaaS",
+   "what": "An online form builder with no ads and a minimalist experience, supporting conditional logic and payment integrations. Founded in Belgium in 2020, it reached over 2.5 million users with no ads and no outside funding.",
+   "moneyLogic": "Freemium subscription model: the free tier covers most needs, while the paid tier unlocks team collaboration, custom domains, and advanced features. Founders and marketing teams pay for the experience and privacy-friendly approach.",
+   "incomeEvidence": "As of September 2026, ARR is approximately $6 million (per the founder's own account, unverified by TrustMRR or Stripe, counted on a self-reported basis); team of 10, over 2.5 million users.",
+   "cost": "Not disclosed in the original; comparable form SaaS products are estimated at ¥30,000–150,000, covering development, servers, and compliance.",
+   "timeCost": "Not disclosed in the original",
+   "risks": "Revenue is unverified by third parties; the form space is crowded with giants, with intense competition from Typeform, Google Forms, and others; expansion is constrained by cash flow under a bootstrapped model; a 10-person team faces heavy operational pressure supporting 2.5 million users.",
+   "firstStep": "Sign up for Tally's free tier today, build a \"content topic solicitation\" or \"game testing recruitment\" form and embed it in your site, then get the \"form → Webhook → notification\" automation loop working end to end.",
+   "matchScore": 70,
+   "matchReason": "Form tools can be reused for lead collection on content sites and feedback on game portals, and Webhooks connect easily to existing automation pipelines; the gap is that the form space has mature competitors and is not a core track.",
+   "categoryId": 4,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "GetLeadWave",
+    "grade": "C",
+    "url": "https://getleadwave.io/blog/saas-indie-hackers"
+   }
+  },
+  {
+   "id": 171,
+   "boardId": 202,
+   "title": "AI Content Agency",
+   "what": "Productized monthly done-for-you content packages for businesses covering blogs, social media, and email, using AI to draft first versions and human editors to review and approve",
+   "moneyLogic": "Businesses pay a monthly subscription for content packages, outsourcing because they lack an internal content team or want to cut production costs, and get steady output in return",
+   "incomeEvidence": "Author's own account: 6 clients, paying $2000-3500 per month each, for a combined MRR of $15500; packages are 8 blog posts/month for $2000, 15 posts plus social media for $3500, and an enterprise tier at $5000; costs are $400/month for tools and $6000/month for outsourced editors, leaving $9100/month in profit; the 6 × $2000-3500 range is $12000-21000, and $15500 falls within it and is internally consistent, but all of it is self-reported with no third-party verification",
+   "cost": "The original post does not disclose startup costs; comparable estimates run about ¥7000-20000, covering site setup, tool subscriptions, and sample content production; the post does disclose operating costs of $400/month for tools and $6000/month for outsourced editors",
+   "timeCost": "The original post says 20 hours per week, and it can be outsourced",
+   "risks": "Self-reported and unverified; AI content quality fluctuates, causing client churn; outsourced editor management is costly and hard to standardize; only 6 clients, so concentration is high; English deliverables require native-level review",
+   "firstStep": "Document your existing AI content production SOP, produce 3 English samples (1 blog post, 1 social media post, 1 email), and post the service on Upwork to test inquiries",
+   "matchScore": 70,
+   "matchReason": "Reuses an existing AI content production pipeline and experience running content sites; the gaps are B2B enterprise sales, outsourced team management, and English content delivery capability",
+   "categoryId": 22,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "DEV.to author's own account",
+    "grade": "C",
+    "url": "https://dev.to/aiavantage/10-ai-side-hustles-that-actually-pay-in-2026-tested-ranked-7nl"
+   }
+  },
+  {
+   "id": 172,
+   "boardId": 199,
+   "title": "Use RankSpot to Sell Done-for-You 'Get ChatGPT to Mention You' Services",
+   "what": "Connect RankSpot to Claude or ChatGPT via MCP to check how often a brand is mentioned in AI answers, write articles and publish them to the client's blog, then find editors' email addresses for outreach; relaunched on Product Hunt on November 17, 2026 and took the #1 spot of the day",
+   "moneyLogic": "Sell 'get ChatGPT to mention you' services to local small businesses; the article suggests pricing at $99 per article or a ¥299 monthly package, with a cost of only $3 per article; this pricing is the author's suggestion, not verified income",
+   "incomeEvidence": "",
+   "cost": "Not disclosed in the original; about $10 to top up and try it out, RankSpot's official FAQ says most sites spend $30-90 per month with default settings, plus your own ChatGPT Plus at about $20/month",
+   "timeCost": "Not disclosed in the original",
+   "risks": "AI search results change slowly and take weeks to show results, so never promise to be cited within a few days; the effect is not verified by independent testing; outreach emails have low deliverability; local businesses' willingness to pay is unverified; every article must be reviewed manually, and wrong prices or wrong phone numbers will lose customers",
+   "firstStep": "Sign up for RankSpot to get a $1 trial credit, run through the full chain of 'brand AI visibility check → generate article → publish → editor email mining', and produce 1 sample report",
+   "matchScore": 70,
+   "matchReason": "Reuses an AI automation pipeline and content generation and publishing workflow; the gap is a B2B local business sales channel",
+   "categoryId": 24,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "AI Extra Cash / RankSpot official pricing page",
+    "grade": "C",
+    "url": "https://aiextracash.com/tools/rankspot/rankspot-guide/"
+   }
+  },
+  {
+   "id": 173,
+   "boardId": 201,
+   "title": "AI Resume Optimization Service: Targeting Job Seekers in Emerging Markets",
+   "what": "Use AI to generate ATS-optimized resume bullet points in 10 minutes, give free resume reviews on LinkedIn every day to drive traffic, with the first review free and paid reviews afterward; serves job seekers in emerging markets such as India, Nigeria, and Vietnam",
+   "moneyLogic": "Job seekers pay for resume optimization; the first free review builds trust, later reviews are charged per session or as packages, and pricing in local currency lowers the payment barrier",
+   "incomeEvidence": "Author's own account: $140 in month 1, $890 in month 2, $2,400 in month 3, totaling about $3,430 over 90 days, with about 180 hours invested and an effective rate of about $19/hour; after month 3 claims 12 active clients, income trending toward $3,500-4,000 per month, net about $3,200. Note: the month 3 breakdown (44,000 rupees from India, 480,000 naira from Nigeria, 3 million dong from Vietnam, trial client in Indonesia) does not add up to $2,400 at normal exchange rates, and the original figures are internally inconsistent; the author also promotes an AI Money Kit and has a financial interest in selling courses",
+   "cost": "About $50 in tool costs (disclosed in the original as a 90-day total), including AI tool subscriptions",
+   "timeCost": "About 2 hours per day, about 180 hours total over 90 days (disclosed in the original)",
+   "risks": "Income is self-reported only and the breakdown does not reconcile; the author has a financial interest in selling courses and may exaggerate earnings; relies on free traffic from LinkedIn, with high risk from platform rule changes; payment and exchange-rate volatility in emerging markets; intensifying competition from homogenized AI-generated resumes",
+   "firstStep": "Today, use AI to generate 10 ATS resume samples for different roles, post 3 free reviews on LinkedIn, and test traffic conversion",
+   "matchScore": 65,
+   "matchReason": "Reusable AI prompts and batch-generation capability; gaps are overseas job-service operations experience and emerging-market payment channels",
+   "categoryId": 1,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "DEV.to author's own account",
+    "grade": "C",
+    "url": "https://dev.to/lw_y_cc0e8114599c56bc1b44/i-made-2400month-in-90-days-with-an-ai-side-hustle-heres-exactly-what-worked-and-what-didnt-cjf"
+   }
+  },
+  {
+   "id": 174,
+   "boardId": 198,
+   "title": "Darknet Diaries Hacker-Themed Podcast",
+   "what": "Produce an audio podcast telling true stories about hackers and cybersecurity, monetized through Patreon memberships and advertising",
+   "moneyLogic": "Listeners support it with monthly Patreon fees; advertisers buy host-read ad slots on a CPM basis, with pre-recorded CPM in 2026 around $15-30 and host-read around $25-40",
+   "incomeEvidence": "Patreon data read on October 5, 2026: Darknet Diaries earns $6,331 per month from 1,906 supporters, excluding ad revenue; the channel's ad revenue is not disclosed in the source, and the page's generic estimate is 1,000 downloads per episode, 4 episodes per month, two host-read slots for roughly $200-320 per month — an estimate, not actual income",
+   "cost": "Not disclosed in the source; estimated at about ¥1,500-3,500 for similar podcasts, including microphone, interface, and hosting subscription",
+   "timeCost": "Not disclosed in the source",
+   "risks": "Extremely steep long tail: the median episode gets only 27 downloads in its first week, and 85% of independent podcasts don't make money; high barriers in research, interviewing, and editing; ad revenue depends on download scale; Patreon has churn",
+   "firstStep": "This week, pick 3 niche security story topics, use AI to generate an outline and opening lines, record a 5-minute pilot episode, and upload it to a free hosting platform to test the workflow",
+   "matchScore": 55,
+   "matchReason": "Topic selection, scripting, and distribution can reuse an AI content pipeline; the gap is experience in audio production and podcast operations",
+   "categoryId": 14,
+   "issueDate": "2026-12-02",
+   "featured": false,
+   "source": {
+    "name": "Castos",
+    "grade": "B",
+    "url": "https://castos.com/how-much-money-can-podcasters-make/"
    }
   }
  ],
@@ -4139,6 +4454,42 @@
    "source": {
     "name": "Youzan",
     "url": "https://www.youzan.com/cms/article/79105.html"
+   }
+  },
+  {
+   "id": 32,
+   "boardId": 47,
+   "title": "Meshia Claims $100,000 in Revenue in 4 Weeks, Unverified",
+   "reason": "Based solely on a claim by the founder in a single Product Hunt comment that the company earned $100,000 in 4 weeks, with no payment data, no journalist verification, and no documentation; it is also unclear whether the figure includes revenue from reselling compute. Aiolum rates it Grade D, single source. Its website also features an unverified wall of big-name client logos, which should not be cited as verified revenue.",
+   "categoryId": 2,
+   "issueDate": "2026-12-02",
+   "source": {
+    "name": "Aiolum",
+    "url": "https://aiolum.com/story/meshia/"
+   }
+  },
+  {
+   "id": 33,
+   "boardId": 46,
+   "title": "AI Task-Farming Scam: You Must Deposit Money Before You Can Withdraw",
+   "reason": "The 'gamified task scam' described by the FTC: small payouts are given first to build trust, then money is extracted under the guise of requiring a top-up or crypto deposit to unlock withdrawals; in the first half of 2024, there were about 20,000 such reports in the U.S., with losses exceeding $220 million; any scheme that requires you to deposit money before you can withdraw is a scam, and the profit screenshots posted in groups are mostly shills",
+   "categoryId": null,
+   "issueDate": "2026-12-02",
+   "source": {
+    "name": "Rubric / FTC",
+    "url": "https://www.rubric.world/guides/ai-training-job-scams"
+   }
+  },
+  {
+   "id": 34,
+   "boardId": 45,
+   "title": "AI Training Job Upfront-Fee Scam",
+   "reason": "Legitimate AI training platforms hire for free and pay weekly or biweekly via Stripe, Wise, or PayPal; any that charge a registration fee, training fee, deposit, or equipment fee, ask for bank login or Social Security number, or interview only on Telegram or WhatsApp is a scam—money should only flow to the job seeker",
+   "categoryId": null,
+   "issueDate": "2026-12-02",
+   "source": {
+    "name": "AI Training Jobs Finder",
+    "url": "https://www.aitrainingjobsfinder.com/blog/ai-training-job-scams-2026"
    }
   }
  ]
