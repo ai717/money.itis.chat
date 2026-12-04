@@ -1,7 +1,7 @@
 window.FALLBACK_DATA_EN = {
   "site": "Money Project Library",
   "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
-  "exportedAt": "2026-12-02T10:43:46+08:00",
+  "exportedAt": "2026-12-04T10:42:58+08:00",
   "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
   "categories": [
     {
@@ -249,6 +249,13 @@ window.FALLBACK_DATA_EN = {
       "id": 13,
       "date": "2026-12-02",
       "projectCount": 14,
+      "warningCount": 3,
+      "status": "done"
+    },
+    {
+      "id": 14,
+      "date": "2026-12-04",
+      "projectCount": 17,
       "warningCount": 3,
       "status": "done"
     }
@@ -3789,7 +3796,7 @@ window.FALLBACK_DATA_EN = {
       "matchReason": "The DOIN mini-game portal and AI automation pipeline can be reused directly, and the marginal cost of monetizing owned traffic is extremely low",
       "categoryId": 5,
       "issueDate": "2026-12-02",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "Pixel Game Craft",
         "grade": "C",
@@ -4080,6 +4087,380 @@ window.FALLBACK_DATA_EN = {
         "name": "Castos",
         "grade": "B",
         "url": "https://castos.com/how-much-money-can-podcasters-make/"
+      }
+    },
+    {
+      "id": 175,
+      "boardId": 224,
+      "title": "AI-Native Programmatic SEO Micro-Tool Site: Niche Language Translation",
+      "what": "Build a single-function AI translation micro-tool site (targeting ancient/niche languages), mass-generate programmatic landing pages, use Reddit for cold start to get initial real traffic, then have AI read Google Search Console data nightly to auto-optimize titles, add pages, and discover new demands.",
+      "moneyLogic": "Three revenue streams: display ads (traffic monetization), affiliate commissions (recommending related tools/services), and user donations; rely on long-tail SEO traffic for ad impressions and clicks, with top pages contributing most revenue.",
+      "incomeEvidence": "Author self-reports: MRR ~$3,853 (daily revenue $126.84); ARR definitions inconsistent: dashboard shows ARR $40,238, article FAQ claims $46K ARR; using MRR as baseline and noting definition inconsistency.",
+      "cost": "Original discloses: upfront ~$200-500 (domain ~$12, Cloudflare Pages/Vercel free tier, LLM pay-per-call); main cost is time and patience.",
+      "timeCost": "Original does not disclose daily hours; emphasizes nightly AI auto-iteration, persistence for 90+ days to see results, first 3 months near-zero revenue.",
+      "risks": "Near-zero revenue first 3 months, most can't reach inflection point; 90% of AI-generated pages get zero traffic; Google algo changes can zero out overnight; improper Reddit promotion risks ban; translation quality depends on LLM, niche language accuracy questionable.",
+      "firstStep": "Today, use keyword tools (e.g., Ahrefs/free Ubersuggest) to research search volume and competition for long-tails like 'Old English translation/Latin translation/Old Norse translation', confirm first 10-20 niche keywords suitable for landing pages.",
+      "matchScore": 85,
+      "matchReason": "Can reuse AI automation pipeline, programmatic SEO and content production capabilities, and user already has tool-site/info-site ops experience; just apply existing pipeline to niche translation vertical.",
+      "categoryId": 6,
+      "issueDate": "2026-12-04",
+      "featured": true,
+      "source": {
+        "name": "Launchyard",
+        "grade": "B",
+        "url": "https://launchyard.dev/blog/micro-saas/how-to-build-an-ai-native-seo-microsaas-in-2026"
+      }
+    },
+    {
+      "id": 176,
+      "boardId": 218,
+      "title": "Individual develops WeChat mini-game with Claude Code, monetizes via rewarded video ads",
+      "what": "Solo developer wrote all code with Claude Code, built 380-level pure Canvas pixel-art casual puzzle WeChat mini-game \"Ant Moving Pictures\", no IAP, no game license required, monetizes solely via ads.",
+      "moneyLogic": "Players voluntarily watch rewarded video ads for help when stuck; WeChat Traffic Owner platform settles ad revenue by impressions/clicks; over 90% of revenue from rewarded videos.",
+      "incomeEvidence": "Author states: last 7 days (Nov 13-19) revenue ¥16,090.34, cumulative ¥16,909.79; single-day peak Nov 16 ¥3,016; typical daily ~¥2,000; first ad day only ¥3.65; Nov 16 rewarded ads ¥2,818.59, interstitial ¥21.84.",
+      "cost": "Original discloses: WeChat certification fee personal ¥30/year + Claude Code subscription fee (amount undisclosed), no other costs.",
+      "timeCost": "Original does not disclose total hours; filing and launch took ten to twenty days.",
+      "risks": "Revenue highly volatile (first day ¥3.65 → single day ¥3,016), heavily dependent on platform's one-time new game seed recommendation and search ranking; daily retention ~46%, over half of players need new user replenishment; review rejected twice; personal entity max 5 mini-programs/games; WeAnalytics free tier only collects 5,000 reports per day.",
+      "firstStep": "Today register WeChat mini-game personal entity account (certification ¥30/year), use Claude Code to build a minimal pixel-art puzzle level demo, run through dev-to-review-to-launch flow.",
+      "matchScore": 85,
+      "matchReason": "Has DOIN mini-game portal and development experience, familiar with AI tools and automation pipelines, can directly reuse mini-game distribution channels and AI code generation capabilities.",
+      "categoryId": 5,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "Juejin (author Benshan Debiao)",
+        "grade": "C",
+        "url": "https://juejin.cn/post/7710433033853911066"
+      }
+    },
+    {
+      "id": 177,
+      "boardId": 217,
+      "title": "AI-generated anthropomorphic pet short drama videos",
+      "what": "Use AI tools to generate virtual pet avatars, apply anthropomorphic short drama scripts like palace intrigue, domineering CEO, and workplace life, produce series of short videos and publish to Douyin/Xiaohongshu/WeChat Video Account.",
+      "moneyLogic": "Brands (mini-games, pet snacks, etc.) pay ad fees for end-card placements or in-plot integrations; earn commissions via showcase e-commerce; some similar accounts also monetize by charging ¥198 for disciple-taking courses.",
+      "incomeEvidence": "Author claims side-hustle monthly income can stabilize around ¥20,000 in good months (no bill evidence)",
+      "cost": "Original: most AI tools' monthly VIP costs only tens of yuan; creator Maodali spends ~¥400/month on software memberships (Doubao, Jimeng, etc.).",
+      "timeCost": "Original did not disclose",
+      "risks": "Production method easily copied, severe homogenization; limited account scale, major brands not yet proactively approaching; course monetization quality varies; AI-generated footage unstable requiring repeated generation and selection; platforms may crack down on low-quality AI batch content.",
+      "firstStep": "Today use Jimeng/Doubao to generate 3-5 sets of anthropomorphic pet avatars to test output stability, and deconstruct 2-3 top peer accounts' topic structures and integration methods.",
+      "matchScore": 85,
+      "matchReason": "Reuse AI content production pipeline, short video distribution experience, mini-game advertiser resources; only need to add pet vertical topic selection and anthropomorphic scriptwriting capabilities.",
+      "categoryId": 10,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "36Kr / Tianxia Wangshang",
+        "grade": "B",
+        "url": "https://www.36kr.com/p/3463749216933505"
+      }
+    },
+    {
+      "id": 178,
+      "boardId": 221,
+      "title": "Text Idle RPG 'Harpagia' Cold-Started via Single Reddit Post, Monetized Through IAP",
+      "what": "Developed a free text-based idle RPG for iOS/Android (16 skills, 100+ monsters, offline earnings, no forced rebirth), monetized via optional IAP in the $2-10 range, launched with zero promotion, growth exploded from a single Reddit post.",
+      "moneyLogic": "Players download for free, voluntarily pay $2-10 IAP to accelerate progress, unlock content, or support the developer; ~6% user conversion, annualized ARPU over $3.",
+      "incomeEvidence": "Author's self-report: past year monthly average ~$13,000 (yearly ~$155,000); first month ~$150, second month cumulative ~$1,500; after Reddit post monthly revenue jumped from ~$1,000 to ~$10,000.",
+      "cost": "Author's self-reported monthly operating cost ~$500 (including assets, outsourced art, subscription services, etc.), excluding Apple/Google cuts, taxes, and author's own time; zero paid ad spend during launch.",
+      "timeCost": "Original text does not disclose daily hours; author developed part-time while employed, quit to go full-time after monthly income exceeded $10,000, solo long-term maintenance of dual platforms + content updates + player market.",
+      "risks": "Figures are founder self-reported, not independently audited; high revenue volatility, heavily dependent on community attention; Reddit subreddits restrict self-promotion, repeat posts easily rejected; IAP design perceived as pay-to-win would damage trust; solo maintenance of dual platforms + content updates + operations costly, Bus Factor=1.",
+      "firstStep": "Today download and play through 'Harpagia' (search Harpagia on App Store/Google Play), record core loop, IAP triggers, and retention design, output a one-page competitive analysis note.",
+      "matchScore": 78,
+      "matchReason": "Owns DOIN mini-game portal and mini-game development experience, can reuse distribution channels, user pool, and tech stack; AI toolchain can assist art/copy/level generation, reducing solo maintenance costs; but need to fill gaps in mobile native packaging and IAP compliance experience.",
+      "categoryId": 5,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "Oddig / Starter Story",
+        "grade": "B",
+        "url": "https://oddig.com/harpagia-idle-rpg-reddit-growth.html"
+      }
+    },
+    {
+      "id": 179,
+      "boardId": 214,
+      "title": "Substack Newsletter Teaching Creators Monetization: Five Stacked Revenue Streams",
+      "what": "Operate a paid Substack newsletter teaching creators how to monetize; revenue sources include paid subscriptions, brand sponsorships, digital products ($97 workshop, $597 bootcamp), affiliate referrals and Substack referral rewards, and 1-on-1 consulting.",
+      "moneyLogic": "Creators pay for subscriptions to access monetization tutorials; brands sponsor to reach the creator audience; students buy workshops/bootcamps to learn monetization skills; affiliate commissions and platform referral rewards; high-net-worth clients purchase 1-on-1 consulting.",
+      "incomeEvidence": "Author self-reports: Month 1 $0; Month 2 $387 (7 paid subscribers); Month 3 $2,840 (paid subscriptions $1,340 + brand sponsorship $1,500); Month 4 $8,200 (digital products $4,559 + brand sponsorship $2,100 + paid subscriptions $1,541); Month 5 $14,700; Month 6 $27,400 (digital products $13,134 + brand sponsorship $6,500 + paid subscriptions $3,866 + affiliate & referral $2,400 + consulting $1,500). Month 6 had 214 paid subscribers ($9.70/month or $97/year), ~42,000 total subscribers. Months 7-12 details behind paywall unverified; author also claims peak single month of $119,000 not directly citable.",
+      "cost": "Original does not disclose specific startup amount, states \"startup near zero cost\"; operating cost is Substack 10% of subscription revenue + Stripe fees.",
+      "timeCost": "Author self-reports ~2 hours actual work per day in later stages; early stage not disclosed.",
+      "risks": "Very low revenue in first 3 months (Month 1 $0, Month 2 only $387); highly dependent on LinkedIn for initial trust and Substack referral mechanism for acquisition; sponsorship revenue volatile; platform takes 10% + payment fees; single self-reported data not third-party verified.",
+      "firstStep": "Register a Substack account today, define the \"teaching creators monetization\" niche positioning and outline, and write and publish the first free sample article to test formatting.",
+      "matchScore": 70,
+      "matchReason": "Can reuse content site operations and AI content production capabilities, but need to build English personal brand and LinkedIn operations as new skill trees.",
+      "categoryId": 7,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "How We Grow (Substack)",
+        "grade": "C",
+        "url": "https://howwegrowtoday.substack.com/p/newsletter-income-breakdown-12-months"
+      }
+    },
+    {
+      "id": 180,
+      "boardId": 212,
+      "title": "AI Rewrite TikTok Slides Mac Tool, Tiered Pricing Lifetime License",
+      "what": "Develop a Mac desktop app with a built-in agent that scrapes viral TikTok slides in the same niche, AI-reorganizes and generates new content per user style for publishing.",
+      "moneyLogic": "Marketers/content creators pay for lifetime license buyout (tiered pricing rising 99/249/299 USD), leveraging hackathon leaderboard exposure to convert hesitant buyers, no subscription no backend revenue share.",
+      "incomeEvidence": "TrustMRR verified via Stripe (synced 2026-11-26): 4-day cumulative gross revenue 16,658 USD from 2026-11-23 to 26 (Nov 23: 6,312 USD, Nov 24: 5,302 USD), once topped 5,976-participant hackathon leaderboard #1 (Indie Hackers data).",
+      "cost": "Apple Developer annual fee ~99 USD/year (noted in report tool stack, not founder disclosed); remaining dev costs not disclosed in source.",
+      "timeCost": "Not disclosed in source",
+      "risks": "4-day peak driven by hackathon leaderboard, not sustainable demand, post-hype retention unknown; no subscription model = no recurring revenue, growth stops once tiered price caps at 299 USD; heavy reliance on TikTok platform rules and API policy change risk; solo dev maintenance pressure high.",
+      "firstStep": "Today register Apple Developer account ($99/year), build macOS/SwiftUI minimal prototype: input TikTok slides link → AI rewrite → export video/images, validate core pipeline.",
+      "matchScore": 65,
+      "matchReason": "Can reuse AI content production pipeline and automation experience, but lacks Mac native dev and TikTok ecosystem ops experience, need to fill skill gaps.",
+      "categoryId": 2,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "OPC Report 2026-11-29",
+        "grade": "B",
+        "url": "https://opcreport.cn/opc-report-2026-11-29-1125/"
+      }
+    },
+    {
+      "id": 181,
+      "boardId": 208,
+      "title": "AI-Generated UGC Ad Creative SaaS",
+      "what": "Use AI to generate realistic UGC-style videos and images for brands and agencies to use in ads and social media placements.",
+      "moneyLogic": "Subscription SaaS: brands and agencies pay monthly (Starter $49, Growth $110, Pro $140) to use AI-generated UGC ad creatives.",
+      "incomeEvidence": "TrustMRR verified via Stripe: 2026-12-03 MRR $61,900, 990 subscribers; last 30 days revenue $11,300 (~13% of MRR); Nov 2025 $99,900, Dec 2025 $50,300, Oct 2026 only $2,500, cumulative $195,000",
+      "cost": "Original text did not disclose",
+      "timeCost": "Original text did not disclose",
+      "risks": "MRR severely diverges from recent cash flow (last 30 days revenue only ~13% of MRR); must treat MRR as subscription snapshot not recent cash; founder has listed for sale, may have lost growth momentum; AI UGC ad space extremely crowded; 30% profit margin per founder unverified; public monthly revenue dropped from $99,900 in Nov 2025 to $2,500 in Oct 2026, no public records for 9 months in between, growth sustainability doubtful.",
+      "firstStep": "Today use existing AI video models (e.g., Kling, Runway, Hailuo) to generate 3-5 UGC-style ad clips, run small test ads to verify conversion rates and acquisition costs.",
+      "matchScore": 65,
+      "matchReason": "Can reuse AI content generation pipeline and model calling experience, but need to build B2B SaaS sales, customer success, and ad operations capabilities.",
+      "categoryId": 2,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/speel/"
+      }
+    },
+    {
+      "id": 182,
+      "boardId": 223,
+      "title": "GEO Agency: Generative Engine Optimization for B2B Brands",
+      "what": "Enable mainstream AI answers to accurately mention and recommend client brands through unified product descriptions, technical SEO fixes, building comparison pages and topic clusters, and securing third-party citations.",
+      "moneyLogic": "B2B SaaS and e-commerce brands pay monthly ($2.5k-20k+/month) or per project to purchase services that secure accurate mentions and recommendations in AI-generated answers.",
+      "incomeEvidence": "",
+      "cost": "Original source did not disclose (mainly time, monitoring tools, and content production costs).",
+      "timeCost": "Original source did not disclose.",
+      "risks": "Weak outcome measurement: being mentioned ≠ signups/orders; most agencies don't publish pricing and have high customization; AI citation rules change rapidly; some agencies lack third-party reviews or named client cases, making verification difficult before signing; the benchmark author is Miraa's own agency, creating a conflict of interest.",
+      "firstStep": "Today, use free models (e.g., Perplexity/ChatGPT) to search 3-5 niche B2B vertical keywords, observe AI answer citation sources and structure, and assess whether existing content sites/automation capabilities can replicate core GEO actions.",
+      "matchScore": 55,
+      "matchReason": "Can reuse AI content production and automation pipeline skills, but need to fill gaps in B2B sales, agency operations, technical SEO, and third-party media resources—unfamiliar capability trees.",
+      "categoryId": 36,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "Miraa",
+        "grade": "B",
+        "url": "https://www.miraa.io/blog/best-generative-engine-optimization-agencies"
+      }
+    },
+    {
+      "id": 183,
+      "boardId": 220,
+      "title": "Xiaohongshu Virtual Resource Store: One Product Plus Hundreds of Notes Driving Traffic to Sell Digital Documents",
+      "what": "Open a virtual resource store on Xiaohongshu, where a single product (e.g., a digital resource) is paired with 400+ notes to drive traffic and sell digital files. The author built a custom workbench to batch-observe competitor notes and write copy centrally, but the publishing step is still done manually on a phone.",
+      "moneyLogic": "Buyers pay for organized digital resource files; digital files are produced once and sold repeatedly, with marginal cost approaching zero.",
+      "incomeEvidence": "Author states: income started in April, July single month neared ¥30,000, cumulative withdrawals across months total ~¥110,000 (figure is sum of withdrawal amounts, not net profit after costs, and peak season performance should not be taken as typical level)",
+      "cost": "Original text did not disclose",
+      "timeCost": "Original text did not disclose",
+      "risks": "High platform category policy risk (categories reclaimed, stores exited); malicious reporting and violation takedowns by virtual-resource competitors are frequent; demand is strongly seasonal (summer vacation peak, large gap in off-season); looking only at \"want count\" misjudges, must check actual transactions; income is a single person's self-report relayed twice, no original post billing screenshots verified.",
+      "firstStep": "Today, search target niche (e.g., \"postgraduate exam materials\", \"teacher qualification notes\") on Xiaohongshu for Top 20 notes, record their title structure, cover style, private-domain guiding / cart-linking methods, build a competitor note library.",
+      "matchScore": 55,
+      "matchReason": "Can reuse AI content production and automated competitor observation capabilities, but Xiaohongshu operations, virtual resource product selection, and manual phone publishing are entirely new skill trees, and platform policy risk is high.",
+      "categoryId": 3,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "Baiya Lab 生财日报",
+        "grade": "C",
+        "url": "https://baiyalab.com/sidehustle/daily/2026-11-04/"
+      }
+    },
+    {
+      "id": 184,
+      "boardId": 211,
+      "title": "LinkedIn AI Agent Automated B2B Lead Gen SaaS",
+      "what": "LinkedIn AI Agent for B2B sales: automatically discovers buying signals, mines prospects, runs conversational follow-ups, and books meetings.",
+      "moneyLogic": "SaaS subscription, three tiers (Discovery €49/mo, Pro €97/mo, Agency €167/mo); B2B sales teams pay to improve prospecting efficiency.",
+      "incomeEvidence": "TrustMRR verified via Stripe: 2026-12-03 MRR $12,100, 86 subscriptions; Apr 2026 $1,900, Jul $3,500, Aug $7,300, Sep $9,600, Oct $11,300; cumulative revenue $53,000; 30-day MRR growth +20.7%.",
+      "cost": "Not disclosed in source",
+      "timeCost": "Not disclosed in source",
+      "risks": "Third-party LinkedIn automation may violate platform terms, a category-level policy risk; larger verified competitors exist in the same space, intense competition; only 86 customers, losing a few deals hurts significantly; high MRR volatility (dropped to $9,700 on 11/28), revenue ≠ profit.",
+      "firstStep": "Today, manually run the full 'find buying signals → send first message → book meeting' flow on your own LinkedIn account, log time per step and reply rate; validate demand authenticity before assessing automation compliance boundaries.",
+      "matchScore": 55,
+      "matchReason": "Reuses AI tool and automation pipeline experience, but lacks LinkedIn platform rules and B2B sales domain knowledge, requiring learning from scratch.",
+      "categoryId": 2,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/mimikflow/"
+      }
+    },
+    {
+      "id": 185,
+      "boardId": 210,
+      "title": "AEO Dashboard: AI Platform Visibility Tracking & Optimization Tool",
+      "what": "Provides an AEO (AI SEO) dashboard that tracks website visibility across major AI platforms, supporting competitor analysis, citation building, and content optimization.",
+      "moneyLogic": "SaaS subscription model with four tiers: Starter, Pro, Agency, and Agency Plus; acquires users with a free first report (no credit card required) then converts to paid subscriptions.",
+      "incomeEvidence": "TrustMRR verified via Stripe: 30-day revenue of $51,800 as of 2026-12-03, MRR $54,700, 220 subscriptions; lifetime revenue $380,000; September 2026 monthly $45,500, October $54,600; MRR dropped from $45,600 to $40,000 on Oct 29 then recovered to $54,700.",
+      "cost": "Not disclosed in source",
+      "timeCost": "Not disclosed in source",
+      "risks": "Crowded AEO tool space with many competitors; high revenue volatility (MRR once dropped over 12% in a single month); revenue is not profit, operating costs unknown; relies on free report for acquisition, conversion rate uncertain; platform algorithm changes could invalidate visibility metrics.",
+      "firstStep": "Today, sign up for Rank Prompt's free first report to test its AEO dashboard data sources and report structure, evaluating feasibility and differentiation angles for building your own.",
+      "matchScore": 55,
+      "matchReason": "Have content site and AI automation pipeline experience, can reuse content production and SEO knowledge, but need to build SaaS tool and AI platform data scraping capabilities from scratch; moderate tech stack overlap with existing assets.",
+      "categoryId": 2,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/rank-prompt/"
+      }
+    },
+    {
+      "id": 186,
+      "boardId": 215,
+      "title": "Business Interview Podcast + Short Video Clip Distribution + Newsletter Sponsorship Monetization",
+      "what": "Produce long-form business interview audio podcasts, edit each episode into 30-40 short videos daily for distribution to Instagram, TikTok, YouTube Shorts and other platforms to drive traffic, while operating a 320,000-subscriber Newsletter selling sponsorship ad slots.",
+      "moneyLogic": "Main revenue comes from podcast CPM ads (brands pay per thousand downloads, average $30-40) and Newsletter sponsorship slots (dedicated email $7,000-10,000/issue, banner $3,000-5,000/issue), relying on high-value audience premium in the business niche rather than platform revenue share.",
+      "incomeEvidence": "Author states: podcast annual revenue slightly over $1 million, monthly downloads 2.4-2.5 million, CPM $30-35 (negotiable up to $40); Newsletter dedicated email $7,000-10,000/issue, banner $3,000-5,000/issue, 320,000 subscribers.",
+      "cost": "Author states annual social media operations expenditure approx $400,000 (including in-house editing team salaries); podcast production individual cost not disclosed in original.",
+      "timeCost": "Not disclosed in original",
+      "risks": "Scale extremely atypical (million-level monthly downloads), heavy labor costs ($400,000+/year), CPM highly dependent on business niche and negotiation skills, requires sustained high output to maintain daily 30-40 short video distribution volume, small podcasts lack bargaining power.",
+      "firstStep": "Today, pick an existing Chinese long-form interview or in-depth article from your content site, use AI editing tools to cut into 5 60-second vertical short videos, post to WeChat Channels to test completion rate and follower acquisition cost.",
+      "matchScore": 45,
+      "matchReason": "Can reuse short video batch editing distribution pipeline and AI content production capabilities, but subject matter (business interviews) does not overlap with existing Chinese entertainment/info site audience, need to build English business niche IP and ad sales channels from scratch.",
+      "categoryId": 14,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "Net Influencer",
+        "grade": "C",
+        "url": "https://www.netinfluencer.com/success-story-host-scott-clary-breaks-down-how-his-podcast-generates-over-1m-usd-a-year/"
+      }
+    },
+    {
+      "id": 187,
+      "boardId": 213,
+      "title": "Etsy Digital Invitation Shop: 200,000 Orders in 10 Years",
+      "what": "Sells downloadable printable digital invitations (weddings, baby showers, birthdays, etc.) on Etsy, focusing on ~$6 per single invitation and upselling with matching accessories and bundles to increase AOV.",
+      "moneyLogic": "Buyers pay for instantly downloadable printable invitation files for weddings/parties and other occasions; sellers use single invitations as traffic drivers, then upsell with extras like thank-you cards, place cards, banners, and a $42.98 bundle.",
+      "incomeEvidence": "Article estimates: 2,187 orders in last 30 days × ~$6 avg price ≈ $13,122 gross revenue (article estimate, not seller-disclosed; mostly discounted sales, actual AOV may be below $6)",
+      "cost": "Original does not disclose startup costs; only operating costs disclosed: Etsy 6.5% transaction fee per order + ~3% + $0.25 payment fee, $0.20 per listing to publish/renew.",
+      "timeCost": "Original does not disclose",
+      "risks": "Sales halved YoY (YoY -50%); heavily reliant on discount-driven volume; Etsy search algorithm changes directly impact traffic; new shops struggle to gain traction without reviews; gross revenue ≠ profit (platform fees exceed $1,200/month); 10-year accumulation result, new shops cannot replicate same scale.",
+      "firstStep": "Today, register an Etsy buyer account, search \"printable wedding invitation\", study the top 50 listings' pricing, title keywords, thumbnail styles, and review pain points, and build a competitor analysis table.",
+      "matchScore": 45,
+      "matchReason": "User excels at content sites and AI content production, but cross-border Etsy digital products are a completely new track, requiring learning platform rules, SEO, English copywriting, and customer service systems; limited reusability.",
+      "categoryId": 3,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "aigoru.store",
+        "grade": "B",
+        "url": "https://www.aigoru.store/2026/11/how-6-dollar-invitation-shop-201500-etsy-sales.html"
+      }
+    },
+    {
+      "id": 188,
+      "boardId": 222,
+      "title": "Expired Domain Backlink Authority Trading (Domain Investment/Refurbishment)",
+      "what": "Bid on expired domains with genuine backlink authority (DR, referring domains) on platforms like GoDaddy Auctions, then list them on secondary markets such as Afternic or Dan.com for sale to SEO practitioners who need backlink authority for site building.",
+      "moneyLogic": "Buyers are SEO practitioners who pay for expired domains with real backlink authority to quickly build sites and gain ranking traffic; sellers profit from the spread between purchase and sale prices minus platform commissions and renewal costs.",
+      "incomeEvidence": "DomCop case: bought for $317, sold 4 months later for $9,380, net profit $7,187 (~22x); registered for $11, sold 6 months later for $2,650. Power Domaining 12 Flippa live deals netted $116-$2,255; Publications.net held 3 years net loss $5.5. NameBio 2025 ~190,300 transactions totaling over $244 million.",
+      "cost": "Cases show per-domain acquisition cost ranges $11-$317 (incl. membership fees); must pay renewal fees during holding period; unsold domains burn money yearly (original text gave no specific renewal prices).",
+      "timeCost": "Original text did not disclose daily/weekly hours; case holding periods range 1 month to 6 years, mostly 1-10 months.",
+      "risks": "Annual sell-through rate only ~2-3% (only 2-3 of 100 domains sell per year), renewal costs eat thin margins; platform commissions are significant; severe survivorship bias (public cases mostly winners); expired domains may carry spam backlinks or search engine penalty history, requiring individual audit of backlink quality and history.",
+      "firstStep": "Today register an account on GoDaddy Auctions, set a budget cap (e.g., $500), use Ahrefs/SEMrush free tier to audit backlink profiles of 3-5 soon-to-expire domains with DR>30 and referring domains>50, record acquisition cost and estimated resale price for paper simulation.",
+      "matchScore": 35,
+      "matchReason": "User excels at content sites, mini-games, and AI content production, but lacks domain valuation, backlink auditing, and SEO backlink authority trading skill trees, resulting in low reusability.",
+      "categoryId": 8,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "SEO Domains",
+        "grade": "B",
+        "url": "https://seo.domains/seo-resources/domain-flipping/domain-flipping-case-studies-numbers/"
+      }
+    },
+    {
+      "id": 189,
+      "boardId": 219,
+      "title": "WeChat Mini Program 'Qian Xiao Qian' Monetization Log via Traffic Owner Ad Revenue Sharing",
+      "what": "An individual developer used AI assistance to develop a WeChat Mini Program fortune-stick drawing tool, launched it on the Traffic Owner platform for ad revenue sharing monetization, with zero promotion relying entirely on organic search traffic.",
+      "moneyLogic": "WeChat Traffic Owner ad revenue sharing: users view/click ads within the mini program, advertisers pay WeChat, and WeChat shares revenue with developers based on impressions/clicks.",
+      "incomeEvidence": "Author states: 77 days since launch, cumulative ad revenue ¥131.06, cost ¥129, net profit ¥2.06; last 7 days eCPM ¥4.02, CTR 1.13%.",
+      "cost": "¥129 (server ¥99 + WeChat Mini Program certification ¥30), as disclosed in original.",
+      "timeCost": "3-month span, actual 31 working days invested, 77 git commits; core development period July 20 - August 10, maintenance thereafter.",
+      "risks": "eCPM continues declining due to traffic structure dilution; almost no organic traffic without promotion, multiple developers in comments report same cost never breaking even; relying on WeChat group giveaways (Luckin Coffee coupons) to sustain DAU suspected of manufacturing repeat visits; platform rule changes may further compress revenue share; a cautionary case study with no replicable profitability.",
+      "firstStep": "Today register a similar tool-type mini program account in WeChat Mini Program backend (requires ¥30 certification), and use AI to generate a minimal fortune-stick page prototype, validate the shortest 'develop-submit-launch-enable Traffic Owner' loop.",
+      "matchScore": 35,
+      "matchReason": "User has independent development and AI tool experience to reuse the dev workflow, but the monetization model (WeChat Traffic Owner) has low synergy with existing assets (content site/mini game portal/SEO sites), and the case itself is a loss-making control group, reference value mainly for pitfall avoidance rather than replication.",
+      "categoryId": 4,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "Guibai (author Haoshimin_)",
+        "grade": "C",
+        "url": "https://guibai.dev/a/7700157486075035683/"
+      }
+    },
+    {
+      "id": 190,
+      "boardId": 209,
+      "title": "Laper: AI Screenwriting Software for Professional Screenwriters",
+      "what": "AI screenwriting software for professional screenwriters, handling script formatting, structure visualization, and production breakdown, without replacing the author's voice; positioned as an all-in-one creative app for screenwriters, directors, and storyboard artists.",
+      "moneyLogic": "Subscription SaaS: professional screenwriters, directors, and storyboard artists pay monthly/annually for three tiers — Plus ($24/mo), Pro ($70/mo), Max ($120/mo).",
+      "incomeEvidence": "TrustMRR verified via Stripe: as of 2026-12-03 MRR $46,000, 1,400 subscribers; last 30 days revenue $50,000; cumulative revenue $251,000; Oct 2026 $53,500, Nov 2026 $50,700; MRR peaked at $54,000 on Nov 12 then fell back to $46,000.",
+      "cost": "Not disclosed in source (self-funded, 2-5 person team, stack: React/TypeScript, Supabase/Postgres, Go, Docker).",
+      "timeCost": "Not disclosed in source.",
+      "risks": "Revenue not profit (costs undisclosed); MRR declining trend (peak $54k fell to $46k); listed for sale suggests founder may exit; vertical niche market ceiling limited; SEO + content acquisition dependent on platform algorithms; requires full-stack tech stack and deep screenwriting industry domain knowledge.",
+      "firstStep": "Today, use Laper's free tier to run a full 'import script → structure visualization → production breakdown' workflow, record real paid pain points of professional screenwriters, then decide if the vertical positioning is worth pursuing.",
+      "matchScore": 35,
+      "matchReason": "User excels at content sites and mini-games; this project is a vertical SaaS requiring screenwriting industry IP and complex product iteration, low reuse of existing assets.",
+      "categoryId": 2,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/laper/"
+      }
+    },
+    {
+      "id": 191,
+      "boardId": 216,
+      "title": "Former Big Four Auditor Transitions to Upwork AI Data Consulting",
+      "what": "Leveraging PwC audit background and CPA credentials, takes on enterprise data integration, BI dashboard building, AI automation implementation and training consulting projects on Upwork, gradually building OBIS consulting firm.",
+      "moneyLogic": "Enterprise clients pay to solve data silos, lack of real-time decision dashboards, and need for compliant AI automation implementation; charged per project or retainer, platform fees separate.",
+      "incomeEvidence": "Business Insider reviewed Upwork records showing: approx. 3.5 years, 131 contracts, Upwork cumulative revenue near $470,000 (March 2024 historical snapshot, Upwork channel only)",
+      "cost": "Original text did not disclose",
+      "timeCost": "Original text did not disclose",
+      "risks": "Heavily dependent on founder's Big Four background and CPA credentials; AI only assists delivery, cannot replace professional judgment and compliance responsibility; revenue is historical cumulative not monthly expectation; Upwork fees and peer competition drive prices down; need to continuously acquire enterprise-trust orders.",
+      "firstStep": "Today search Upwork for keywords like 'data analytics consulting' 'AI automation', filter last 30 days closed deal volume and average order value, assess if there's entry point without credentials.",
+      "matchScore": 25,
+      "matchReason": "Core relies on Big Four audit credentials and offline enterprise trust network; user's existing Chinese content sites, mini-game development, and AI content pipeline hard to directly reuse; belongs to entirely new skill tree and unfamiliar offline track.",
+      "categoryId": 1,
+      "issueDate": "2026-12-04",
+      "featured": false,
+      "source": {
+        "name": "AI Side Hustles / Business Insider",
+        "grade": "B",
+        "url": "https://aisidehustles.lumexforge.com/case/jacqueline-destefano-tangorra-obis-upwork-ai-freelance"
       }
     }
   ],
@@ -4490,6 +4871,42 @@ window.FALLBACK_DATA_EN = {
       "source": {
         "name": "AI Training Jobs Finder",
         "url": "https://www.aitrainingjobsfinder.com/blog/ai-training-job-scams-2026"
+      }
+    },
+    {
+      "id": 35,
+      "boardId": 50,
+      "title": "Xianyu Selling Membership Sub-accounts '¥390,000': Theoretical Gross Profit Packaged as Monthly Income",
+      "reason": "The original author only experienced one card-opening transaction and observed the seller's listed price, calculating a theoretical gross profit of ¥39 per transaction; '¥390,000' is a hypothetical figure assuming 10,000 cumulative transactions, with no actual monthly income statement. Interested-user counts and review counts cannot be treated as transaction volume. There are also negative reviews about sub-accounts being removed, and the risk of platform rule changes tightening restrictions—once rules change, the price gap disappears. This belongs to the category of get-rich-quick promotion that only calculates theoretical gains without real income evidence.",
+      "categoryId": 19,
+      "issueDate": "2026-12-04",
+      "source": {
+        "name": "Baiya Lab Caijing Daily",
+        "url": "https://baiyalab.com/sidehustle/daily/2026-11-05/"
+      }
+    },
+    {
+      "id": 36,
+      "boardId": 49,
+      "title": "Pay Upfront for Fake Orders, Rent Out WeChat Accounts, Recruit Friends into Groups: WeChat Security Center Names Four 'Part-Time Job' Traps",
+      "reason": "WeChat Security Center official warning: ① Earn commissions by topping up apps for fake orders; the app crashes when you try to withdraw — fake ordering is illegal and mostly fraud; ② Rent out your WeChat account for rent money; the account will be used for money laundering, fraud, and other criminal activities; ③ Use your own identity to help unban someone else's banned account; you may become an accomplice to cybercrime; ④ Invite friends into groups as an 'introducer'; if the group is used for crime, the introducer is equally implicated. Official summary: Don't do jobs that require you to pay first, don't do illegal jobs, don't do jobs that promise 'returns without doing any work.'",
+      "categoryId": null,
+      "issueDate": "2026-12-04",
+      "source": {
+        "name": "WeChat Security Center",
+        "url": "https://safety.wechat.com/en_US/article/g5aqhkiLoeVcgmUm"
+      }
+    },
+    {
+      "id": 37,
+      "boardId": 48,
+      "title": "“Learn AI, Earn ¥10,000/Month” Seminar Scam: Low-Price Lead Gen Then Upselling, Instructors Disappear After Payment",
+      "reason": "The report exposes a typical pay-training-fee-first scheme: lure people into groups with ¥5 and ¥19.90 low-cost courses, teach only basic operations for the first 3 days, then push a ¥1,260 “qualification course” on day 4; senior Mr. Qin paid ¥2,680 but only learned a trick to “turn elderly photos into handsome men,” refused the ¥10,000+ advanced class, after which instructors successively “resigned” and the study group disbanded; the company involved was fined for false advertising and deregistered the following month; a Guangzhou AI online-store seminar drew 200+ complaints, with relevant personnel arrested for fraud; OpenClaw’s “lobster seminar” priced up to ¥18,999, claimed nearly 4,000 sales with no third-party verification; another student paid ¥1,580 for AI video editing, earned zero income after a month of posting, and was even urged to borrow money to renew.",
+      "categoryId": 15,
+      "issueDate": "2026-12-04",
+      "source": {
+        "name": "livedoor NEWS",
+        "url": "https://news.livedoor.com/article/detail/32929251/"
       }
     }
   ]
