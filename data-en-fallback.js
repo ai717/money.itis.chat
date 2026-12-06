@@ -1,7 +1,7 @@
 window.FALLBACK_DATA_EN = {
   "site": "Money Project Library",
   "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
-  "exportedAt": "2026-12-04T10:42:58+08:00",
+  "exportedAt": "2026-12-06T10:40:00+08:00",
   "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
   "categories": [
     {
@@ -256,6 +256,13 @@ window.FALLBACK_DATA_EN = {
       "id": 14,
       "date": "2026-12-04",
       "projectCount": 17,
+      "warningCount": 3,
+      "status": "done"
+    },
+    {
+      "id": 15,
+      "date": "2026-12-06",
+      "projectCount": 14,
       "warningCount": 3,
       "status": "done"
     }
@@ -4104,7 +4111,7 @@ window.FALLBACK_DATA_EN = {
       "matchReason": "Can reuse AI automation pipeline, programmatic SEO and content production capabilities, and user already has tool-site/info-site ops experience; just apply existing pipeline to niche translation vertical.",
       "categoryId": 6,
       "issueDate": "2026-12-04",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "Launchyard",
         "grade": "B",
@@ -4461,6 +4468,314 @@ window.FALLBACK_DATA_EN = {
         "name": "AI Side Hustles / Business Insider",
         "grade": "B",
         "url": "https://aisidehustles.lumexforge.com/case/jacqueline-destefano-tangorra-obis-upwork-ai-freelance"
+      }
+    },
+    {
+      "id": 192,
+      "boardId": 231,
+      "title": "Substack Newsletter Operating: Diversified Monetization with Paid Subscriptions + Coaching + Courses",
+      "what": "John Brewton operates the Substack paid newsletter Operating, accumulating subscribers through free content, then monetizing via six revenue streams: paid subscriptions, one-on-one coaching, courses, consulting, and paid community.",
+      "moneyLogic": "Free newsletter drives traffic, monetized via paid subscriptions + $99 for 4 one-on-one coaching sessions + courses + consulting + paid community (subscription pricing not disclosed in original); audience is founders and executives wanting to improve operating skills, paying for professional guidance and community access.",
+      "incomeEvidence": "Author self-reported: Jan 1, 2026: 1,014 subscribers, ~$2,200 ARR; Jun 1: 5,861 subscribers, 266 paid members; full-year six revenue streams projected over $200,000. Breakdown (author self-reported): content & brand consulting $10,000/month; coaching $4,000-5,000/month; Operating Founder program cumulative $22,000; first course $15,000. Inflection points: Feb 1 $99 coaching 100 slots sold out in 12 days; Feb 2 post got 4,210 views, 85 new paid members.",
+      "cost": "Near-zero startup cost: Substack free, domain ~$10-15/year; main investment is 18 months prior LinkedIn accumulation (~40,000 followers) and 9 months high-frequency writing (155 posts in 157 days).",
+      "timeCost": "Original does not disclose specific hours; 155+ posts in 157 days, high-frequency commitment.",
+      "risks": "Highly dependent on personal brand and Substack recommendation algorithm (90%+ growth from internal recommendations); revenue figures are author self-reported, unaudited; coaching/consulting hard to scale; significant differences in Substack paid willingness and ecosystem in Chinese context.",
+      "firstStep": "Today, launch a same-topic free column on WeChat Official Account / Xiaohongshu / Jike, commit to 30 consecutive days of daily updates, test Chinese audience's willingness to pay for in-depth operating content.",
+      "matchScore": 88,
+      "matchReason": "User has Chinese content site operating experience and AI content production pipeline, core capabilities reusable; gap lies in English audience building and Substack platform mechanism differences.",
+      "categoryId": 12,
+      "issueDate": "2026-12-06",
+      "featured": true,
+      "source": {
+        "name": "John Brewton / Substack",
+        "grade": "C",
+        "url": "https://www.operatingbyjohnbrewton.com/p/how-i-built-a-200000-newsletter-business"
+      }
+    },
+    {
+      "id": 193,
+      "boardId": 238,
+      "title": "duckmath.org Student Break-time Game Site",
+      "what": "A break-time unblocked game site developed by a high school student, visited daily by students searching during school, acquiring users via organic traffic and TikTok short videos",
+      "moneyLogic": "Author claims ~$10k/year, but post doesn't specify revenue source (ads? other?), exact monetization model unclear",
+      "incomeEvidence": "Author claims ~$10k/year (Reddit r/SideProject June 2025 post, 205 upvotes), anonymous self-report, no third-party verification",
+      "cost": "Very low, domain ~$10-15/year + free static hosting tier (GitHub Pages/Netlify, etc.)",
+      "timeCost": "Maintenance a few times per week, 5-10 minutes each time",
+      "risks": "Anonymous self-report cannot verify actual revenue and monetization; school network blocking policy changes could cause traffic cliff; summer traffic drops significantly presenting seasonal risk; game copyright compliance risk; single traffic channel dependent on organic search and TikTok algorithm",
+      "firstStep": "Register similar domain today, deploy a minimal static game aggregation page via GitHub Pages, integrate 3-5 HTML5 unblocked mini-games to test indexing and traffic",
+      "matchScore": 85,
+      "matchReason": "Already have DOIN mini-game portal and development experience, familiar with content site operations and AI content production pipeline, can directly reuse tech stack and operational thinking",
+      "categoryId": 5,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Business Ideas DB",
+        "grade": "C",
+        "url": "https://businessideasdb.com/low-maintenance-side-hustles"
+      }
+    },
+    {
+      "id": 194,
+      "boardId": 230,
+      "title": "Sir, We Have an Orc Problem: A Physics Tower Defense Mini-Game Made by Two People in 4 Months",
+      "what": "Two-person studio Mumpitz Games developed a physics tower defense mini-game launched on Steam, priced at $10, 4-month development cycle, sold about 40,000 copies on day one.",
+      "moneyLogic": "Steam platform sells buy-to-play games, players pay to download, platform takes 30% cut, developer gets 70% share. Launch relied on social media prototype showcase + Steam Next Fest demo to accumulate wishlists, spent only $200 on showcase placement.",
+      "incomeEvidence": "GAMES.GG reported: first 24 hours gross revenue $361,657 (about 40,000 copies), after Steam's 30% cut about $253,000 pre-tax; previous game Tiny Auto Knights earned about $30,000 after tax over 9 months (about $7,000 per person per year).",
+      "cost": "About $200 marketing cost (Best Indie Games showcase slot) + two people's 4-month labor costs (undisclosed), no art outsourcing/ad spend or other extra costs.",
+      "timeCost": "Full-time development for 4 months, ongoing operation and maintenance after release.",
+      "risks": "Single hit hard to replicate, relies on Steam algorithm recommendations and wishlist conversion; mini-game lifecycle short, long-tail revenue limited; team of only 2 people, lacks specialized art/marketing division; subsequent works without innovation easily fall into survivorship bias.",
+      "firstStep": "Today search 'Sir, We Have an Orc Problem' on Steam to study its store page design, tags, review keywords, and download the demo to deconstruct the core physics tower defense mechanics.",
+      "matchScore": 85,
+      "matchReason": "User has DOIN mini-game portal and development experience, AI tool pipeline, can directly reuse mini-game development and community promotion capabilities; gap lies in Steam commercial publishing rhythm control and 3D physics tower defense core gameplay design.",
+      "categoryId": 5,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "GAMES.GG",
+        "grade": "B",
+        "url": "https://games.gg/news/sir-we-have-orc-problem-steam/"
+      }
+    },
+    {
+      "id": 195,
+      "boardId": 229,
+      "title": "Slotbound: Steam Mini-Game with All Code Written by AI",
+      "what": "Korean developer Min Kim, with zero prior experience, spent about a year solo developing and launching on Steam a pixel-art pinball/slot-machine hybrid mini-game using the LÖVE engine + Lua, with code almost entirely generated by AI (OpenAI Codex).",
+      "moneyLogic": "Steam platform buy-to-play pricing at $9.99, players pay once to download, Steam takes 30% cut, developer gets 70% revenue share.",
+      "incomeEvidence": "Author's self-report (with Steam backend screenshots and Inven Global Nov 23 interview as corroboration, not payment-verified): ~$356K gross revenue in first 48 hours (~50K copies), ~$1.332M gross in first week, sales exceeded 200K copies on Nov 19, peak concurrent players 11,304 on Dec 2. Steam takes 30%, net revenue undisclosed.",
+      "cost": "Cash cost very low: two OpenAI Codex accounts at ~30,000 KRW/month each used in rotation, asset packs plus Steam listing fee $100 (original gave no total).",
+      "timeCost": "Development period ~1 year, full-time or near full-time commitment (developer started from zero solo).",
+      "risks": "Revenue data is solely developer's self-report, not verified by platform or third-party payment data; net revenue after Steam's 30% cut unknown, actual take-home after refunds and taxes may shrink significantly; high single-hit risk, long-tail ops capability unproven; long-term maintenance and copyright compliance risks for AI-generated code.",
+      "firstStep": "Today: register Steamworks developer account ($100 listing fee), set up LÖVE+Lua prototype framework, use Cursor/Copilot to replicate core gameplay loop and get packaging/upload to Steam test working.",
+      "matchScore": 85,
+      "matchReason": "User owns DOIN mini-game portal and has dev experience, familiar with AI coding pipeline, can directly reuse tech stack (LÖVE/Lua) and Steam distribution channel, only needs to fill art/design gaps.",
+      "categoryId": 5,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts",
+        "grade": "C",
+        "url": "https://theaireceipts.com/blog/how-much-does-slotbound-make/"
+      }
+    },
+    {
+      "id": 196,
+      "boardId": 226,
+      "title": "Prompt Generator - Multi-Model Prompt Generator",
+      "what": "Generates prompts for ChatGPT/Claude/Gemini/Midjourney/Nano Banana/Veo and other models, unified credit pool for image-to-video generation",
+      "moneyLogic": "Lifetime one-time payment (tiered pricing $149/179/209/249), converted via existing user email promotion, no subscription model",
+      "incomeEvidence": "Author reports 18 days: 969 unique visitors, 1,419 sessions, 76 signups, 8 lifetime sales at $149 each, revenue $1,192 (net $1,117.87 after Stripe fees), 0 monthly subscriptions; 34 image-to-video generations by 13 users, model cost $1.19; Meta ads spent $99.58 for 276 clicks, 0 signups, 0 sales",
+      "cost": "Near-zero cost (reused existing AI studio codebase: billing, credits, moderation, storage ready), model API cost $1.19/18 days, Meta ad test $99.58",
+      "timeCost": "Development 1 day (37 commits), ongoing ops investment undisclosed",
+      "risks": "Cold start depends on existing user email list, paid ads (Meta/Google) completely ineffective; lifetime model has no repeat purchases, long-term cash flow risk; single developer maintaining multi-model adaptation costs unknown",
+      "firstStep": "Build minimal prompt generator prototype, integrate 1-2 mainstream model APIs, reuse existing billing/credit system to validate core flow",
+      "matchScore": 85,
+      "matchReason": "User has AI tool automation pipeline experience, reusable model calling and content production capabilities, but lacks existing user email list for cold start",
+      "categoryId": 2,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Nick Launches",
+        "grade": "C",
+        "url": "https://nicklaunches.com/blog/how-to-start-an-ai-saas-2027/"
+      }
+    },
+    {
+      "id": 197,
+      "boardId": 236,
+      "title": "Website Flipping: Buy Undervalued Content Sites, Improve, Resell for Profit",
+      "what": "Buy undervalued content sites on platforms like Flippa and Empire Flippers, boost traffic and revenue through SEO, content optimization, and monetization improvements, then sell at a higher valuation to capture the spread.",
+      "moneyLogic": "Buyers pay a premium to skip the cold-start phase and acquire cash-flowing sites directly. In 2026, content sites trade at ~30x monthly net profit (The Exit Report data); buy at a discount, improve, sell at market multiple — the delta is profit.",
+      "incomeEvidence": "2026 content sites priced at ~30x monthly net profit (The Exit Report actual transaction data; pre-2022 peak ~43x). A $500/mo net site ≈ $15,000. Platform fees: Flippa listing $29–699 + 10% success fee; Empire Flippers $10k flat under $70k, 15% above, requires $2k+/mo net and 12-month history; Acquire.com $25–100/mo listing + 6–8% success fee; Investors Club self-serve free. Author's illustrative example (not live): buy $150/mo site for $4,500, spend $600 over 6 months improving, earn $900 during hold, grow to $300/mo, sell at 30x = $9,000, net profit ~$3,635 after fees.",
+      "cost": "First-flip budget $500–5,000, covering acquisition capital, 6-month improvement spend (e.g., outsourced content, tool subscriptions ~$600), listing fees (Flippa $29–699), success commissions (Flippa 10%, Acquire.com 6–8%), escrow fees.",
+      "timeCost": "Typical cycle 7–8 months, requires ongoing operational improvements (content updates, SEO, monetization tests), ~10–20 hours/week.",
+      "risks": "Google algorithm updates can halve traffic; seller-reported traffic/revenue may be inflated — must verify 12 months of Google Analytics and payment backend raw data; use escrow to prevent fraud; platform commissions and fees significantly compress net profit.",
+      "firstStep": "Today: register Flippa, Empire Flippers, Acquire.com accounts; set $500–5,000 budget; filter for $100–300/mo net content sites; observe listing prices, traffic sources, monetization methods; build valuation intuition.",
+      "matchScore": 75,
+      "matchReason": "Already have Chinese content/news site ops experience (Moyu Zahuodian, Chigua sites) and AI content production automation pipeline, directly reusable for site improvement; but lack hands-on experience in site valuation, due diligence, and escrow transactions.",
+      "categoryId": 8,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "GlobeHustle",
+        "grade": "B",
+        "url": "https://globehustle.co.uk/buy-and-sell-websites/"
+      }
+    },
+    {
+      "id": 198,
+      "boardId": 232,
+      "title": "The Career Lever: Tech Career Salary Negotiation & Job-Hopping Paid Newsletter",
+      "what": "Operate a paid email newsletter on Substack, teaching tech professionals how to negotiate salary, job-hop, and increase career leverage, monetizing through free content acquisition and paid subscriptions.",
+      "moneyLogic": "Readers pay for subscriptions ($7/month or $50/year) to access in-depth salary negotiation guides, resume templates, interview debriefs, and other practical content; supplemented by affiliate commissions and sponsorship revenue.",
+      "incomeEvidence": "Author's self-report for month 14: subscription gross revenue 5880 dollars (1400 paid members, average 4.20 dollars/month), affiliate + sponsorship 650 dollars, subscription net 5116 dollars after platform/payment fees, 4701 dollars after direct costs, take-home 1801 dollars after reinvesting 2900 dollars; monthly churn 3.9% (annual 1.2%, monthly 6.5%), annual plan 65%; 8000 free subscribers, 1400 paid.",
+      "cost": "Approx. 0 dollars to start (Substack free to open), month 14 direct costs approx. 1065 dollars/month (virtual assistant 800 dollars, tools 45 dollars, promotion 220 dollars), plus 2900 dollars/month reinvested for growth (freelance writers, cross-promotion swaps, paid recommendations).",
+      "timeCost": "Author did not disclose specific hours; referencing similar newsletters, content production, operations, and growth require approx. 15-25 hours per week.",
+      "risks": "Single-platform dependency on Substack, policy/revenue-split change risk; paid churn reduced but monthly still near 6.5%, requiring continuous high-value content output; growth highly dependent on LinkedIn/Reddit single viral hits and cross-promotion, channel fragility; high reinvestment ratio (44% of revenue), weak cash flow resilience; high vertical specificity, direct replication in Chinese market requires localized topic selection and payment system adaptation.",
+      "firstStep": "Register a Substack account today, define a niche topic (e.g., 'Big Tech Offer Salary Negotiation Practice'), produce Issue 1 free sample (3000-word deep dive deconstructing a real salary negotiation case), publish to LinkedIn/Jike/Xiaohongshu to test cold-start conversion.",
+      "matchScore": 75,
+      "matchReason": "User has experience operating Chinese content/information sites, familiar with AI content production pipelines, can reuse topic planning, automated layout, free-to-paid conversion models; but audience persona (tech career English paid) differs greatly from existing assets (Chinese gossip/misc, mini-games), need to build persona and trust from scratch.",
+      "categoryId": 15,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "EarnifyHub",
+        "grade": "C",
+        "url": "https://earnifyhub.com/learning-guides/substack-newsletter-income-report-2026"
+      }
+    },
+    {
+      "id": 199,
+      "boardId": 227,
+      "title": "Adelante: Managed AI Customer Service Agents for Shopify/DTC Brands",
+      "what": "Provides done-for-you setup and managed operations of AI customer service agents for Shopify/DTC brands, handling scenarios like order inquiries, return address changes, and human handoff. Starting at $900/month including 5,000 AI messages.",
+      "moneyLogic": "Monthly subscription pricing. Customers are Shopify/DTC brands with 200-20,000 tickets/month. Value proposition: automate most pre- and post-sales tickets 24/7 without building an in-house AI team.",
+      "incomeEvidence": "TrustMRR verified: As of 2026-12-05, MRR $17,300, 63 subscriptions, 30-day cash inflow $22,800, cumulative revenue $270,000; 2026-10 MRR $17,200, cumulative $243,000, 68 subscriptions (source: The AI Receipts case library).",
+      "cost": "Original source did not disclose startup costs; main costs are model API calls, Shopify integration development, and human fallback support.",
+      "timeCost": "Original source did not disclose time investment.",
+      "risks": "High ticket price depends on few large customers; losing a single customer has major impact. Risk of AI hallucinations causing order errors or complaints, requiring human fallback, marginal costs increase with volume. Shopify platform policy changes could break integration. Many competitors in the space; moat lies mainly in SOPs and vertical niche experience.",
+      "firstStep": "Build a minimum viable AI customer service demo this week (using free model + Shopify test store + Gorgias Sandbox), validate three core SOPs: 'order lookup → address change → human handoff,' produce a Loom video for prospect demos.",
+      "matchScore": 75,
+      "matchReason": "Can reuse AI toolchain and automation pipelines to build managed agents, but need to fill gaps in cross-border e-commerce domain knowledge and overseas sales/delivery capabilities.",
+      "categoryId": 1,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/adelante/"
+      }
+    },
+    {
+      "id": 200,
+      "boardId": 237,
+      "title": "Local SEO Bot",
+      "what": "AI agent helps local businesses (plumbers, roofers, dentists, HVAC) with Google Maps ranking: posts 3 times/week, replies to 4-5 star reviews, sends review requests, builds directory citations, checks map rankings weekly, reports whether ChatGPT recommends the business, with human account manager review.",
+      "moneyLogic": "Subscription SaaS, local businesses pay monthly ($99/mo starting, also a $199 tier); can also white-label resell to agencies for margin.",
+      "incomeEvidence": "TrustMRR verified: as of 2026-12-05 MRR $10,500, 73 subscriptions, last 30 days $10,400, last 12 months $104,000, cumulative $124,000; Jan 2026 $5,000, Sep peak $14,200, Nov $10,700 (down 24% vs Sep), MRR down 5.6% over 30 days.",
+      "cost": "Original source did not disclose startup costs; as a SaaS product, main costs are development, API calls, and account manager labor.",
+      "timeCost": "Original source did not disclose founder daily/weekly time commitment; requires human account manager review, ongoing operational labor.",
+      "risks": "MRR down 5.6% over last 30 days, Nov down 24% vs Sep peak, growth slowing or reversing; listed on TrustMRR at $300K asking price with 0 offers, exit difficult; heavily dependent on Google search for acquisition (Search Console 302K impressions last 30 days), high algorithm risk; local SEO space highly competitive, churn likely high; white-label agency channel scale unverified.",
+      "firstStep": "Build MVP: use AI to generate Google Business post/review reply templates, integrate Google My Business API to test auto-publishing flow.",
+      "matchScore": 70,
+      "matchReason": "Existing AI automation pipeline and content production capability can reuse core tech stack, but lacks English-market local business acquisition channels and offline service experience.",
+      "categoryId": 2,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/local-seo-bot/"
+      }
+    },
+    {
+      "id": 201,
+      "boardId": 235,
+      "title": "TikTok Shop Affiliate Distribution + Creator Rewards + Brand Collaboration Combo Monetization",
+      "what": "Post short videos/livestreams on TikTok promoting TikTok Shop products, earning 5-30% commission per sale (avg ~13%), no inventory or shipping needed; simultaneously stack three revenue streams: Creator Rewards Program ($0.4-1 per 1K qualified views), brand collaborations (micro-influencer $100-500 per post), and UGC custom content ($100-500 per video).",
+      "moneyLogic": "Platform/merchants pay commission on sales (CPS); platform shares ad revenue based on qualified views; brands pay for exposure/content; UGC buyers pay for ad creatives.",
+      "incomeEvidence": "Author self-reports: beginners $280+/month, mid-tier $2,000-24,000/month, top rare cases $30,000+/day; Creator Rewards: ~$400-1,000 per million views (requires 10K followers + 100K views in last 30 days); case study Soo Slick: single video drove $50K affiliate sales, cumulative $1M+.",
+      "cost": "Approx. ¥0-500: phone filming + editing software (free/subscription), sample costs (some merchants provide free samples), optional ad testing budget.",
+      "timeCost": "Startup phase 2-4 hours/day (product selection, filming, editing, posting, data review); mature phase compressible to 10-15 hours/week with AI batch production pipeline.",
+      "risks": "TikTok algorithm and policy changes frequently (e.g., Shop entry thresholds, commission rate adjustments); high barriers for overseas account registration/warm-up/withdrawal compliance; English/localized content production barrier; high single-platform dependency, ban/throttle means zero income; income data is self-reported only, lacks third-party verification.",
+      "firstStep": "Today register a TikTok cross-border account (or borrow existing), open TikTok Shop Affiliate backend, pick 3-5 high-commission (>15%) products with ready-made assets, use CapCut + AI subtitles/voiceover to produce 3 test videos within 2 hours and publish.",
+      "matchScore": 65,
+      "matchReason": "Existing content site ops experience and AI content production pipeline reusable for short video scripts/editing/batch posting, but lacks overseas short video platform hands-on experience, English content capability, and withdrawal compliance experience, requiring zero-to-one cross-platform cold start.",
+      "categoryId": 20,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Genviral",
+        "grade": "C",
+        "url": "https://www.genviral.io/blog/how-to-make-money-with-tiktok"
+      }
+    },
+    {
+      "id": 202,
+      "boardId": 228,
+      "title": "B2B AI Agent Automation Implementation Service",
+      "what": "Use Make.com/n8n + OpenAI gpt-4o-mini/Claude API + Airtable + Twilio/WhatsApp to build no-code AI lead routing and customer screening agents for local service providers (HVAC, dental, high-end interior design, real estate agencies), automatically judging intent budget, sending calendar links, and logging to Airtable.",
+      "moneyLogic": "Local service providers pay a one-time setup fee + monthly maintenance fee, as AI agents automate lead screening and appointment scheduling, saving labor costs and improving conversion rates.",
+      "incomeEvidence": "Author claims $3,420 net profit in 30 days, but itemized sum is 1200+1500+720=3420 USD (excluding $300/month maintenance fee), inconsistent accounting in original; delivery cost $36 (Make.com $24 + API $12); no third-party verification.",
+      "cost": "Delivery cost $36 (Make.com $24 + API $12); startup cost not separately disclosed in original, author also had $150 API credit for 12 live tests.",
+      "timeCost": "Author delivered 3 clients in 30 days; setup and debugging ~several hours per client; acquisition via free 7-day efficiency audit cold start, ~10-20 hours/week in early stage.",
+      "risks": "Acquisition heavily dependent on offline local service provider resources, cold start difficult; model API price volatility; monthly fee model churn risk; ongoing technical maintenance and prompt engineering investment; single author self-report, income unverified.",
+      "firstStep": "Sign up for Make.com free tier, replicate a minimal closed-loop flow of 'lead → intent judgment → send Calendly link → write to Airtable', then seek seed clients after it runs smoothly.",
+      "matchScore": 60,
+      "matchReason": "Familiar with Make/n8n + LLM automation pipelines, can directly reuse delivery side, but lacks local offline service provider acquisition channels and B2B sales experience.",
+      "categoryId": 1,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Nexus Growth / Medium",
+        "grade": "C",
+        "url": "https://nexusgrowth.medium.com/i-tested-12-ai-side-hustles-over-30-days-here-is-the-only-workflow-that-made-3-420-18802f35b4d1"
+      }
+    },
+    {
+      "id": 203,
+      "boardId": 233,
+      "title": "Sell Notion Templates to Earn USD (Etsy/Gumroad/Lemon Squeezy)",
+      "what": "List Notion professional operations system templates (freelancer CRM, finance dashboard, content operations hub) on Etsy, Gumroad, Lemon Squeezy; acquire customers via free Lite version for lead gen + 30-second short video demos + Etsy SEO.",
+      "moneyLogic": "Buyers pay to save dozens of hours of setup time or acquire money-making systems; pricing: free lead-gen version $0, core templates $19-29, bundles/agency tier $49-99, ~30% buyers choose high-price bundles; platform fees: Etsy ~9.5% ($0.20 listing fee + 6.5% transaction fee + payment processing), Gumroad 10% flat fee + card fees, Lemon Squeezy 5% + $0.50.",
+      "incomeEvidence": "Expected timeline given in the article (not individual case proof): months 1-2 create 2 templates, monthly sales $50-200; months 3-5 monthly sales $400-900; months 6-12 with 5 templates + 1 bundle, monthly sales $1500-4000+.",
+      "cost": "Startup cost ~$0-50 (Etsy listing fee $0.20 each, Notion free tier can build templates, short videos can be self-made, no paid tools needed).",
+      "timeCost": "Early stage 10-20 hours/week (template R&D, recording demos, listing optimization SEO), later stage 5-10 hours/week maintenance and iteration.",
+      "risks": "Platform algorithm/policy changes cause traffic cliffs; template homogenization intensifies competition, price wars; need continuous new template output to sustain income; Etsy SEO rules opaque; exchange rate fluctuations affect USD income conversion.",
+      "firstStep": "Today register Notion free tier, deconstruct the 3 high-value template types mentioned in RemoGrid article (freelancer CRM/finance dashboard/content operations hub), sketch the first MVP template's page structure and core database field list.",
+      "matchScore": 55,
+      "matchReason": "User has content production and AI automation experience reusable for template R&D and marketing asset creation, but lacks Notion advanced building, cross-border e-commerce operations, English market insight experience, making it a half-new skill tree.",
+      "categoryId": 3,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "RemoGrid",
+        "grade": "C",
+        "url": "https://www.remogrid.com/blog/online-income/how-to-sell-notion-templates-on-gumroad-and-etsy-2026"
+      }
+    },
+    {
+      "id": 204,
+      "boardId": 234,
+      "title": "Collabed 2026 UGC Short Video Pricing Benchmark & Order Guide",
+      "what": "Produce 15-60 second UGC short videos for brands (no owned account posting required; brands handle ad distribution), tiered pricing by usage rights, portfolio required first",
+      "moneyLogic": "Brands pay for video usage rights (organic traffic 30 days / paid ads / perpetual), premium depends on industry (tech/SaaS +30-100%) and rights duration",
+      "incomeEvidence": "Author estimates: part-time 2-5 orders/month ~$600-2,500, serious part-time 5-10 orders/month ~$2,000-7,000, full-time 15-20 orders/month ~$7,500-16,000 (source: Collabed 2026-10-20 blog)",
+      "cost": "~¥0-2,000 (smartphone, basic lighting/mic, editing software, portfolio creation), no fixed venue/equipment rental",
+      "timeCost": "Part-time 5-10 hrs/week / full-time 20-40 hrs/week (incl. product selection, shooting, editing, communication & revisions)",
+      "risks": "Pricing benchmark is platform's unilateral release, not industry standard; must continuously produce high-quality portfolio to bid; uncontrolled revision rounds compress hourly rate; unfavorable copyright/usage terms negotiation leads to free work; platform commission/bidding mechanism undisclosed",
+      "firstStep": "Today shoot 3 finished 15-30s samples in Collabed hot categories (beauty/tech/daily goods) with phone, upload to Google Drive/Notion for minimal portfolio",
+      "matchScore": 45,
+      "matchReason": "Content production & AI tool experience reusable for scripts/topics, but lacks live-action shooting/editing/on-camera UGC hard skills, a semi-new skill tree",
+      "categoryId": 34,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Collabed",
+        "grade": "C",
+        "url": "https://collabed.app/blog/how-much-brands-pay-ugc-2026"
+      }
+    },
+    {
+      "id": 205,
+      "boardId": 225,
+      "title": "Personal Best: iOS fitness app showing only top 3 best workouts",
+      "what": "London software engineer Shaun Donnelly developed the iOS fitness app Personal Best in about 5 days during the 2020 lockdown, recording and displaying only users' top 3 best workout records across three dimensions: distance, calories, and duration, while learning SwiftUI during development.",
+      "moneyLogic": "Users pay via in-app purchases (original did not disclose whether subscription or one-time purchase); revenue comes from App Store in-app purchase revenue share, driven by sustained traffic from the high-frequency essential need of fitness tracking and App Store editorial features.",
+      "incomeEvidence": "Author self-reports monthly recurring revenue (MRR) of ~$5,000 and still growing, 500k+ downloads, ~50k MAU, featured multiple times by App Store, briefly appeared in WWDC 2026 keynote; OPC note: took ~6.5 years to reach ~$5,000 MRR",
+      "cost": "~¥7,000 CNY (6-year cumulative cash investment <$1,000, including Apple Developer account $99/year, recently added Claude Code subscription)",
+      "timeCost": "Initial ~5 days of concentrated development, subsequent part-time maintenance; author quit full-time job for part-time contract work, app not sole income source",
+      "risks": "Single platform dependency (iOS/App Store), long monetization cycle (6.5 years to reach $5,000 MRR), uncertain growth under non-full-time investment, fierce competition in fitness app category, user retention depends on continuous product iteration",
+      "firstStep": "Register Apple Developer account ($99/year), download Xcode to learn SwiftUI basics, research features and monetization models of Top 10 fitness apps on App Store",
+      "matchScore": 30,
+      "matchReason": "User excels at mini-game development and AI content production pipeline, but iOS native development, fitness vertical product design, and App Store long-tail operations are all unfamiliar territories, minimal asset reuse",
+      "categoryId": 4,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "OPC Report",
+        "grade": "C",
+        "url": "https://opcreport.cn/opc-report-2026-12-03-1150/"
       }
     }
   ],
@@ -4907,6 +5222,42 @@ window.FALLBACK_DATA_EN = {
       "source": {
         "name": "livedoor NEWS",
         "url": "https://news.livedoor.com/article/detail/32929251/"
+      }
+    },
+    {
+      "id": 38,
+      "boardId": 54,
+      "title": "Get-rich-quick promotion of generic AI murals and Fiverr prompt writing services",
+      "reason": "After 30 days testing 12 AI side hustles, Nexus Growth points out: generic AI artwork on Etsy is saturated, ad acquisition costs exceed profits; Fiverr prompt-writing buyers have realized base models don't need $25 custom prompts; mindless AI faceless YouTube channels get suppressed by the platform. Don't follow such promotions that only show revenue screenshots without real cases or original content.",
+      "categoryId": 3,
+      "issueDate": "2026-12-06",
+      "source": {
+        "name": "Nexus Growth / Medium",
+        "url": "https://nexusgrowth.medium.com/i-tested-12-ai-side-hustles-over-30-days-here-is-the-only-workflow-that-made-3-420-18802f35b4d1"
+      }
+    },
+    {
+      "id": 39,
+      "boardId": 53,
+      "title": "Task brushing scam: Like, review products, pay deposit first before you can withdraw",
+      "reason": "Consistent with Human Depth and FTC standards: Legitimate platforms have assessment first, then tasks, then verify identity and pay; scams make you brush likes and review images in-app to accumulate commissions, then demand payment in crypto deposits or unfreezing fees before you can withdraw—once paid, money is gone; also fake recruitment via WhatsApp and Telegram DMs.",
+      "categoryId": null,
+      "issueDate": "2026-12-06",
+      "source": {
+        "name": "Human Depth",
+        "url": "https://humandepth.org/resources/are-ai-training-jobs-legit/"
+      }
+    },
+    {
+      "id": 40,
+      "boardId": 52,
+      "title": "Fake AI Training Platforms: Requiring Entry Fees, Training Fees, or Certification Fees Upfront",
+      "reason": "LootHub's 2026 verification states: legitimate AI training platforms like Outlier, DataAnnotation, Mindrift, Alignerr, Mercor never charge contributors onboarding fees; they earn from fees paid by AI labs. Any platform demanding money upfront under the guise of entry fees, certification courses, equipment or software licenses, or refundable deposits is a scam.",
+      "categoryId": null,
+      "issueDate": "2026-12-06",
+      "source": {
+        "name": "LootHub",
+        "url": "https://loothub.org/blog/ai-training-scams-red-flags"
       }
     }
   ]

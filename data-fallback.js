@@ -1,7 +1,7 @@
 window.FALLBACK_DATA = {
   "site": "搞钱项目库",
   "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
-  "exportedAt": "2026-12-04T10:42:58+08:00",
+  "exportedAt": "2026-12-06T10:40:00+08:00",
   "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
   "categories": [
     {
@@ -256,6 +256,13 @@ window.FALLBACK_DATA = {
       "id": 14,
       "date": "2026-12-04",
       "projectCount": 17,
+      "warningCount": 3,
+      "status": "done"
+    },
+    {
+      "id": 15,
+      "date": "2026-12-06",
+      "projectCount": 14,
       "warningCount": 3,
       "status": "done"
     }
@@ -4104,7 +4111,7 @@ window.FALLBACK_DATA = {
       "matchReason": "可复用AI自动化流水线、程序化SEO与内容生产能力，且用户已有工具站/资讯站运营经验，仅需把现有管线套用到小众翻译垂类。",
       "categoryId": 6,
       "issueDate": "2026-12-04",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "Launchyard",
         "grade": "B",
@@ -4461,6 +4468,314 @@ window.FALLBACK_DATA = {
         "name": "AI Side Hustles / Business Insider",
         "grade": "B",
         "url": "https://aisidehustles.lumexforge.com/case/jacqueline-destefano-tangorra-obis-upwork-ai-freelance"
+      }
+    },
+    {
+      "id": 192,
+      "boardId": 231,
+      "title": "Substack通讯Operating：付费订阅+教练+课程的多元变现",
+      "what": "John Brewton运营Substack付费通讯Operating，通过免费内容积累订阅者，再以付费订阅、一对一教练、课程、咨询、付费社群六条收入线变现。",
+      "moneyLogic": "免费通讯引流，付费订阅+99美元4次一对一教练+课程+咨询+付费社群变现（订阅定价原文未披露）；受众是想提升运营能力的创业者与高管，为专业指导和社群准入付费。",
+      "incomeEvidence": "作者自述：2026年1月1日1014订阅、年化约2200美元；6月1日5861订阅、266付费会员；全年六条收入线预计超20万美元。分项（作者自述）：内容与品牌咨询每月1万美元；教练每月4000-5000美元；Operating Founder项目累计2.2万美元；首门课程1.5万美元。拐点：2月1日$99教练100名额12天售罄，2月2日文获4210浏览、85新增付费会员。",
+      "cost": "近零启动成本：Substack免费，域名约$10-15/年，主要投入是前期18个月LinkedIn积累（约4万粉丝）和9个月高频写作（157天发155篇）。",
+      "timeCost": "原文未披露具体工时；157天发155篇以上，属高频投入。",
+      "risks": "高度依赖个人品牌与Substack平台推荐算法（90%+增长靠站内推荐），收入口径为作者自述未经审计，教练/咨询难规模化，中文语境下Substack付费意愿与生态差异大。",
+      "firstStep": "今天在微信公众号/小红书/即刻开设同主题免费专栏，承诺连续30天日更，测试中文受众对运营类深度内容的付费意愿。",
+      "matchScore": 88,
+      "matchReason": "用户拥有中文内容站运营经验与AI内容生产流水线，核心能力可复用；缺口在于英文受众建设与Substack平台机制差异。",
+      "categoryId": 12,
+      "issueDate": "2026-12-06",
+      "featured": true,
+      "source": {
+        "name": "John Brewton / Substack",
+        "grade": "C",
+        "url": "https://www.operatingbyjohnbrewton.com/p/how-i-built-a-200000-newsletter-business"
+      }
+    },
+    {
+      "id": 193,
+      "boardId": 238,
+      "title": "duckmath.org 学生课间游戏站",
+      "what": "高中生开发的课间解封游戏站，学生每天上学搜索访问，靠自然流量与 TikTok 短视频获客",
+      "moneyLogic": "作者自述年入约 1 万美元，但帖子未说明收入来源（广告？其他？），具体变现模式不详",
+      "incomeEvidence": "作者自述年入约 1 万美元（Reddit r/SideProject 2025 年 6 月帖，205 赞），匿名自述，无第三方核实",
+      "cost": "极低，域名约 10-15 美元/年 + 静态托管免费额度（GitHub Pages/Netlify 等）",
+      "timeCost": "维护每周几次，每次 5-10 分钟",
+      "risks": "匿名自述无法核实真实收入与变现方式；校园网络封锁策略变化可能导致流量断崖；暑假流量大幅下滑存在季节性风险；游戏版权合规风险；单一流量渠道依赖自然搜索与 TikTok 算法",
+      "firstStep": "今日注册同类域名，用 GitHub Pages 部署一个极简静态游戏聚合页，接入 3-5 款 HTML5 解封小游戏测试收录与访问量",
+      "matchScore": 85,
+      "matchReason": "已有 DOIN 小游戏门户与开发经验，熟悉内容站运营与 AI 内容生产流水线，可直接复用技术栈与运营思路",
+      "categoryId": 5,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Business Ideas DB",
+        "grade": "C",
+        "url": "https://businessideasdb.com/low-maintenance-side-hustles"
+      }
+    },
+    {
+      "id": 194,
+      "boardId": 230,
+      "title": "Sir, We Have an Orc Problem：两人4个月做的物理塔防小游戏",
+      "what": "两人工作室Mumpitz Games开发物理塔防小游戏上线Steam，售价10美元，4个月开发周期，首日卖出约4万份。",
+      "moneyLogic": "Steam平台卖断制游戏，玩家付费下载，平台抽成30%，开发商得70%分成。首发靠社交媒体原型展示+Steam Next Fest试玩积累愿望单，仅花200美元买展示位。",
+      "incomeEvidence": "GAMES.GG报道：首24小时毛收入361657美元（约4万份），Steam抽30%后约25.3万美元税前；前作Tiny Auto Knights九个月税后约3万美元（每人每年约7000美元）。",
+      "cost": "约200美元营销费（Best Indie Games showcase名额）+ 两人4个月人力成本（未披露），无美术外包/广告投放等额外成本。",
+      "timeCost": "全职开发4个月，发布后持续运营维护。",
+      "risks": "单品爆款难复制，依赖Steam算法推荐与愿望单转化；小游戏生命周期短，长尾收入有限；团队仅2人，缺乏美术/营销专业分工；后续作品若无创新易陷入幸存者偏差。",
+      "firstStep": "今天在Steam搜索'Sir, We Have an Orc Problem'研究其店页设计、标签、评价关键词，并下载试玩版拆解核心物理塔防机制。",
+      "matchScore": 85,
+      "matchReason": "用户有DOIN小游戏门户与开发经验、AI工具流水线，可直接复用小游戏开发与社区推广能力；缺口为Steam商业化发行节奏把控与3D物理塔防核心玩法设计。",
+      "categoryId": 5,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "GAMES.GG",
+        "grade": "B",
+        "url": "https://games.gg/news/sir-we-have-orc-problem-steam/"
+      }
+    },
+    {
+      "id": 195,
+      "boardId": 229,
+      "title": "Slotbound：AI编写全代码的Steam小游戏",
+      "what": "韩国开发者Min Kim零基础独自耗时约一年，用LÖVE引擎+Lua开发上架Steam的像素风弹珠台/老虎机融合小游戏，代码几乎全由AI（OpenAI Codex）生成。",
+      "moneyLogic": "Steam平台买断制售价9.99美元，玩家一次性付费下载，Steam抽成30%，开发者拿70%分成。",
+      "incomeEvidence": "作者自述（附Steam后台截图、Inven Global 11月23日采访佐证，未经支付核实）：上线48小时毛收入约35.6万美元（约5万份），首周毛收入约133.2万美元，11月19日销量超20万份，12月2日峰值同时在线11304人。Steam抽成30%，净收入未公布。",
+      "cost": "现金成本很低：两个OpenAI Codex账号各约每月3万韩元轮换使用、素材包与Steam上架费100美元（原文未给总计）。",
+      "timeCost": "开发期约一年，全职或近全职投入（开发者为零基础独自开发）。",
+      "risks": "收入数据为开发者单方自述，未经平台官方或第三方支付数据核实；Steam抽成30%后净收入未知，扣除退款与税费后实际到手可能大幅缩水；单一爆款风险高，长尾运营能力未验证；AI生成代码的长期维护与版权合规隐患。",
+      "firstStep": "今日注册Steamworks开发者账号（$100上架费），搭建LÖVE+Lua原型框架，用Cursor/Copilot复刻核心玩法循环并跑通打包上传Steam测试。",
+      "matchScore": 85,
+      "matchReason": "用户拥有DOIN小游戏门户与开发经验、熟悉AI编码流水线，可直接复用技术栈(LÖVE/Lua)与Steam分发渠道，仅需补足美术/策划环节。",
+      "categoryId": 5,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts",
+        "grade": "C",
+        "url": "https://theaireceipts.com/blog/how-much-does-slotbound-make/"
+      }
+    },
+    {
+      "id": 196,
+      "boardId": 226,
+      "title": "Prompt Generator - 多模型提示词生成器",
+      "what": "为ChatGPT/Claude/Gemini/Midjourney/Nano Banana/Veo等模型生成提示词，统一积分池跑图生视频",
+      "moneyLogic": "终身制一次性付费（阶梯价149/179/209/249美元），老用户邮件推广成交，无订阅制",
+      "incomeEvidence": "作者自述18天：969独立访客、1419会话、76注册、8笔终身版销售每笔149美元、收入1192美元（扣Stripe手续费后1117.87美元）、0按月订阅；34次图视频生成共13人、模型成本1.19美元；Meta广告花99.58美元得276点击、0注册0销售",
+      "cost": "近零成本（复用现有AI工作室代码库：计费、积分、审核、存储已就绪），模型调用成本1.19美元/18天，Meta广告测试99.58美元",
+      "timeCost": "开发1天（37次提交），后续运营投入未披露",
+      "risks": "冷启动依赖老用户邮件列表，付费广告（Meta/Google）完全无效；终身制模式无复购，长期现金流风险；单一开发者维护多模型适配成本未知",
+      "firstStep": "搭建最简版提示词生成器原型，接入1-2个主流模型API，复用现有计费/积分系统验证核心流程",
+      "matchScore": 85,
+      "matchReason": "用户具备AI工具自动化流水线经验、可复用模型调用与内容生产能力，但缺乏现成老用户邮件列表冷启动资源",
+      "categoryId": 2,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Nick Launches",
+        "grade": "C",
+        "url": "https://nicklaunches.com/blog/how-to-start-an-ai-saas-2027/"
+      }
+    },
+    {
+      "id": 197,
+      "boardId": 236,
+      "title": "网站买卖（Flipping）：买入低估内容站、改进后转手获利",
+      "what": "在 Flippa、Empire Flippers 等平台买入被低估的内容站，通过 SEO、内容优化、变现方式改进提升流量与收入，再以更高估值卖出赚取差价。",
+      "moneyLogic": "买家为跳过冷启动期、直接获得现金流站点付费。2026 年内容站成交均价约为月净利润 30 倍（The Exit Report 数据），买入时按低估价入手，改进后按市场倍数出售，差价即利润。",
+      "incomeEvidence": "2026 年内容站均按月净利润 30 倍定价（The Exit Report 真实成交数据；2022 年前峰值约 43 倍），月净利 500 美元站约值 15000 美元。平台费：Flippa 上架 29-699 美元+10% 成交费；Empire Flippers 7 万以下收 1 万固定、以上 15%，要求月净利 2000 美元以上且 12 个月历史；Acquire.com 上架 25-100 美元/月+6-8% 成交费；Investors Club 自助免费。作者自拟算例（非实盘）：4500 美元买月赚 150 美元站，6 个月花 600 美元改进，期间收入 900 美元，月赚涨至 300 美元后按 30 倍以 9000 美元卖出，扣费后利润约 3635 美元。",
+      "cost": "首翻预算 500-5000 美元，含买站本金、6 个月内改进投入（如外包内容、工具订阅约 600 美元）、平台上架费（Flippa 29-699 美元）与成交佣金（Flippa 10%、Acquire.com 6-8%）、托管手续费。",
+      "timeCost": "典型周期 7-8 个月，需持续投入运营改进（内容更新、SEO、变现测试），每周约 10-20 小时。",
+      "risks": "Google 算法更新可能腰斩流量；卖家提供的流量与收益数据可能注水，必须核对 12 个月 Google Analytics 与收款后台原始数据；交易需使用托管付款防止诈骗；平台佣金与费用会显著压缩净利润。",
+      "firstStep": "今天注册 Flippa、Empire Flippers、Acquire.com 账号，设置预算 500-5000 美元筛选月净利 100-300 美元的内容站，观察挂牌价、流量来源与变现方式，建立估值直觉。",
+      "matchScore": 75,
+      "matchReason": "已有中文内容站/资讯站运营经验（摸鱼杂货店、吃瓜站）及 AI 内容生产自动化流水线，可直接复用到站点改进环节；但缺乏网站估值、尽调、托管交易等买卖实战经验。",
+      "categoryId": 8,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "GlobeHustle",
+        "grade": "B",
+        "url": "https://globehustle.co.uk/buy-and-sell-websites/"
+      }
+    },
+    {
+      "id": 198,
+      "boardId": 232,
+      "title": "The Career Lever：科技职场谈薪跳槽付费通讯",
+      "what": "在Substack运营付费邮件通讯，教科技从业者如何谈薪、跳槽、提升职场杠杆，通过免费内容引流、付费订阅变现。",
+      "moneyLogic": "读者付费订阅（月付7美元/年付50美元）获取深度谈薪指南、简历模板、面试复盘等实操内容；辅以联盟佣金与赞助收入。",
+      "incomeEvidence": "作者自述第14个月：订阅毛收5880美元（1400付费会员、均价4.20美元/月）、联盟+赞助650美元、扣平台/支付费后订阅净5116美元、扣直接成本后4701美元、再投2900美元后到手1801美元；月流失率3.9%（年付1.2%、月付6.5%），年付占比65%；免费订阅8000、付费1400。",
+      "cost": "约0美元启动（Substack免费开通），第14个月直接成本约1065美元/月（虚拟助理800美元、工具45美元、推广220美元），另再投2900美元/月做增长（外包写手、推荐互换、付费推荐）。",
+      "timeCost": "作者未披露具体工时；参考同类通讯，内容生产、运营、增长约需每周15-25小时。",
+      "risks": "单一平台依赖Substack，政策/分成变动风险；付费流失率虽降但月付仍近6.5%，需持续产出高价值内容；增长高度依赖领英/Reddit单一爆款与跨推，渠道脆弱；再投资占比高（营收44%），现金流抗压弱；赛道垂直度高，中文市场直接复制需本地化选题与支付体系适配。",
+      "firstStep": "今天注册Substack账号，确定细分选题（如‘大厂offer谈薪实战’），产出第1期免费样刊（3000字深度拆解一个真实谈薪案例），发布到领英/即刻/小红书测试冷启动转化。",
+      "matchScore": 75,
+      "matchReason": "用户已有中文内容站/资讯站运营经验、熟悉AI内容生产流水线，可复用选题策划、自动化排版、免费引流付费转化模型；但受众画像（科技职场英文付费）与现有资产（中文吃瓜/杂货、小游戏）差异大，需从零建立人设与信任。",
+      "categoryId": 15,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "EarnifyHub",
+        "grade": "C",
+        "url": "https://earnifyhub.com/learning-guides/substack-newsletter-income-report-2026"
+      }
+    },
+    {
+      "id": 199,
+      "boardId": 227,
+      "title": "Adelante：为Shopify/DTC品牌提供托管AI客服代理",
+      "what": "为Shopify/DTC品牌提供AI客服代理的代搭建与代运营服务，处理查订单、退货改地址、转人工等场景，起价900美元/月含5000条AI消息。",
+      "moneyLogic": "按月收费订阅制，客户为月单量200-20000张工单的Shopify/DTC品牌，付费理由是无需自建AI团队即可7x24小时自动化处理大部分售前售后工单。",
+      "incomeEvidence": "TrustMRR核实：2026-12-05 MRR 17300美元、63订阅、近30天现金流入22800美元、累计收入27万美元；2026-10 MRR 17200美元、累计24.3万美元、68订阅（来源：The AI Receipts案例库）。",
+      "cost": "原文未披露启动成本；主要成本是模型API调用、Shopify集成开发与人工兜底客服。",
+      "timeCost": "原文未披露投入时间。",
+      "risks": "高客单价依赖少数大客户，流失单客冲击大；AI幻觉导致错单或投诉风险，需人工兜底，边际成本随量增；Shopify平台政策变更可能破坏集成；同赛道竞品多，护城河主要在SOP与垂直细分经验。",
+      "firstStep": "本周内搭建一个最小可行版AI客服Demo（用免费模型+Shopify测试店+Gorgias Sandbox），跑通‘查订单→改地址→转人工’三条核心SOP，产出可给潜在客户演示的Loom视频。",
+      "matchScore": 75,
+      "matchReason": "可复用AI工具链与自动化流水线搭建托管代理，但需补足跨境电商域知识与海外销售交付能力。",
+      "categoryId": 1,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/adelante/"
+      }
+    },
+    {
+      "id": 200,
+      "boardId": 237,
+      "title": "Local SEO Bot",
+      "what": "AI代理帮本地商家（水管工、屋顶工、牙医、暖通）做Google地图排名：每周发3条帖子、回复4-5星评价、发索评请求、做目录引用、每周查地图排名、报告ChatGPT是否推荐该商家，配真人客户经理审核。",
+      "moneyLogic": "订阅制SaaS，本地商家按月付费（99美元/月起，另有199美元档），另可白标转售给代理商赚差价。",
+      "incomeEvidence": "TrustMRR核实：2026-12-05 MRR 10500美元，73订阅，近30天10400美元，近12个月10.4万美元，累计12.4万美元；2026-01 5000美元，9月峰值14200美元，11月10700美元（较9月降24%），MRR 30天跌5.6%。",
+      "cost": "原文未披露启动成本；作为SaaS产品主要为开发、API调用及客户经理人力成本。",
+      "timeCost": "原文未披露创始人每日/每周投入时间；需配真人客户经理审核，运营端有持续人力投入。",
+      "risks": "MRR近30天跌5.6%，11月较9月峰值下降24%，增长放缓甚至回落；TrustMRR挂牌出售要价30万美元但0报价，退出困难；高度依赖Google搜索获客（Search Console近30天30.2万次展示），算法变动风险大；本地SEO赛道竞争激烈，客户流失率可能较高；白标代理商渠道未验证规模。",
+      "firstStep": "搭建最小可行性原型：用AI生成Google商家帖子/回复评价模板，接入Google My Business API测试自动发布流程。",
+      "matchScore": 70,
+      "matchReason": "已有AI自动化流水线与内容生产能力可复用核心技术栈，但缺乏英语市场本地商家获客渠道与线下服务经验。",
+      "categoryId": 2,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/local-seo-bot/"
+      }
+    },
+    {
+      "id": 201,
+      "boardId": 235,
+      "title": "TikTok Shop 联盟分销+创作者奖励+品牌合作组合变现",
+      "what": "在 TikTok 发布短视频/直播推广 TikTok Shop 商品，按单拿 5-30% 佣金（均值约 13%），无需库存发货；同时叠加创作者奖励计划（千次合格播放 0.4-1 美元）、品牌合作（微影响者单帖 100-500 美元）与 UGC 定制（单条 100-500 美元）三大收入源。",
+      "moneyLogic": "平台/商家按销售额付佣金（CPS）；平台按合格播放量分成广告收益；品牌方为曝光/素材付费；UGC 买家为广告素材付费。",
+      "incomeEvidence": "作者自述：新手月入 280 美元以上、中档月入 2000-24000 美元、头部罕见日入 3 万美元以上；创作者奖励：百万播放约 400-1000 美元（需 1 万粉+近 30 天 10 万播放）；案例 Soo Slick 单条视频带来 5 万美元联盟销售额、累计超 100 万美元。",
+      "cost": "约 0-500 元：手机拍摄+剪辑软件（免费/订阅制）、样品成本（部分商家免费寄样）、可选投流测款预算。",
+      "timeCost": "起步期每天 2-4 小时（选品、拍摄、剪辑、发布、数据复盘）；成熟后可压缩至每周 10-15 小时并引入 AI 批量生产流水线。",
+      "risks": "TikTok 算法与政策频繁变动（如 Shop 准入门槛、佣金率调整）；海外账号注册/养号/提现合规门槛高；英文/本地化内容制作门槛；单一平台依赖度高，封号/限流即归零；收入数据为单方自述，缺乏第三方核实。",
+      "firstStep": "今天注册一个 TikTok 跨境账号（或借用现有账号），开通 TikTok Shop 联盟后台，挑选 3-5 款高佣金（>15%）且有现成素材的商品，用 CapCut + AI 字幕/配音在 2 小时内产出 3 条测款视频并发布。",
+      "matchScore": 65,
+      "matchReason": "已有内容站运营经验与 AI 内容生产流水线可复用至短视频脚本/剪辑/批量发布，但缺乏海外短视频平台实操、英文内容能力与提现合规经验，需从零跨平台冷启动。",
+      "categoryId": 20,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Genviral",
+        "grade": "C",
+        "url": "https://www.genviral.io/blog/how-to-make-money-with-tiktok"
+      }
+    },
+    {
+      "id": 202,
+      "boardId": 228,
+      "title": "B2B AI代理自动化落地服务",
+      "what": "用Make.com/n8n+OpenAI gpt-4o-mini/Claude API+Airtable+Twilio/WhatsApp为本地服务商（暖通、牙科、高端室内设计、房产中介）搭建无代码AI线索分流与客户筛选代理，自动判断意向预算、发日历链接、记入Airtable。",
+      "moneyLogic": "本地服务商支付一次性搭建费+月度维护费，因AI代理可自动化线索筛选与预约排程，节省人工成本并提高转化率。",
+      "incomeEvidence": "作者自述30天净利3420美元，但逐项相加为1200+1500+720=3420美元（未计300美元/月维护费），原文口径不一致；交付成本36美元（Make.com 24美元+API 12美元）；无第三方核实。",
+      "cost": "交付成本36美元（Make.com 24美元+API 12美元）；启动成本原文未单独披露，作者另有150美元API额度用于12种实测。",
+      "timeCost": "作者30天交付3客户；搭建调试每客约数小时，获客靠免费7天效率审计冷启动，前期每周约10-20小时。",
+      "risks": "获客强依赖线下本地服务商资源，冷启动难；模型API价格波动；月费制客户流失风险；技术维护与prompt工程持续投入；单一作者自述，收入未经核实。",
+      "firstStep": "注册Make.com免费版，复刻一个“线索→意向判断→发Calendly链接→写Airtable”的最小闭环流程，跑通后再寻找种子客户。",
+      "matchScore": 60,
+      "matchReason": "熟悉Make/n8n+LLM自动化流水线可直接复用交付端，但缺乏本地线下服务商获客渠道与B2B销售经验。",
+      "categoryId": 1,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Nexus Growth / Medium",
+        "grade": "C",
+        "url": "https://nexusgrowth.medium.com/i-tested-12-ai-side-hustles-over-30-days-here-is-the-only-workflow-that-made-3-420-18802f35b4d1"
+      }
+    },
+    {
+      "id": 203,
+      "boardId": 233,
+      "title": "卖Notion模板赚美元（Etsy/Gumroad/Lemon Squeezy）",
+      "what": "在Etsy、Gumroad、Lemon Squeezy上架Notion专业运营系统模板（自由职业CRM、财务看板、内容运营中枢），用免费Lite版引流+30秒短视频演示+Etsy SEO获客。",
+      "moneyLogic": "买家为省数十小时搭建时间或获赚钱系统付费；定价：免费引流款0美元，核心模板19-29美元，套装/机构档49-99美元，约30%买家选高价套装；平台扣费：Etsy约9.5%（0.20美元上架费+6.5%交易费+支付处理），Gumroad 10%固定费+卡费，Lemon Squeezy 5%+0.50美元。",
+      "incomeEvidence": "该文给出的预期时间线（非个案实证）：第1-2月做2个模板、月销50-200美元；第3-5月月销400-900美元；第6-12月有5个模板+1套装后月销1500-4000美元以上。",
+      "cost": "启动成本约0-50美元（Etsy上架费0.20美元/个，Notion免费版可建模板，短视频可自制，无需付费工具）。",
+      "timeCost": "前期每周10-20小时（研发模板、录演示、上架优化SEO），后期每周5-10小时维护迭代。",
+      "risks": "平台算法/政策变动导致流量断崖；模板同质化竞争加剧、价格战；需持续产出新模板维持收入；Etsy SEO规则不透明；汇率波动影响美元收入折算。",
+      "firstStep": "今天注册Notion免费版，拆解RemoGrid文中提到的3类高价值模板（自由职业CRM/财务看板/内容运营中枢），画出首个MVP模板的页面结构与核心数据库字段清单。",
+      "matchScore": 55,
+      "matchReason": "用户有内容生产和AI自动化经验可复用于模板研发与营销素材制作，但缺乏Notion高级构建、跨境电商运营、英文市场洞察经验，属半新技能树。",
+      "categoryId": 3,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "RemoGrid",
+        "grade": "C",
+        "url": "https://www.remogrid.com/blog/online-income/how-to-sell-notion-templates-on-gumroad-and-etsy-2026"
+      }
+    },
+    {
+      "id": 204,
+      "boardId": 234,
+      "title": "Collabed 2026 UGC短视频报价基准与接单指引",
+      "what": "为品牌制作15-60秒UGC短视频（不需自有账号发布、品牌自行投流），按使用权分级定价，需先准备作品集",
+      "moneyLogic": "品牌方付费购买视频使用权（自然流量30天/付费广告/永久），溢价取决于行业（科技/SaaS高30-100%）与权限期限",
+      "incomeEvidence": "作者估算：兼职月2-5单约600-2500美元，认真兼职月5-10单约2000-7000美元，全职月15-20单约7500-16000美元（来源：Collabed 2026-10-20博客）",
+      "cost": "约0-2000元（智能手机、基础灯光/麦克风、剪辑软件、作品集制作成本），无固定场地/设备租赁",
+      "timeCost": "兼职周5-10小时/全职周20-40小时（含选品、拍摄、剪辑、沟通修改）",
+      "risks": "报价基准为平台单向发布，非行业标准；需持续产出高质量作品集竞标；修改轮次不可控易压缩时薪；版权/使用权条款谈判不利易被白嫖；平台抽成/竞价机制未披露",
+      "firstStep": "今天用手机按Collabed热门品类（美妆/科技/日用）拍3条15-30秒成品级样片，上传至Google Drive/Notion做极简作品集",
+      "matchScore": 45,
+      "matchReason": "有内容生产与AI工具经验可复用脚本/选题，但缺实拍/剪辑/镜头表现等UGC硬技能，属半新技能树",
+      "categoryId": 34,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "Collabed",
+        "grade": "C",
+        "url": "https://collabed.app/blog/how-much-brands-pay-ugc-2026"
+      }
+    },
+    {
+      "id": 205,
+      "boardId": 225,
+      "title": "Personal Best：iOS健身应用，只展示前三最佳训练",
+      "what": "伦敦软件工程师Shaun Donnelly在2020年封锁期间用约5天开发iOS健身应用Personal Best，仅记录并展示用户距离/卡路里/时长三个维度的前三名最佳训练记录，边学SwiftUI边开发。",
+      "moneyLogic": "用户为应用内付费买单（原文未披露具体是订阅还是一次性购买）；收入来自App Store内购分成，靠健身记录这一高频刚需与App Store编辑推荐带来持续流量。",
+      "incomeEvidence": "作者自述月经常性收入(MRR)约5000美元且仍在增长，50万+下载，约5万月活(MAU)，多次获App Store推荐，曾短暂出现在WWDC 2026主题演讲；OPC提醒：到约5000美元MRR用了约6.5年",
+      "cost": "约7000元人民币（6年累计现金投入<1000美元，含Apple开发者账号99美元/年，近年新增Claude Code订阅）",
+      "timeCost": "初期约5天集中开发，后续兼职维护；作者已辞全职改兼职合同工，应用非唯一收入来源",
+      "risks": "单一平台依赖(iOS/App Store)，长周期变现(6.5年才达5000美元MRR)，非全职投入下增长不确定，健身App赛道竞争激烈，用户留存依赖产品持续迭代",
+      "firstStep": "注册Apple开发者账号($99/年)，下载Xcode学习SwiftUI基础教程，调研App Store健身类应用Top 10的功能与变现模式",
+      "matchScore": 30,
+      "matchReason": "用户擅长小游戏开发与AI内容生产流水线，但iOS原生开发、健身垂类产品设计、App Store长尾运营均为陌生领域，复用资产极少",
+      "categoryId": 4,
+      "issueDate": "2026-12-06",
+      "featured": false,
+      "source": {
+        "name": "OPC Report",
+        "grade": "C",
+        "url": "https://opcreport.cn/opc-report-2026-12-03-1150/"
       }
     }
   ],
@@ -4907,6 +5222,42 @@ window.FALLBACK_DATA = {
       "source": {
         "name": "livedoor NEWS",
         "url": "https://news.livedoor.com/article/detail/32929251/"
+      }
+    },
+    {
+      "id": 38,
+      "boardId": 54,
+      "title": "通用AI壁画与Fiverr提示词代写类暴富宣传",
+      "reason": "Nexus Growth 30天实测12种AI副业后指出：通用AI艺术品在Etsy已被淹没，广告获客成本超过利润；Fiverr提示词代写买家已发现基础模型无需25美元定制提示词；无脑AI faceless YouTube频道会被平台压制。这类只有收益截图、无真实案例与原文的宣传不要跟。",
+      "categoryId": 3,
+      "issueDate": "2026-12-06",
+      "source": {
+        "name": "Nexus Growth / Medium",
+        "url": "https://nexusgrowth.medium.com/i-tested-12-ai-side-hustles-over-30-days-here-is-the-only-workflow-that-made-3-420-18802f35b4d1"
+      }
+    },
+    {
+      "id": 39,
+      "boardId": 53,
+      "title": "任务刷单骗局：点赞、评产品先交押金才能提现",
+      "reason": "Human Depth与FTC口径一致：正规平台先有考核、做任务、再核验身份发钱；骗局是先在应用里刷点赞、评图攒佣金，再以加密币押金或解冻费名义要求交钱才能提现，交了拿不回来；另有冒充招聘的WhatsApp、Telegram私信。",
+      "categoryId": null,
+      "issueDate": "2026-12-06",
+      "source": {
+        "name": "Human Depth",
+        "url": "https://humandepth.org/resources/are-ai-training-jobs-legit/"
+      }
+    },
+    {
+      "id": 40,
+      "boardId": 52,
+      "title": "假AI训练平台：先交入职费、培训费或认证费",
+      "reason": "LootHub 2026年核查指出：Outlier、DataAnnotation、Mindrift、Alignerr、Mercor等正规AI训练平台从不向贡献者收接入费，赚钱的是AI实验室付给平台的费用；凡以入职费、认证课程、设备或软件许可、可退押金名义先收钱的，一律是骗局。",
+      "categoryId": null,
+      "issueDate": "2026-12-06",
+      "source": {
+        "name": "LootHub",
+        "url": "https://loothub.org/blog/ai-training-scams-red-flags"
       }
     }
   ]
