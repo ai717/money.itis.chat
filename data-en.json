@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-12-06T10:40:00+08:00",
+ "exportedAt": "2026-12-09T10:40:00+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -263,6 +263,13 @@
    "id": 15,
    "date": "2026-12-06",
    "projectCount": 14,
+   "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 16,
+   "date": "2026-12-09",
+   "projectCount": 10,
    "warningCount": 3,
    "status": "done"
   }
@@ -4485,7 +4492,7 @@
    "matchReason": "User has Chinese content site operating experience and AI content production pipeline, core capabilities reusable; gap lies in English audience building and Substack platform mechanism differences.",
    "categoryId": 12,
    "issueDate": "2026-12-06",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "John Brewton / Substack",
     "grade": "C",
@@ -4776,6 +4783,226 @@
     "name": "OPC Report",
     "grade": "C",
     "url": "https://opcreport.cn/opc-report-2026-12-03-1150/"
+   }
+  },
+  {
+   "id": 206,
+   "boardId": 246,
+   "title": "Package Marketing SOP as Claude Skill for One-Time Sale",
+   "what": "Non-technical marketer Ryan Doser packaged marketing SOPs as Claude Skills (Markdown prompt files), generated via Anthropic's free Skill Creator, and sold them as one-time purchases with a landing page and Stripe.",
+   "moneyLogic": "Buyers pay for marketing automation skill files directly reusable in Claude, one-time purchase, download and use; distribution mainly via SEO blog, YouTube, and email list, with most sales from blog readers clicking to buy.",
+   "incomeEvidence": "Author states: launched March 2026, cumulative sales exceeded $30,000 by November 2026; such products account for ~25% of income, marketing agency 75%",
+   "cost": "Original text did not disclose startup costs; Skill Creator is free, plus domain and Stripe fees",
+   "timeCost": "Initial skill file and landing page creation took ~1-2 weeks, minimal ongoing maintenance, mainly content production for distribution.",
+   "risks": "Platform rule risk: dependent on Anthropic Skill ecosystem and Claude user base; competition risk: low barrier for skill files, easily copied, moat only in distribution; payout risk: Stripe requires overseas entity/account, high compliance cost for domestic withdrawal; compliance risk: digital product export involves tax and consumer protection laws.",
+   "firstStep": "Register Anthropic account, use free Skill Creator to turn a mature marketing SOP (e.g., 'Xiaohongshu topic selection automation') into a Claude Skill file, deploy simple landing page to test conversion.",
+   "matchScore": 85,
+   "matchReason": "User has Chinese content site SEO experience and AI automation pipeline capabilities, can directly reuse distribution channels and content production processes to create similar skill products.",
+   "categoryId": 3,
+   "issueDate": "2026-12-09",
+   "featured": true,
+   "source": {
+    "name": "Ryan Doser",
+    "grade": "C",
+    "url": "https://ryandoser.com/make-money-with-claude/"
+   }
+  },
+  {
+   "id": 207,
+   "boardId": 244,
+   "title": "Shoot UGC Videos for Brands on a Per-Project Basis",
+   "what": "Shoot UGC videos for brands (published or run as ads by the brand, no need to post on your own account), charged per video or on a monthly retainer basis.",
+   "moneyLogic": "Brands pay for UGC video assets for ad campaigns or official account posting, settled per video or on a monthly flat-fee basis.",
+   "incomeEvidence": "The Influencer Program 2026-12-01 statistics (sample from 2026-11-11 to 30): UGC single video median $50/video (178 requests); monthly retainer median $500/month (104 requests); beginners/under 10k followers median $20/video; 154 requests explicitly do not require posting on own account; for reference: TikTok Shop affiliate commission median 15%, sponsored TikTok video (1k-100k followers) median $725, sponsored YouTube video (10k-25k avg views) median $2250.",
+   "cost": "Approx. ¥0-500, covering basic shooting equipment (phone, fill light, etc.) and portfolio creation costs; no inventory or paid promotion required.",
+   "timeCost": "Early stage: 1-2 hours/day building portfolio and mass-contacting brands; once stable, schedule shooting/editing flexibly based on order volume.",
+   "risks": "Platform rule changes may affect brand ad demand; low-price competitors squeeze per-video rates; cross-border payments carry FX/fee/collection-cycle risks; must compliantly disclose ad relationships (FTC/local regulations); video copyright ownership terms must be explicit.",
+   "firstStep": "Today, shoot 3-5 15-30 second UGC samples across different categories with your phone, turn them into a one-page Notion/web portfolio, then send partnership emails with the portfolio link to 50 brands via The Influencer Program, Upwork, Fiverr, and brand website contact pages.",
+   "matchScore": 85,
+   "matchReason": "User has Chinese content/news site operations experience and AI tool/automation pipeline skills, directly reusable for bulk UGC video production, automated portfolio generation, and automated brand outreach; only need to add short-video shooting/editing skills.",
+   "categoryId": 34,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "The Influencer Program",
+    "grade": "B",
+    "url": "https://theinfluencerprogram.com/guides/how-to-make-money-as-a-content-creator/"
+   }
+  },
+  {
+   "id": 208,
+   "boardId": 242,
+   "title": "Ant Moving Paintings: Individual Developer WeChat Mini-Game with Traffic Master Ads",
+   "what": "Former Tencent engineer Ben Shan De Biao used Claude Code to develop a pixel art moving/elimination WeChat mini-game, featuring Ant Nest 5-slot gameplay, with female players accounting for over 90%, monetizing purely through WeChat Traffic Master ads",
+   "moneyLogic": "Integrated WeChat Traffic Master ads (rewarded video 90.6%, interstitial 1.9%, banner only on settlement page), advertisers pay per impression/click, WeChat settles revenue share to developers",
+   "incomeEvidence": "Author self-reported: first day ad revenue ¥3.65; after three weeks online, single-day peak ¥2002, single-week ¥16090, DAU ~6000, day-1 retention ~46% (source: Ben Shan De Biao X real-test, relayed via Lazy Cat Alex Juejin article)",
+   "cost": "~¥30 (WeChat mini-game individual entity certification fee), no company registration, no game license obtained",
+   "timeCost": "Original text did not disclose development hours",
+   "risks": "WeChat mini-game Traffic Master policy tightening/revenue share adjustment risk; individual entity no game license compliance risk (gray period policy may tighten); single ad monetization model weak risk resistance; user acquisition/organic acquisition costs rising; homogenized elimination game competition fierce; payout cycle depends on WeChat settlement account period",
+   "firstStep": "Today register individual entity in WeChat mini-game backend (¥30 certification), use Claude Code to build pixel-style elimination core gameplay prototype, integrate Traffic Master rewarded video ad slots",
+   "matchScore": 85,
+   "matchReason": "User already has DOIN mini-game portal and development experience, familiar with AI tool pipeline, operates Chinese content site, can reuse distribution channels and tech stack to quickly validate similar gameplay",
+   "categoryId": 5,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Juejin / Lazy Cat Alex relaying Ben Shan De Biao",
+    "grade": "C",
+    "url": "https://article.juejin.cn/post/7715642495337644082"
+   }
+  },
+  {
+   "id": 209,
+   "boardId": 245,
+   "title": "Substack Paid Email Newsletter Monetization",
+   "what": "Create a paid email newsletter on the Substack platform to earn recurring revenue from reader subscriptions.",
+   "moneyLogic": "Readers pay monthly/annually for exclusive content; Substack takes 10%, Stripe charges ~7% processing fee, the remainder is the creator's gross revenue.",
+   "incomeEvidence": "Letterstats 2026-12-02 data: median paid newsletter pricing $8/mo, estimated median annual revenue $544, top 10% ≥ $7,296, top 1% ≥ $76,640; at $8/mo, $50k/year requires ~520 monthly paying subscribers. Figures are estimated gross revenue, before platform and payment fees.",
+   "cost": "~¥0-500/year (custom domain, branding, optional tool subscriptions), no inventory or hardware costs.",
+   "timeCost": "5-15 hours/week (topic selection, writing, editing, publishing, reader engagement, growth operations).",
+   "risks": "Platform rule changes (take rate, content moderation), high paid subscriber churn, Stripe/payment channel compliance risk, Chinese paid reading habits not yet mature, heavy pressure for continuous content output, SEO/discovery dependent on platform algorithms.",
+   "firstStep": "Register a Substack account today, bind a custom domain, publish first free sample chapter and enable paid subscription (suggest starting at $5/mo).",
+   "matchScore": 78,
+   "matchReason": "Have existing Chinese content site operations experience and AI content production pipeline, can reuse topic library and distribution channels, but need to build paid reader trust and cold-start email list.",
+   "categoryId": 7,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Letterstats",
+    "grade": "B",
+    "url": "https://letterstats.com/blog/how-much-do-substack-writers-make"
+   }
+  },
+  {
+   "id": 210,
+   "boardId": 240,
+   "title": "JayMaker AI: AI Video Agent Generates Ready-to-Publish Short Videos",
+   "what": "Users input ideas, scripts, or reference videos, calling models like Veo 3.1, Kling 3.0, Seedance, Runway, MiniMax, etc., to automatically generate finished short videos with an editor and one-click publishing (UGC ads, product ads, short dramas, anime, explainers, faceless stories).",
+   "moneyLogic": "SaaS subscription model, basic plan $19/month, users are creators, advertisers, e-commerce sellers who need bulk short video production.",
+   "incomeEvidence": "TrustMRR/Stripe payment verification: 2026-12-08 MRR $15,500, 600 subscribers, last 30 days revenue $17,100, cumulative revenue $36,800; monthly flow: August $39, September $2,600, October $13,400, November $16,800 (source: The AI Receipts / TrustMRR).",
+   "cost": "Original text does not disclose startup costs; founded August 2026, first month revenue only $39",
+   "timeCost": "Original text does not disclose hours; customer acquisition relies on paid ad spend and continuous iteration",
+   "risks": "1) Depends on third-party video model APIs (Veo, Kling, Runway, etc.), price hikes or rate limits directly compress margins; 2) Paid ad CAC rises with competition, founder states ~50% margin excluding ad spend, actual net profit lower; 3) Short video platform algorithm and compliance policy changes may restrict user publishing, cause churn; 4) Dense competition in same space (e.g., InVideo, Pictory, HeyGen), high conversion costs.",
+   "firstStep": "Register test accounts for Veo 3.1/Kling 3.0/Runway/MiniMax model APIs, run the minimum loop 'script → storyboard → video stitching → subtitles/voiceover → export', verify per-video generation cost and quality.",
+   "matchScore": 78,
+   "matchReason": "User is familiar with AI tools and automation pipelines, uses paid/free models for content production, can reuse model selection and prompt engineering experience; but lacks SaaS product development and overseas paid ad execution experience, needs to build productization and growth operations capabilities.",
+   "categoryId": 2,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/jaymaker-ai/"
+   }
+  },
+  {
+   "id": 211,
+   "boardId": 247,
+   "title": "AI SEO SaaS (helps marketers improve Google rankings and gain LLM exposure)",
+   "what": "AI SaaS tool that helps marketers and business owners improve Google search rankings and gain exposure in ChatGPT and other LLM responses",
+   "moneyLogic": "Subscription SaaS targeting marketers and business owners, plans $59-389/month, plus $2000/month custom tier; customers pay for search traffic and AI exposure",
+   "incomeEvidence": "Empire Flippers #89701 listing: revenue $734,674, net profit $555,850, margin 76%, 515 active subscriptions, LTV $961, churn 11% (original did not specify measurement period)",
+   "cost": "Original did not disclose startup cost from scratch; project is for sale, listing price $1,611,971 additional",
+   "timeCost": "~40 hours/week (one full-time marketing + one ~5 hours/week dev + ops maintenance)",
+   "risks": "Platform dependency risk (Google algorithm updates, LLM citation rule changes), intensifying competition (many new entrants in AI SEO), 11% churn requires continuous acquisition, whether founder can transition smoothly post-acquisition, high ARPU depends on continued effectiveness of YouTube matrix and ChatGPT citations as two main traffic channels",
+   "firstStep": "Visit Empire Flippers #89701 detail page to download full financial package and traffic report, assess core metric authenticity and model acquisition ROI",
+   "matchScore": 75,
+   "matchReason": "User familiar with AI tools and automation pipelines, has content/informational site experience to reuse SEO and content distribution capabilities, but lacks SaaS product operations and YouTube matrix operations experience, needs to build product iteration and video content production capabilities",
+   "categoryId": 6,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers",
+    "grade": "A",
+    "url": "https://empireflippers.com/listing/89701/"
+   }
+  },
+  {
+   "id": 212,
+   "boardId": 241,
+   "title": "Web3Forms: Static Website Form Backend Service",
+   "what": "Provides form submission backend for static websites; users simply add an access key to their form, and submitted data is sent directly to their email without writing server code.",
+   "moneyLogic": "SaaS subscription model; developers and website builders pay to use the form backend service, eliminating the cost of building and maintaining their own backend.",
+   "incomeEvidence": "TrustMRR payment-verified monthly revenue approx $44,757, 3,249 paid subscriptions (WhyItEarns 2026-12-09 data, revenue not profit)",
+   "cost": "Original source did not disclose startup costs; lightweight backend service, costs mainly server and development time",
+   "timeCost": "Original source did not disclose development hours",
+   "risks": "Many competitors (Formspree, Netlify Forms, etc.), reliance on email deliverability, risk of static site ecosystem changes, paid user churn, overseas payment compliance.",
+   "firstStep": "Research Formspree, Netlify Forms and other competitor pricing and features, determine differentiated entry point, build MVP to validate demand.",
+   "matchScore": 75,
+   "matchReason": "User has AI tool and automation experience, can reuse tech stack to build similar developer tools, but lacks SaaS operations and overseas payment experience.",
+   "categoryId": 2,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "WhyItEarns / TrustMRR",
+    "grade": "A",
+    "url": "https://whyitearns.com/answers/ai-developer-tools-revenue"
+   }
+  },
+  {
+   "id": 213,
+   "boardId": 248,
+   "title": "Sell Visual Agent Skills Library to Claude Code/Codex/Cursor Users",
+   "what": "Targeting developers and designers using Claude Code, Codex, and Cursor, provide an installable, previewable Visual Style Agent Skills library, charged via premium subscription.",
+   "moneyLogic": "Developers and designers pay for subscriptions (standard price $10/month) to obtain ready-to-use visual style Agent Skills that boost development efficiency and UI polish.",
+   "incomeEvidence": "Reference case TrustMRR shows Stripe-verified $5,685 MRR (synced 2026-11-15); the page also lists an arithmetic example: 300 subscriptions × $10 = $3,000/month (example only, not a guarantee).",
+   "cost": "Launch cost approx $30-80/month, including X Premium $30, Claude API pay-as-you-go, Cursor, Vercel hosting, Stripe fees.",
+   "timeCost": "After launch, 3-6 hours per week for maintenance and updates.",
+   "risks": "Skills run inside the user's agent; platform rules forbid hidden network calls and require clear functionality disclosure; subscription revenue fluctuates monthly; competitors can quickly replicate the skills library; must continuously maintain compatibility with Claude Code/Codex/Cursor updates.",
+   "firstStep": "Research existing Skills library structure and pricing on agentpicklist.com, then build a minimal viable visual skills preview page prototype using Cursor.",
+   "matchScore": 65,
+   "matchReason": "Can reuse AI automation pipeline and content site distribution capability, but lack Agent Skills development experience and developer audience accumulation.",
+   "categoryId": 3,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Agent Picklist / TrustMRR",
+    "grade": "B",
+    "url": "https://agentpicklist.com/use-cases/sell-a-library-of-visual-agent-skills-for-claude-code-codex-and-cursor/"
+   }
+  },
+  {
+   "id": 214,
+   "boardId": 239,
+   "title": "PlugKit - AI Social Media Auto-Posting Agent",
+   "what": "Integrates with six major platforms: Instagram, TikTok, YouTube, Facebook, X, and LinkedIn. A SaaS tool that leverages customers' own ChatGPT/Claude subscriptions to edit videos, schedule posts, auto-reply to comments and DMs, and view analytics.",
+   "moneyLogic": "Subscription SaaS: Creator plan $49/month, Pro plan $97/month. Customers get a 7-day free trial after binding a card; trial-to-paid conversion ~1/3; mandatory card binding increased paying customers 2.5x.",
+   "incomeEvidence": "Author's self-report: First sale $630 in Sept 2026, broke $1,000 MRR on Oct 9, $3,000 MRR on Oct 22, $6,497 on Nov 12, $7,262/150 active subs on Nov 17, $10,103 on Nov 20; Whop payment verification (2026-12-04): $14,328 MRR, 272 active subs, $15,175 last 30 days, $21,540 cumulative. Meta ads CAC ~€269/person, spent €3,762 for 14 customers, ROI not yet proven.",
+   "cost": "Original text does not disclose startup costs; product uses customers' own ChatGPT/Claude subscriptions, does not resell inference; own costs mainly development and servers.",
+   "timeCost": "Original text does not disclose specific hours; started Aug 2026, launched Sept 2026, founder then published daily MRR logs publicly.",
+   "risks": "Platform API policy tightening/ban risk (Meta, TikTok, etc.), fierce competition from similar AI auto-posting tools, subscription revenue depends on low churn, multi-platform compliance (GDPR, data privacy), high ad CAC with unproven ROI.",
+   "firstStep": "Research official APIs and unofficial libraries for Instagram/TikTok/YouTube, build a minimal closed-loop demo for a single platform (e.g., Instagram) with posting + replying, validate the full flow of auth, scheduling, and publishing.",
+   "matchScore": 65,
+   "matchReason": "User has AI automation pipeline and content production experience, can reuse prompt engineering and model scheduling skills, but lacks social media platform API integration, video editing/rendering, and multi-tenant SaaS architecture experience; needs to fill these technical gaps.",
+   "categoryId": 2,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Antheia / MilestoneWins",
+    "grade": "A",
+    "url": "https://www.antheia.win/en/posts/plugkit-ai-agent-social-media-14328-mrr/"
+   }
+  },
+  {
+   "id": 215,
+   "boardId": 243,
+   "title": "AI Store Visit Video Production Service",
+   "what": "Produce store visit videos for local merchants, using AI to generate visuals, scripts, voiceovers, and digital human presenters, eliminating the need for on-site filming.",
+   "moneyLogic": "Merchants pay for store visit videos to drive local traffic and acquire customers, charged per video: 300-500 CNY/video for bubble tea/snacks, 600-800 CNY/video for hot pot/BBQ/beauty, single video up to 800+ CNY.",
+   "incomeEvidence": "Author claims operating a 7-account matrix earning 40,000-50,000 CNY/month, explicitly noting this is the matrix total; single-account ceiling is far lower.",
+   "cost": "Startup cost ~9.6 CNY/video (AI tool invocation cost), plus offline customer acquisition time cost.",
+   "timeCost": "Case example: ~2 hours/week filming a few seconds of B-roll; scripts, voiceovers, digital humans handled by AI; plus time for offline merchant negotiations.",
+   "risks": "Platform rule risk: homogenized AI content easily throttled; competition risk: low barrier drives rapid entrant influx and price pressure; payment risk: 'produce one first, pay if satisfied' model carries bad debt risk; compliance risk: Wuhan police warn that promotions of zero-barrier high income requiring upfront deposits are mostly scams; single-account income ceiling low, requires multi-account matrix to scale.",
+   "firstStep": "Register mainstream AI video tools (e.g., Kling, Jimeng, HeyGen) to test-generate a store visit sample video, assess output quality and per-video time cost.",
+   "matchScore": 60,
+   "matchReason": "AI toolchain and automation pipeline experience directly reusable to lower production cost, but core customer acquisition relies on cold offline merchant visits, resulting in moderate match with user's existing online content/tech assets.",
+   "categoryId": 22,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Carbon Silicon Era / Everyone is a Product Manager sub-article",
+    "grade": "C",
+    "url": "https://tanguiji.com/items/nbfut8h9ascl8uh17cj7euglq"
    }
   }
  ],
@@ -5258,6 +5485,42 @@
    "source": {
     "name": "LootHub",
     "url": "https://loothub.org/blog/ai-training-scams-red-flags"
+   }
+  },
+  {
+   "id": 41,
+   "boardId": 57,
+   "title": "Zero-threshold daily earnings of hundreds, fake data labeling recruitment requiring upfront deposits",
+   "reason": "On October 27, 2026, Wuhan police warned: promotions claiming work-from-home, zero threshold, daily earnings of hundreds to thousands, yet requiring upfront payments, recharges, deposits, or downloading apps not found in app stores — all are scams. Fake tasks/data labeling is a common tactic: they start with a few small tasks that actually pay, then push upgrade fees, membership fees, premium task pools. Actual hourly wage for basic labeling is only around ten-odd yuan, severely inconsistent with promotions.",
+   "categoryId": null,
+   "issueDate": "2026-12-09",
+   "source": {
+    "name": "Carbon Silicon Era",
+    "url": "https://tanguiji.com/items/nbfut8h9ascl8uh17cj7euglq"
+   }
+  },
+  {
+   "id": 42,
+   "boardId": 56,
+   "title": "Recruitment posing as AI training part-time jobs, earning by recruiting downlines",
+   "reason": "SignalGigs warns: if the actual job involves recruiting downlines and income depends on how many people you recruit rather than completing tasks, it is a pyramid-scheme scam; legitimate AI training positions pay by task or hour, have named companies, verifiable pay ranges, and normal application processes, and never charge fees.",
+   "categoryId": null,
+   "issueDate": "2026-12-09",
+   "source": {
+    "name": "SignalGigs",
+    "url": "https://signalgigs.com/blog/is-ai-training-work-a-scam"
+   }
+  },
+  {
+   "id": 43,
+   "boardId": 55,
+   "title": "AI Training and Tasks Requiring Upfront Payment to Earn: Pay to Unlock Earnings",
+   "reason": "Per FTC standards and Braintrust guidelines: any scheme requiring deposits, training fees, or unlock fees before you can start working or withdraw funds is a fraud signal; in H1 2024, reported losses from task scams in the US exceeded $220 million, with a median loss of $2,300 (BBB 2025 data). Legitimate platforms only pay you, they never charge you in reverse.",
+   "categoryId": null,
+   "issueDate": "2026-12-09",
+   "source": {
+    "name": "Braintrust",
+    "url": "https://www.usebraintrust.com/blog/how-to-make-money-with-ai"
    }
   }
  ]

@@ -1,7 +1,7 @@
 {
  "site": "搞钱项目库",
  "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
- "exportedAt": "2026-12-06T10:40:00+08:00",
+ "exportedAt": "2026-12-09T10:40:00+08:00",
  "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
  "categories": [
   {
@@ -263,6 +263,13 @@
    "id": 15,
    "date": "2026-12-06",
    "projectCount": 14,
+   "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 16,
+   "date": "2026-12-09",
+   "projectCount": 10,
    "warningCount": 3,
    "status": "done"
   }
@@ -4485,7 +4492,7 @@
    "matchReason": "用户拥有中文内容站运营经验与AI内容生产流水线，核心能力可复用；缺口在于英文受众建设与Substack平台机制差异。",
    "categoryId": 12,
    "issueDate": "2026-12-06",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "John Brewton / Substack",
     "grade": "C",
@@ -4776,6 +4783,226 @@
     "name": "OPC Report",
     "grade": "C",
     "url": "https://opcreport.cn/opc-report-2026-12-03-1150/"
+   }
+  },
+  {
+   "id": 206,
+   "boardId": 246,
+   "title": "将营销SOP打包为Claude Skill一次性出售",
+   "what": "非技术营销人Ryan Doser将营销SOP封装为Claude Skill（Markdown提示词文件），通过Anthropic免费Skill Creator生成，配合落地页与Stripe一次性买断出售。",
+   "moneyLogic": "买家为获取可直接在Claude中复用的营销自动化技能文件付费，一次性买断下载即用；主要分发靠SEO博客、YouTube与邮件列表，多数销售来自博客读者点击购买。",
+   "incomeEvidence": "作者自述：2026年3月上线，至2026年11月累计销售额超3万美元；该类产品占其收入约25%，营销代理占75%",
+   "cost": "原文未披露启动成本；Skill Creator免费，另有域名与Stripe手续费",
+   "timeCost": "初期制作技能文件与落地页约1-2周，后续维护极少，分发内容产出为主。",
+   "risks": "平台规则风险：依赖Anthropic Skill生态与Claude用户基数；竞争风险：技能文件门槛低极易被复制，护城河仅在分发；回款风险：Stripe需海外实体/账户，国内提现合规成本高；合规风险：数字产品出海涉及税务与消费者保护法。",
+   "firstStep": "注册Anthropic账号，用免费Skill Creator把一条成熟营销SOP（如‘小红书选题自动化’）生成为Claude Skill文件，部署简单落地页测试转化。",
+   "matchScore": 85,
+   "matchReason": "用户拥有中文内容站SEO经验与AI自动化流水线能力，可直接复用分发渠道与内容生产流程制作同类技能产品。",
+   "categoryId": 3,
+   "issueDate": "2026-12-09",
+   "featured": true,
+   "source": {
+    "name": "Ryan Doser",
+    "grade": "C",
+    "url": "https://ryandoser.com/make-money-with-claude/"
+   }
+  },
+  {
+   "id": 207,
+   "boardId": 244,
+   "title": "UGC视频为品牌拍摄接单",
+   "what": "为品牌拍摄UGC视频（由品牌方发布或投放广告，无需在自己账号发布），按单条或月度框架收费。",
+   "moneyLogic": "品牌方付费购买UGC视频素材用于广告投放或官方账号发布，按条结算或月度包干。",
+   "incomeEvidence": "The Influencer Program 2026-12-01 统计（2026-11-11至30日样本）：UGC单条视频中位数50美元/条（178个需求）；月度框架中位数500美元/月（104个需求）；新手/1万粉以下中位数20美元/条；154个需求明确不要求在自己账号发布；对比参考：TikTok Shop带货佣金中位数15%，赞助TikTok视频（1千-10万粉）中位数725美元，赞助YouTube视频（1万-2.5万均播）中位数2250美元。",
+   "cost": "约0-500元，含手机/补光灯等基础拍摄设备、作品集制作成本，无需囤货或付费推广。",
+   "timeCost": "前期每天1-2小时制作作品集与批量联系品牌；稳定后按订单量灵活安排拍摄剪辑时间。",
+   "risks": "平台规则变动可能影响品牌投放需求；低价竞争者挤压单价；跨境收款存在汇率/手续费/回款周期风险；需合规披露广告关系（FTC/当地法规）；视频版权归属条款需明确。",
+   "firstStep": "今天用手机拍3-5条不同品类的15-30秒UGC样片，做成单页Notion/网页作品集，再在The Influencer Program/Upwork/Fiverr/品牌官网联系页向50个品牌发送带作品集链接的合作邮件。",
+   "matchScore": 85,
+   "matchReason": "用户拥有中文内容站/资讯站运营经验、AI工具与自动化流水线能力，可直接复用于UGC视频批量生产、作品集自动化生成及品牌外联自动化，仅需补齐短视频拍摄剪辑技能。",
+   "categoryId": 34,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "The Influencer Program",
+    "grade": "B",
+    "url": "https://theinfluencerprogram.com/guides/how-to-make-money-as-a-content-creator/"
+   }
+  },
+  {
+   "id": 208,
+   "boardId": 242,
+   "title": "蚂蚁搬画：个人开发微信小游戏接流量主广告",
+   "what": "前腾讯工程师本山德彪用Claude Code开发像素画搬运消除微信小游戏，蚁巢5槽位玩法，女性玩家占九成以上，纯接微信流量主广告变现",
+   "moneyLogic": "接入微信流量主广告（激励视频占90.6%、插屏1.9%、Banner仅结算页），广告主按展示/点击付费，微信结算分成给开发者",
+   "incomeEvidence": "作者自述：首日广告收入3.65元；上线三周后单日峰值2002元、单周16090元，日活约6000、次日留存约46%（来源：本山德彪X实测，经懒猫Alex掘金文转述）",
+   "cost": "约30元（微信小游戏个人主体认证费），未注册公司、未办版号",
+   "timeCost": "原文未披露开发工时",
+   "risks": "微信小游戏流量主政策收紧/分成比例调整风险；个人主体无版号合规风险（灰度期政策可能收紧）；单一广告变现模式抗风险弱；买量/自然获量成本上升；同质化消除游戏竞争激烈；回款周期依赖微信结算账期",
+   "firstStep": "今天在微信小游戏后台注册个人主体（30元认证），用Claude Code搭建像素风消除核心玩法原型，接入流量主激励视频广告位",
+   "matchScore": 85,
+   "matchReason": "用户已有DOIN小游戏门户与开发经验、熟悉AI工具流水线、运营中文内容站，可复用分发渠道与技术栈快速跑通同类玩法",
+   "categoryId": 5,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "掘金 / 懒猫Alex转述本山德彪",
+    "grade": "C",
+    "url": "https://article.juejin.cn/post/7715642495337644082"
+   }
+  },
+  {
+   "id": 209,
+   "boardId": 245,
+   "title": "Substack 付费邮件订阅变现",
+   "what": "在 Substack 平台创建付费邮件通讯，通过读者订阅费获取经常性收入。",
+   "moneyLogic": "读者按月/年付费订阅获取独家内容，Substack 抽成 10%，Stripe 再收约 7% 手续费，剩余为创作者毛收入。",
+   "incomeEvidence": "Letterstats 2026-12-02 数据：付费刊中位数定价 $8/月，估算年收入中位数 $544，前 10% ≥ $7,296，前 1% ≥ $76,640；按 $8/月计，年入 $5 万需约 520 名月付订户。数字为估算毛收入，未扣平台与支付费。",
+   "cost": "约 0-500 元/年（域名绑定、品牌设计、可选工具订阅），无库存与硬件成本。",
+   "timeCost": "每周 5-15 小时（选题、写作、编辑、发布、读者互动、增长运营）。",
+   "risks": "平台规则变更（抽成比例、内容审核）、付费订阅流失率高、Stripe/支付渠道合规风险、中文付费阅读习惯尚未成熟、内容持续产出压力大、SEO/发现机制依赖平台算法。",
+   "firstStep": "今天注册 Substack 账号，绑定自有域名，发布第一篇免费样章并设置付费订阅选项（建议 $5/月起步）。",
+   "matchScore": 78,
+   "matchReason": "已有中文内容站运营经验与 AI 内容生产流水线，可复用选题库与分发渠道，但需建立付费读者信任与邮件列表冷启动。",
+   "categoryId": 7,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Letterstats",
+    "grade": "B",
+    "url": "https://letterstats.com/blog/how-much-do-substack-writers-make"
+   }
+  },
+  {
+   "id": 210,
+   "boardId": 240,
+   "title": "JayMaker AI：AI视频Agent生成可直接发布的短视频",
+   "what": "用户输入想法、脚本或参考视频，调用Veo 3.1、Kling 3.0、Seedance、Runway、MiniMax等模型，自动生成带编辑器且可一键发布的成品短视频（UGC广告、产品广告、短剧、动漫、讲解、无脸故事）。",
+   "moneyLogic": "SaaS订阅制，基础套餐19美元/月，用户为需批量产出短视频的创作者、广告主、电商卖家付费。",
+   "incomeEvidence": "TrustMRR/Stripe支付验证：2026-12-08 MRR 15500美元、订阅数600、近30天收入17100美元、累计收入36800美元；月度流水：8月39美元、9月2600美元、10月13400美元、11月16800美元（来源：The AI Receipts / TrustMRR）。",
+   "cost": "原文未披露启动成本；2026年8月创立，首月收入仅39美元",
+   "timeCost": "原文未披露工时；获客依赖付费广告投放与持续迭代",
+   "risks": "1) 依赖第三方视频模型API（Veo、Kling、Runway等），价格上涨或限额直接压缩毛利；2) 付费广告获客成本随竞争上升，创始人自述利润率约50%不含广告费，实际净利更低；3) 短视频平台算法与合规政策变动可能导致用户发布受限、退订；4) 同赛道竞品密集（如InVideo、Pictory、HeyGen等），转化成本高。",
+   "firstStep": "注册Veo 3.1/Kling 3.0/Runway/MiniMax等模型API测试账号，跑通「脚本→分镜→视频拼接→字幕/配音→导出」最小闭环，验证单条视频生成成本与质量。",
+   "matchScore": 78,
+   "matchReason": "用户熟悉AI工具与自动化流水线、会用付费/免费模型做内容生产，可复用模型选型与提示词工程经验；但缺乏SaaS产品研发与海外付费广告投放实战，需补齐产品化与增长运营能力。",
+   "categoryId": 2,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/jaymaker-ai/"
+   }
+  },
+  {
+   "id": 211,
+   "boardId": 247,
+   "title": "AI SEO SaaS（助营销人员提升Google排名与大模型曝光）",
+   "what": "帮助营销人员与企业主提升 Google 搜索排名，并在 ChatGPT 等大模型回答中获得曝光的 AI SaaS 工具",
+   "moneyLogic": "订阅制 SaaS，面向营销人员与企业主，套餐 59-389 美元/月，另设 2000 美元/月定制档；客户为获取搜索流量与 AI 曝光付费",
+   "incomeEvidence": "Empire Flippers #89701挂牌口径：营收734674美元、净利润555850美元、利润率76%，515个活跃订阅，客户终身价值961美元，流失率11%（原文未注明统计周期）",
+   "cost": "原文未披露从零搭建的启动成本；该项目在售，挂牌价1611971美元另算",
+   "timeCost": "每周约 40 小时（一人全职营销 + 一人每周约 5 小时开发 + 运营维护）",
+   "risks": "平台依赖风险（Google 算法更新、大模型引用规则变化）、竞争加剧（AI SEO 赛道新入局者多）、流失率 11% 需持续获客、收购后创始人能否平稳交接、高客单价依赖 YouTube 矩阵与 ChatGPT 引用两大流量渠道的持续有效性",
+   "firstStep": "访问 Empire Flippers #89701 详情页下载完整财务包与流量报告，评估核心指标真实性并试算收购 ROI",
+   "matchScore": 75,
+   "matchReason": "用户熟悉 AI 工具与自动化流水线、有内容站/资讯站经验可复用 SEO 与内容分发能力，但缺乏 SaaS 产品运营与 YouTube 矩阵运营经验，需补齐产品迭代与视频内容生产能力",
+   "categoryId": 6,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers",
+    "grade": "A",
+    "url": "https://empireflippers.com/listing/89701/"
+   }
+  },
+  {
+   "id": 212,
+   "boardId": 241,
+   "title": "Web3Forms：静态网站表单后端服务",
+   "what": "为静态网站提供表单提交后端，用户只需在表单加入 access key，提交数据直接发送到邮箱，无需编写服务器代码。",
+   "moneyLogic": "SaaS 订阅制，开发者和网站构建者付费使用表单后端服务，免去自建后端维护成本。",
+   "incomeEvidence": "TrustMRR支付验证月营收约44757美元，3249付费订阅（WhyItEarns 2026-12-09 数据，营收非利润）",
+   "cost": "原文未披露启动成本；轻量后端服务，成本主要为服务器与开发时间",
+   "timeCost": "原文未披露开发工时",
+   "risks": "竞争者多（Formspree、Netlify Forms 等），平台依赖邮件送达率，静态网站生态变化风险，付费用户流失率，海外收款合规。",
+   "firstStep": "调研 Formspree、Netlify Forms 等竞品定价与功能，确定差异化切入点，搭建 MVP 验证需求。",
+   "matchScore": 75,
+   "matchReason": "用户有 AI 工具与自动化经验，可复用技术栈开发类似开发者工具，但缺乏 SaaS 运营与海外收款经验。",
+   "categoryId": 2,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "WhyItEarns / TrustMRR",
+    "grade": "A",
+    "url": "https://whyitearns.com/answers/ai-developer-tools-revenue"
+   }
+  },
+  {
+   "id": 213,
+   "boardId": 248,
+   "title": "卖视觉Agent Skills库给Claude Code/Codex/Cursor用户",
+   "what": "面向Claude Code、Codex、Cursor开发者与设计师，提供可安装、带预览的视觉风格Agent Skills库，按高级订阅制收费。",
+   "moneyLogic": "开发者与设计师付费订阅（标准价10美元/月），为获取现成可用的视觉风格Agent Skills以提升开发效率与界面质感。",
+   "incomeEvidence": "参考案例TrustMRR经Stripe验证5685美元MRR（2026-11-15同步）；该页另列算术示例：300订阅×10美元=3000美元/月（仅为示例非承诺）。",
+   "cost": "启动成本约30-80美元/月，含X Premium 30美元、Claude API按量、Cursor、Vercel托管、Stripe手续费。",
+   "timeCost": "上手运行后每周投入3-6小时维护更新。",
+   "risks": "Skills在用户agent内运行，平台规则禁止隐藏网络调用且须写明功能；订阅制收入随月波动；竞争者可快速复制技能库；需持续维护兼容Claude Code/Codex/Cursor更新。",
+   "firstStep": "在agentpicklist.com研究现有Skills库结构与定价，用Cursor搭建一个最小可用的视觉技能预览页原型。",
+   "matchScore": 65,
+   "matchReason": "可复用AI自动化流水线与内容站分发能力，但缺Agent Skills开发经验与开发者受众积累。",
+   "categoryId": 3,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Agent Picklist / TrustMRR",
+    "grade": "B",
+    "url": "https://agentpicklist.com/use-cases/sell-a-library-of-visual-agent-skills-for-claude-code-codex-and-cursor/"
+   }
+  },
+  {
+   "id": 214,
+   "boardId": 239,
+   "title": "PlugKit - AI社媒代发Agent",
+   "what": "接入Instagram、TikTok、YouTube、Facebook、X、LinkedIn六大平台，利用客户自带ChatGPT/Claude订阅剪辑视频、排期发布、自动回复评论私信并看数据的SaaS工具。",
+   "moneyLogic": "订阅制SaaS：Creator版49美元/月、Pro版97美元/月，客户绑卡后7天免费试用，试用转付费约1/3，强绑卡后付费客户量增2.5倍。",
+   "incomeEvidence": "作者自述：2026年9月首单630美元，10月9日破1000美元MRR，10月22日3000美元MRR，11月12日6497美元，11月17日7262美元/150活跃订阅，11月20日10103美元；Whop支付验证（2026-12-04）：14328美元MRR、272活跃订阅、近30天收入15175美元、累计21540美元。Meta广告获客约269欧元/人，花3762欧元获14客户尚未跑通。",
+   "cost": "原文未披露启动成本；产品用客户自有的ChatGPT/Claude订阅，不转售推理，自身成本主要为开发与服务器",
+   "timeCost": "原文未披露具体工时；2026年8月起步、9月上线，之后创始人每日公开更新MRR日志",
+   "risks": "平台API政策收紧/封号风险（Meta、TikTok等）、同类AI代发工具竞争激烈、订阅制回款依赖低流失、多平台合规（GDPR、数据隐私）、广告获客成本高且未跑通ROI。",
+   "firstStep": "调研Instagram/TikTok/YouTube官方API与非官方库现状，搭建单平台（如Instagram）发布+回复最小闭环Demo，跑通授权、排期、发布全链路。",
+   "matchScore": 65,
+   "matchReason": "用户具备AI自动化流水线与内容生产经验，可复用提示词工程与模型调度能力，但缺社媒平台API对接、视频剪辑渲染、多租户SaaS架构经验，需补齐技术栈。",
+   "categoryId": 2,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "Antheia / MilestoneWins",
+    "grade": "A",
+    "url": "https://www.antheia.win/en/posts/plugkit-ai-agent-social-media-14328-mrr/"
+   }
+  },
+  {
+   "id": 215,
+   "boardId": 243,
+   "title": "AI探店代做",
+   "what": "替本地商家制作探店视频，用AI生成画面、脚本、配音并配合数字人出镜，无需实地拍摄。",
+   "moneyLogic": "商家付费购买探店视频用于同城引流获客，按条收费：奶茶小吃类300-500元/条，火锅烧烤美容类600-800元/条，单条最高可达800多元。",
+   "incomeEvidence": "作者自述运营7个账号矩阵月入4-5万元，并明确提醒这是矩阵账号合计数，单账号天花板远低于此。",
+   "cost": "启动成本约9.6元/条（AI工具调用成本），另需投入线下获客时间成本。",
+   "timeCost": "案例中每周约2小时拍几秒空镜，其余脚本、配音、数字人交给AI；另需线下谈商家的时间",
+   "risks": "平台规则风险：同质化AI内容易被限流；竞争风险：低门槛导致从业者快速涌入压价；回款风险：采用“先做一条、不满意不收钱”模式存在坏账风险；合规风险：武汉警方提醒宣传零门槛高收益且要求垫付押金者多为诈骗；单账号收入天花板低，需靠多账号矩阵放大。",
+   "firstStep": "注册主流AI视频工具（如可灵、即梦、HeyGen等）测试生成一条探店样片，评估出片质量与单条耗时。",
+   "matchScore": 60,
+   "matchReason": "AI工具链与自动化流水线经验可直接复用降低制作成本，但核心获客依赖陌生线下拜访商家，与用户现有线上内容/技术资产匹配度中等。",
+   "categoryId": 22,
+   "issueDate": "2026-12-09",
+   "featured": false,
+   "source": {
+    "name": "碳硅纪 / 人人都是产品经理 子文",
+    "grade": "C",
+    "url": "https://tanguiji.com/items/nbfut8h9ascl8uh17cj7euglq"
    }
   }
  ],
@@ -5258,6 +5485,42 @@
    "source": {
     "name": "LootHub",
     "url": "https://loothub.org/blog/ai-training-scams-red-flags"
+   }
+  },
+  {
+   "id": 41,
+   "boardId": 57,
+   "title": "零门槛日入几百、要垫付押金的虚假数据标注招工",
+   "reason": "武汉警方2026年10月27日提醒：宣传足不出户、零门槛、日入几百上千又要垫付、充值、交押金、下载应用商店搜不到的应用的，全部是诈骗；虚假任务/数据标注是惯用套路，先给几单能结算的小任务，再推升级费、会员费、高级任务池。基础标注实际时薪仅十几元，与宣传严重不符。",
+   "categoryId": null,
+   "issueDate": "2026-12-09",
+   "source": {
+    "name": "碳硅纪",
+    "url": "https://tanguiji.com/items/nbfut8h9ascl8uh17cj7euglq"
+   }
+  },
+  {
+   "id": 42,
+   "boardId": 56,
+   "title": "以AI训练兼职为名、收入靠拉人头的招聘",
+   "reason": "SignalGigs提醒：若所谓工作的实际内容是招募下线、收入取决于拉了多少人而非完成任务，即为传销式骗局；正规AI训练岗位按任务/小时付费，有具名公司、可查的薪酬范围与正常申请流程，从不收钱。",
+   "categoryId": null,
+   "issueDate": "2026-12-09",
+   "source": {
+    "name": "SignalGigs",
+    "url": "https://signalgigs.com/blog/is-ai-training-work-a-scam"
+   }
+  },
+  {
+   "id": 43,
+   "boardId": 55,
+   "title": "先交钱才能赚钱的AI培训与任务：付费解锁收益",
+   "reason": "FTC口径与Braintrust指南：凡是先交押金、培训费、解锁费才能开始工作或提现的，一律是诈骗信号；2024年上半年美国任务诈骗报案损失已超2.2亿美元，中位数损失2300美元（BBB 2025年数据）。正规平台只向你付钱，不反向收费。",
+   "categoryId": null,
+   "issueDate": "2026-12-09",
+   "source": {
+    "name": "Braintrust",
+    "url": "https://www.usebraintrust.com/blog/how-to-make-money-with-ai"
    }
   }
  ]
