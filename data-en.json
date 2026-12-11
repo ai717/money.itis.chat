@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-12-09T10:40:00+08:00",
+ "exportedAt": "2026-12-11T10:40:00+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -270,6 +270,13 @@
    "id": 16,
    "date": "2026-12-09",
    "projectCount": 10,
+   "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 17,
+   "date": "2026-12-11",
+   "projectCount": 14,
    "warningCount": 3,
    "status": "done"
   }
@@ -4800,7 +4807,7 @@
    "matchReason": "User has Chinese content site SEO experience and AI automation pipeline capabilities, can directly reuse distribution channels and content production processes to create similar skill products.",
    "categoryId": 3,
    "issueDate": "2026-12-09",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "Ryan Doser",
     "grade": "C",
@@ -5003,6 +5010,314 @@
     "name": "Carbon Silicon Era / Everyone is a Product Manager sub-article",
     "grade": "C",
     "url": "https://tanguiji.com/items/nbfut8h9ascl8uh17cj7euglq"
+   }
+  },
+  {
+   "id": 216,
+   "boardId": 262,
+   "title": "WeChat Official Account Sticker Account Traffic Monetization",
+   "what": "Fixed niche, use AI standardized process to mass-produce sticker content, daily update 3-10 posts relying on traffic owner revenue sharing.",
+   "moneyLogic": "WeChat Traffic Owner ads share revenue with authors based on reads and clicks.",
+   "incomeEvidence": "Author claims single account cumulative earnings near ¥5000 in 4 months; original text states single account monthly income expectation ¥1000-2000 (expected, not verified).",
+   "cost": "Original text does not disclose startup costs; mainly AI tool subscriptions and material preparation time.",
+   "timeCost": "Requires 1-2 weeks to learn rules and build process, at least 50 benchmark materials in early stage, then daily update 3-10 posts.",
+   "risks": "Homogenization traffic limits and reposting pseudo-original violations; low single-account ceiling; platform rules tightening.",
+   "firstStep": "Today pick a niche, collect 20 low-follower viral hits and deconstruct title structures.",
+   "matchScore": 85,
+   "matchReason": "Content site experience and AI pipeline can directly reuse materials and production process.",
+   "categoryId": 12,
+   "issueDate": "2026-12-11",
+   "featured": true,
+   "source": {
+    "name": "Geek Max citing Shengcai Youshu Community sharing",
+    "grade": "C",
+    "url": "https://www.jikemax.com/sidehustle/case-22258441588142181"
+   }
+  },
+  {
+   "id": 217,
+   "boardId": 252,
+   "title": "StoryShort: Automated Faceless Short Video Generation & Scheduling",
+   "what": "Automatically generates and schedules TikTok/YouTube faceless short videos, builds MVP in 1-2 weeks, first copies competitor ad paths to validate paid acquisition.",
+   "moneyLogic": "Faceless channel operators pay $39-199/month subscription, saving the full workflow of scripting, voiceover, editing, and scheduling.",
+   "incomeEvidence": "TrustMRR verified via Stripe (2026-12-03): MRR 20679 dollars, 374 subscribers, cumulative 622708 dollars.",
+   "cost": "Startup cost undisclosed; founder states operating cost approx 5000 dollars/month, plus 30% lifetime affiliate revenue share.",
+   "timeCost": "Original text does not disclose daily hours; MVP built in 1-2 weeks.",
+   "risks": "Video model API cost volatility; platform policy tightening on AI faceless content; ad acquisition and affiliate share compress margins.",
+   "firstStep": "Check Meta Ad Library today for 3 similar tools to see if they are continuously running ads, judge if acquisition path is replicable.",
+   "matchScore": 85,
+   "matchReason": "AI pipeline and content site SEO directly reusable, free models can compress inference costs.",
+   "categoryId": 2,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-06-1650/"
+   }
+  },
+  {
+   "id": 218,
+   "boardId": 258,
+   "title": "AI Vertical Comic Drama Production & Platform Revenue Share",
+   "what": "The team uses AI to mass-produce vertical comic dramas, taking on commercial production contracts and uploading to platforms for revenue sharing.",
+   "moneyLogic": "Brands and content companies pay production contract fees; platforms share revenue based on views; viewers do not pay directly.",
+   "incomeEvidence": "Yangtze Evening News interview (unaudited): 5 people, 7 days, 3 dramas; one drama 200,000+ CNY revenue; hit single drama 2,000,000+ CNY; under one year total revenue 3,000,000+ CNY.",
+   "cost": "Startup cost undisclosed; original text estimates first month 3,000-6,000 CNY including computer and tools (estimate, not verified).",
+   "timeCost": "Original text says over ten hours per day, team of ten-plus with division of labor.",
+   "risks": "High hit-or-miss nature; platform revenue-share rules and throttling; script, asset, and music copyright; character consistency difficulties.",
+   "firstStep": "Today, use existing tools to produce 1 pilot episode of 1-2 minutes, run the script-to-finished-video SOP end-to-end.",
+   "matchScore": 80,
+   "matchReason": "AI content pipeline and distribution are reusable; lacking script/storyboard and commercial client acquisition.",
+   "categoryId": 10,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "Neodrop citing Yangtze Evening News",
+    "grade": "B",
+    "url": "https://neodrop.ai/post/QRFEvXdpr0E"
+   }
+  },
+  {
+   "id": 219,
+   "boardId": 261,
+   "title": "First Index: Solo SEO & AI Search Agency",
+   "what": "Solo agency operation using code and Claude to boost clients' Google search and AI answer visibility; client count capped.",
+   "moneyLogic": "Businesses pay monthly or project fees for search and AI exposure; clients acquired via referrals and cold outreach.",
+   "incomeEvidence": "Founder reports ~$570k annual revenue, 30 clients; median among solo AI services with disclosed figures in the index is $10,000/month.",
+   "cost": "Original source does not disclose startup costs; primarily model API and labor time.",
+   "timeCost": "Original source does not disclose hours; serves 30 clients.",
+   "risks": "Solo delivery ceiling; client churn; search and AI citation rule changes; slow cold-start client acquisition.",
+   "firstStep": "Today, turn own site's SEO case study into a one-page service sheet and send to 3 prospects to test demand.",
+   "matchScore": 78,
+   "matchReason": "Content site SEO and AI pipeline directly reusable; lacks B2B sales and delivery systems.",
+   "categoryId": 24,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "ProvenStartups",
+    "grade": "C",
+    "url": "https://provenstartups.com/blog/ideas-by-situation/can-one-person-run-an-ai-agency"
+   }
+  },
+  {
+   "id": 220,
+   "boardId": 255,
+   "title": "Vsub: Script-to-Faceless-Video Tool",
+   "what": "Paste a script, choose stick-figure, cartoon, clay, or other templates, and generate faceless YouTube videos with narration and illustrations, billed by the minute.",
+   "moneyLogic": "Faceless channel operators pay $99–$499/month for video minutes, saving on outsourced production.",
+   "incomeEvidence": "TrustMRR verified via Lemon Squeezy (2026-12-10): MRR $11,500, 150 subscribers, $29,800 last 30 days, $295,000 cumulative; founder claims higher with PayPal, unverified and not adopted.",
+   "cost": "Original did not disclose startup cost; mainly narration and image-generation APIs, rendering compute.",
+   "timeCost": "Original did not disclose hours; solo founder in Vietnam.",
+   "risks": "Revenue dropped from $4,700/mo to $1,600 then rebounded, high volatility; payment processor ends service 2027-03-31 requiring migration; intense competition.",
+   "firstStep": "Today run one script through the full pipeline to finished video, record actual cost per minute.",
+   "matchScore": 78,
+   "matchReason": "Template and prompt pipeline reusable; missing video rendering pipeline and overseas payment acceptance.",
+   "categoryId": 2,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/vsub/"
+   }
+  },
+  {
+   "id": 221,
+   "boardId": 257,
+   "title": "Etsy Printable Digital Files Shop",
+   "what": "List downloadable files like planners, worksheets, kids' activity pages, Canva templates, etc., relying on hundreds of SKUs for long-tail sales.",
+   "moneyLogic": "Buyers pay to download ready-made designs that save time; platform takes listing fees and transaction fees.",
+   "incomeEvidence": "Reddit seller self-reports summary: new shops mostly $0-100/month for first few months; ~300 listings after one year ~$350/month; 350+ listings have $1,000-1,700/month cases; 400 listings three years kids' category ~$3,500 profit/month.",
+   "cost": "Mainly Etsy listing fee $0.20/item plus transaction and payment fees (6.5%+3%+$0.25/order), plus design tool subscriptions.",
+   "timeCost": "Original did not disclose hours; need to continuously list up to hundreds of items.",
+   "risks": "Dependent on Etsy algorithm; homogenization price wars; copyright/trademark infringement can get shop banned; self-reported data unaudited.",
+   "firstStep": "Today pick a high-demand niche, use AI to make 10 file drafts and check trademark risks.",
+   "matchScore": 75,
+   "matchReason": "AI pipeline can bulk-generate SKUs; lacking English-market and Etsy operations hands-on experience.",
+   "categoryId": 3,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "Rushilo summary of Reddit seller self-reports",
+    "grade": "C",
+    "url": "https://rushilo.com/blog/how-much-make-selling-printables"
+   }
+  },
+  {
+   "id": 222,
+   "boardId": 256,
+   "title": "Out of Your League: Niche Paid Newsletter",
+   "what": "A journalist-run sports newsletter that monetized through tiered paid subscriptions and community after migrating from Substack to beehiiv.",
+   "moneyLogic": "Readers pay tiered subscription fees for deep niche content and community; platform take rate is lower than the original platform.",
+   "incomeEvidence": "beehiiv case study: 8 months post-migration, paid subscriptions grew from 355 to 437, annual net revenue from $11,945 to $21,773, free-to-paid conversion rose from 9.5% to 12%, open rate ~50%.",
+   "cost": "Original source did not disclose startup costs; mainly content production and community operations time.",
+   "timeCost": "Original source did not disclose hours.",
+   "risks": "Niche ceiling and personal IP dependency; platform take rate and migration risk; Chinese paid reading habits unproven.",
+   "firstStep": "Pick one niche from your existing site topics today, write a free sample issue to test subscription willingness.",
+   "matchScore": 75,
+   "matchReason": "Content site and AI production are reusable; lacking niche personal IP and paid reader trust.",
+   "categoryId": 7,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "beehiiv case study",
+    "grade": "B",
+    "url": "https://www.beehiiv.com/case-studies/out-of-your-league"
+   }
+  },
+  {
+   "id": 223,
+   "boardId": 249,
+   "title": "Amazing Marvin: Solo-operated Configurable Todo App",
+   "what": "Solo-developed configurable todo app with 50+ strategy toggles, user-composed workflows, SEO + newsletter + affiliate acquisition, no paid ads.",
+   "moneyLogic": "Users pay subscription for task management that fits their brain, $12/month or $8/month billed annually.",
+   "incomeEvidence": "TrustMRR verified via Stripe (2026-12-06): MRR $27301, 3056 active subscriptions, cumulative $2625026, last 30 days $31574.",
+   "cost": "Original did not disclose startup amount, self-funded; mainly development time and 1-2 part-time support.",
+   "timeCost": "Original did not disclose hours; launched May 2017, ~9-year long-cycle operation to present.",
+   "risks": "Solo maintenance and support pressure; todo space dominated by giants; SEO dependent on algorithms; growth measured in years, slow.",
+   "firstStep": "Today list the 3 most awkward fixed workflows in tools you use daily, check if communities complain about similar issues.",
+   "matchScore": 75,
+   "matchReason": "Content SEO and automation pipeline reusable for acquisition, lacking SaaS long-cycle operation experience.",
+   "categoryId": 4,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-07-1200/"
+   }
+  },
+  {
+   "id": 224,
+   "boardId": 259,
+   "title": "Gumroad Templates & Prompt Packs + Paid Newsletter",
+   "what": "Solo sells Notion templates and AI prompt packs on Gumroad, supplemented by paid newsletter and offline AI training.",
+   "moneyLogic": "Individuals and small teams buy template packs for workflow efficiency; advanced users subscribe to newsletter or sign up for training.",
+   "incomeEvidence": "Interview self-reports monthly income ~$8,000-10,000, ~70% from Gumroad; AI Toolbox sold 3,000+ copies at $37; template sales self-reported down 30%-40% due to AI.",
+   "cost": "Original did not disclose startup costs; mainly production time and platform fees.",
+   "timeCost": "Self-reports working mornings, writing 0.5-1 hour daily; total hours not disclosed.",
+   "risks": "AI adoption devalues basic templates; platform dependency; personal IP single point of failure; offline training hard to scale.",
+   "firstStep": "Today, organize a mature workflow into a template pack landing page, test free download conversion first.",
+   "matchScore": 72,
+   "matchReason": "Content distribution and AI production reusable; lacks English audience and Notion ecosystem accumulation.",
+   "categoryId": 3,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "AI Solopreneur Trend cites Niche Pursuits interview",
+    "grade": "C",
+    "url": "https://www.aisolotrend.com/en/articles/anfernee-tan-solopreneur-code-ai-for-the-work-he-dislikes"
+   }
+  },
+  {
+   "id": 225,
+   "boardId": 254,
+   "title": "Rybbit: Paid Hosted Version of Open-Source Web Analytics",
+   "what": "Open-source web analytics tool, code free to self-host, paid hosted version charges tiered by pageviews.",
+   "moneyLogic": "Webmasters pay hosting fees to avoid self-hosting maintenance; annual plan equals $13 or $26/month (100k PV).",
+   "incomeEvidence": "TrustMRR verified (2026-12-10): MRR $10,134, 350 subscribers, cumulative $119,650.",
+   "cost": "Original did not disclose startup cost; mainly server hosting and development maintenance.",
+   "timeCost": "Founder says built in 110 days; daily hours not disclosed.",
+   "risks": "Free self-hosting diverts paying users; acquisition relies on Reddit/HN/Product Hunt volatility; overseas payment compliance.",
+   "firstStep": "Deploy its self-hosted version on own site today, compare existing stats scope and cost.",
+   "matchScore": 72,
+   "matchReason": "Own content site and game portal can self-validate, lack SaaS ops and overseas payment experience.",
+   "categoryId": 6,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "LaunchVault / TrustMRR",
+    "grade": "A",
+    "url": "https://www.launchvault.ca/app/story/rybbit/"
+   }
+  },
+  {
+   "id": 226,
+   "boardId": 250,
+   "title": "GigRadar: Upwork AI Bidding Agent",
+   "what": "Scans new Upwork jobs for agencies/freelancers, filters them, writes proposals in the right tone for rapid bidding, and imports them into CRM.",
+   "moneyLogic": "Job seekers pay subscription fees for speed and win rate: $129 or $499/month, plus a $2,497 lifetime tier.",
+   "incomeEvidence": "TrustMRR verified via Stripe (2026-12-10): MRR $71,900 (~300 subscriptions), last 30 days $69,900; monthly revenue ~$136K in Sep 2026, dropped to $69K in Oct.",
+   "cost": "Launch cost not disclosed; main costs are model APIs, platform integration, and anti-risk maintenance.",
+   "timeCost": "Hours not disclosed; team of 2-5 (per founder).",
+   "risks": "Upwork may ban accounts for unapproved automation; official MCP already launched; revenue nearly halved in a single month; single-platform dependency.",
+   "firstStep": "Study Upwork's official MCP and automation rules today to confirm compliant integration boundaries before building product.",
+   "matchScore": 72,
+   "matchReason": "AI automation pipeline is reusable, but lacks Upwork ecosystem and overseas acquisition channels.",
+   "categoryId": 2,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/gigradar/"
+   }
+  },
+  {
+   "id": 227,
+   "boardId": 260,
+   "title": "Faceless YouTube Psychology Channel (Listed for Sale Case)",
+   "what": "7 Shorts plus 1 long-form video per week, using public interview clips with original narration editing, monetized via AdSense, now listed for sale.",
+   "moneyLogic": "Viewer views generate ad impressions; YouTube pays via AdSense revenue share.",
+   "incomeEvidence": "Empire Flippers verified net profit $53923, revenue $54145 (period not specified in original); approx $3000-4000/month over the last six months.",
+   "cost": "DIY startup cost undisclosed; acquisition listing price $97061, plus editing/narration labor required.",
+   "timeCost": "Seller states approx 30 hours/week.",
+   "risks": "Fair use policy risk for derivative content; reliance on YouTube algorithm and RPM; must maintain high output after purchase.",
+   "firstStep": "Today, create a similar Shorts sample with an original script to assess compliance and production time.",
+   "matchScore": 68,
+   "matchReason": "Content pipeline and AI editing reusable; copyright and English-language niche require separate evaluation.",
+   "categoryId": 13,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers Listing",
+    "grade": "B",
+    "url": "https://empireflippers.com/listing/96333/"
+   }
+  },
+  {
+   "id": 228,
+   "boardId": 251,
+   "title": "SoundBoost: AI Music Mastering Tool",
+   "what": "Upload tracks to get instant mastering via natural language or reference tracks, plus stem separation, vocal removal, and visual/music video generation.",
+   "moneyLogic": "Indie musicians pay subscriptions instead of studio mastering, tiers from $4.99 to $24/month.",
+   "incomeEvidence": "TrustMRR verified via Stripe+RevenueCat (2026-12-01): MRR $37,100 ~3,100 subs, last 30 days $60,500, lifetime $421,000.",
+   "cost": "Original did not disclose startup cost; mainly audio inference compute and multi-platform maintenance.",
+   "timeCost": "Original did not disclose hours; solo operation since Nov 2023.",
+   "risks": "Compute costs scale with usage; big audio players entering; word-of-mouth channels unpredictable; solo key-person risk.",
+   "firstStep": "Today, use open-source audio models to build a minimal demo from upload to master output, test per-run cost.",
+   "matchScore": 68,
+   "matchReason": "AI toolchain and content distribution reusable, lacks audio domain moat.",
+   "categoryId": 2,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-04-0826/"
+   }
+  },
+  {
+   "id": 229,
+   "boardId": 253,
+   "title": "EmailEngine: Open-Source-Driven Email API License",
+   "what": "Self-hosted email API, one address to read/write Gmail, Microsoft 365 and other inboxes; free library for traffic, paid license for monetization.",
+   "moneyLogic": "Developers and enterprises pay $1450/year or $199/month license fee to avoid self-built email integration complexity.",
+   "incomeEvidence": "TrustMRR verified (2026-12-10): MRR 21306 dollars, 250 subscriptions, cumulative 651124 dollars.",
+   "cost": "Startup cost undisclosed; interview states fixed costs near 5000 dollars/month (as of 2025-11).",
+   "timeCost": "20-30 hours/week (as of 2025-11 interview).",
+   "risks": "Single-person single point of failure; email protocols and big-tech API changes drive up maintenance; long enterprise sales cycles.",
+   "firstStep": "Today, inventory the most painful developer integration point in your pipeline, check if a paid license model already sells for it.",
+   "matchScore": 62,
+   "matchReason": "SEO and technical content reusable for traffic; lacking email protocol depth and B2B sales.",
+   "categoryId": 4,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "LaunchVault / TrustMRR",
+    "grade": "A",
+    "url": "https://www.launchvault.ca/app/story/emailengine/"
    }
   }
  ],
@@ -5521,6 +5836,42 @@
    "source": {
     "name": "Braintrust",
     "url": "https://www.usebraintrust.com/blog/how-to-make-money-with-ai"
+   }
+  },
+  {
+   "id": 44,
+   "boardId": 60,
+   "title": "Must Pay Activation Fee and Training Fee First to Do AI Work",
+   "reason": "Charges upfront in the name of activation deposit, training fee, starter kit, designated equipment, account upgrade, or cryptocurrency to unlock earnings. FTC definition: having to pay money to get a job is a scam; legitimate platforms only pay workers.",
+   "categoryId": null,
+   "issueDate": "2026-12-11",
+   "source": {
+    "name": "EvalGigs citing FTC",
+    "url": "https://evalgigs.com/guides/are-ai-training-jobs-legit/"
+   }
+  },
+  {
+   "id": 45,
+   "boardId": 59,
+   "title": "Buying, selling, or renting AI training platform accounts",
+   "reason": "Selling or renting verified accounts that have passed screening to users who don't meet regional eligibility, or borrowing others' accounts for revenue sharing; platforms ban accounts, sellers may take payment without delivering or withhold earnings, and those lending their identity also bear identity risks.",
+   "categoryId": null,
+   "issueDate": "2026-12-11",
+   "source": {
+    "name": "RemoteApply",
+    "url": "https://remoteapply.ai/blog/ai-training-job-scams"
+   }
+  },
+  {
+   "id": 46,
+   "boardId": 58,
+   "title": "Pay deposit to unlock AI tasks and withdrawals",
+   "reason": "Strangers lure victims via messages with simple tasks like liking and rating; fake backend commissions pay out small amounts first to build trust, then demand a deposit or crypto collateral to unlock tasks or withdrawals—the money is never returned. FTC guidance: on-screen earnings aren't real; never pay to get paid.",
+   "categoryId": null,
+   "issueDate": "2026-12-11",
+   "source": {
+    "name": "Trainwage cited by FTC",
+    "url": "https://trainwage.com/ai-job-scams"
    }
   }
  ]

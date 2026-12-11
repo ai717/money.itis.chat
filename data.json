@@ -1,7 +1,7 @@
 {
  "site": "搞钱项目库",
  "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
- "exportedAt": "2026-12-09T10:40:00+08:00",
+ "exportedAt": "2026-12-11T10:40:00+08:00",
  "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
  "categories": [
   {
@@ -270,6 +270,13 @@
    "id": 16,
    "date": "2026-12-09",
    "projectCount": 10,
+   "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 17,
+   "date": "2026-12-11",
+   "projectCount": 14,
    "warningCount": 3,
    "status": "done"
   }
@@ -4800,7 +4807,7 @@
    "matchReason": "用户拥有中文内容站SEO经验与AI自动化流水线能力，可直接复用分发渠道与内容生产流程制作同类技能产品。",
    "categoryId": 3,
    "issueDate": "2026-12-09",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "Ryan Doser",
     "grade": "C",
@@ -5003,6 +5010,314 @@
     "name": "碳硅纪 / 人人都是产品经理 子文",
     "grade": "C",
     "url": "https://tanguiji.com/items/nbfut8h9ascl8uh17cj7euglq"
+   }
+  },
+  {
+   "id": 216,
+   "boardId": 262,
+   "title": "公众号贴图号流量主",
+   "what": "固定细分赛道，用AI标准化流程批量生产贴图内容，日更3-10条靠流量主分成。",
+   "moneyLogic": "微信流量主广告按阅读与点击给作者分成。",
+   "incomeEvidence": "作者自述4个月单账号累计收益近5000元；原文称单号月收益预期1000-2000元（预期，非实证）。",
+   "cost": "原文未披露启动成本；主要为AI工具订阅与素材准备时间。",
+   "timeCost": "需1-2周学规则搭流程，前期至少50篇对标素材，之后日更3-10条。",
+   "risks": "同质化限流与搬运伪原创违规；单号天花板低；平台规则收紧。",
+   "firstStep": "今天选一个细分赛道，收集20条低粉爆款并拆标题结构。",
+   "matchScore": 85,
+   "matchReason": "内容站经验与AI流水线可直接复用素材与生产流程。",
+   "categoryId": 12,
+   "issueDate": "2026-12-11",
+   "featured": true,
+   "source": {
+    "name": "极客Max引生财有术社区分享",
+    "grade": "C",
+    "url": "https://www.jikemax.com/sidehustle/case-22258441588142181"
+   }
+  },
+  {
+   "id": 217,
+   "boardId": 252,
+   "title": "StoryShort：无脸短视频自动生成与排期",
+   "what": "自动生成并排期TikTok/YouTube无脸短视频，1-2周建成MVP，先抄竞品广告路径验证付费。",
+   "moneyLogic": "无脸频道运营者付39至199美元/月订阅，省脚本配音剪辑排期全流程。",
+   "incomeEvidence": "TrustMRR经Stripe验证（2026-12-03）：MRR 20679美元、374订阅、累计622708美元。",
+   "cost": "启动成本未披露；创始人自述运行成本约5000美元/月，另付联盟30%终身分成。",
+   "timeCost": "原文未披露日常工时；MVP用1-2周建成。",
+   "risks": "视频模型API成本波动；平台对AI无脸内容政策收紧；广告获客与联盟分成压毛利。",
+   "firstStep": "今天查Meta广告库里3个同类工具是否持续投放，判断获客路径可否复制。",
+   "matchScore": 85,
+   "matchReason": "AI流水线与内容站SEO可直接复用，免费模型可压推理成本。",
+   "categoryId": 2,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-06-1650/"
+   }
+  },
+  {
+   "id": 218,
+   "boardId": 258,
+   "title": "AI漫剧承制与平台分账",
+   "what": "团队用AI批量生产竖屏漫剧，接商单承制并上平台分账。",
+   "moneyLogic": "品牌与内容公司付承制商单费，平台按播放分账，观众不直接付费。",
+   "incomeEvidence": "扬子晚报采访未经审计：5人7天3部、一部20多万元营收，爆款单剧200多万元，不到一年总营收300多万元。",
+   "cost": "启动成本未披露；原文复制测算首月3000-6000元含电脑与工具（测算，非实证）。",
+   "timeCost": "原文称每天十几小时，团队十多人分工。",
+   "risks": "爆款偶然性大；分账规则与限流；剧本素材音乐版权；角色一致性难。",
+   "firstStep": "今天用现有工具做1集1-2分钟样片，跑通剧本到成片SOP。",
+   "matchScore": 80,
+   "matchReason": "AI内容流水线与分发可复用，缺剧本分镜与商单获客。",
+   "categoryId": 10,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "Neodrop引扬子晚报",
+    "grade": "B",
+    "url": "https://neodrop.ai/post/QRFEvXdpr0E"
+   }
+  },
+  {
+   "id": 219,
+   "boardId": 261,
+   "title": "First Index：单人SEO与AI搜索代运营",
+   "what": "单人代运营，用代码与Claude帮客户提升Google搜索与AI回答可见度，客户数封顶。",
+   "moneyLogic": "企业为搜索与AI曝光付月费或项目费，靠转介绍与冷外联获客。",
+   "incomeEvidence": "创始人自述约57万美元年收入、30个客户；索引中单人AI服务有数字者中位数10000美元/月。",
+   "cost": "原文未披露启动成本；主要为模型API与人力时间。",
+   "timeCost": "原文未披露工时；服务30个客户。",
+   "risks": "单人交付上限；客户流失；搜索与AI引用规则变动；冷启动获客慢。",
+   "firstStep": "今天把自有站的SEO案例做成一页服务单，发给3个潜在客户测需求。",
+   "matchScore": 78,
+   "matchReason": "内容站SEO与AI流水线可直接复用，缺B2B销售与交付体系。",
+   "categoryId": 24,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "ProvenStartups",
+    "grade": "C",
+    "url": "https://provenstartups.com/blog/ideas-by-situation/can-one-person-run-an-ai-agency"
+   }
+  },
+  {
+   "id": 220,
+   "boardId": 255,
+   "title": "Vsub：脚本转无脸视频工具",
+   "what": "粘贴脚本选火柴人、卡通、黏土等模板，生成带旁白插图的无脸YouTube视频，按分钟计费。",
+   "moneyLogic": "无脸频道运营者付99至499美元/月买视频分钟数，省外包制作。",
+   "incomeEvidence": "TrustMRR经Lemon Squeezy验证（2026-12-10）：MRR 11500美元、150订阅、近30天29800美元、累计295000美元；创始人另称含PayPal更高，未核实不采。",
+   "cost": "原文未披露启动成本；主要为旁白与生图API、渲染算力。",
+   "timeCost": "原文未披露工时；越南单人创始人。",
+   "risks": "收入曾从4700美元/月跌至1600美元再反弹，波动大；支付商2027-03-31停付需迁移；同类竞争激烈。",
+   "firstStep": "今天跑通一条脚本到成片全链路，记录每分钟真实成本。",
+   "matchScore": 78,
+   "matchReason": "模板与提示词流水线可复用，缺视频渲染管线与海外收单。",
+   "categoryId": 2,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/vsub/"
+   }
+  },
+  {
+   "id": 221,
+   "boardId": 257,
+   "title": "Etsy可打印数字文件店铺",
+   "what": "上架计划表、工作表、儿童活动页、Canva模板等下载文件，靠数百SKU长尾出单。",
+   "moneyLogic": "买家为现成设计与省时间付费下载，平台抽上架费与交易费。",
+   "incomeEvidence": "Reddit卖家自述汇总：新店头几月多为0-100美元/月；约300条一年约350美元/月；350条以上有1000-1700美元/月案例；400条三年儿童类约3500美元利润/月。",
+   "cost": "主要为Etsy上架费0.20美元/条及交易与支付费（6.5%+3%+0.25美元/单），另有设计工具订阅。",
+   "timeCost": "原文未披露工时；需持续上架至数百条。",
+   "risks": "依赖Etsy算法；同质化价格战；版权商标侵权可封店；自述数据未审计。",
+   "firstStep": "今天选一个刚需垂类，用AI做10套文件草稿并核对商标风险。",
+   "matchScore": 75,
+   "matchReason": "AI流水线可批量生成SKU，缺英文市场与Etsy运营实战。",
+   "categoryId": 3,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "Rushilo汇总Reddit卖家自述",
+    "grade": "C",
+    "url": "https://rushilo.com/blog/how-much-make-selling-printables"
+   }
+  },
+  {
+   "id": 222,
+   "boardId": 256,
+   "title": "Out of Your League：垂类付费Newsletter",
+   "what": "记者运营的体育newsletter，从Substack迁到beehiiv后靠分档付费订阅与社区变现。",
+   "moneyLogic": "读者为深度垂类内容与社区付分档订阅费，平台抽成低于原平台。",
+   "incomeEvidence": "beehiiv平台案例：迁移后8个月付费订阅355增至437，年净收入11945增至21773美元，免费转付费9.5%升至12%，打开率约50%。",
+   "cost": "原文未披露启动成本；主要为内容生产与社区运营时间。",
+   "timeCost": "原文未披露工时。",
+   "risks": "垂类天花板与个人IP依赖；平台抽成与迁移风险；中文付费阅读习惯待验证。",
+   "firstStep": "今天从现有站选题里挑一个垂类，写一期免费样刊测订阅意愿。",
+   "matchScore": 75,
+   "matchReason": "内容站与AI生产可复用，缺垂类个人IP与付费读者信任。",
+   "categoryId": 7,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "beehiiv案例",
+    "grade": "B",
+    "url": "https://www.beehiiv.com/case-studies/out-of-your-league"
+   }
+  },
+  {
+   "id": 223,
+   "boardId": 249,
+   "title": "Amazing Marvin：可配置待办应用单人运营",
+   "what": "单人开发可配置待办应用，50+策略开关，用户自组工作流，SEO+newsletter+联盟获客、无付费广告。",
+   "moneyLogic": "用户为适配自己大脑的任务管理付订阅费，12美元/月或年付8美元/月。",
+   "incomeEvidence": "TrustMRR经Stripe验证（2026-12-06）：MRR 27301美元、3056活跃订阅、累计2625026美元、近30天31574美元。",
+   "cost": "原文未披露启动金额，自筹资金；主要为开发时间与1-2名兼职支持。",
+   "timeCost": "原文未披露工时；2017年5月上线至今约9年长周期运营。",
+   "risks": "单人维护与客服压力；待办赛道巨头林立；SEO依赖算法；增长以年计、慢。",
+   "firstStep": "今天列出自己每天在用的工具里最别扭的3个固定流程，查对应社区是否有人抱怨同类问题。",
+   "matchScore": 75,
+   "matchReason": "内容SEO与自动化流水线可复用获客端，缺SaaS长周期运营经验。",
+   "categoryId": 4,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-07-1200/"
+   }
+  },
+  {
+   "id": 224,
+   "boardId": 259,
+   "title": "Gumroad模板与提示词包加付费通讯",
+   "what": "单人在Gumroad卖Notion模板与AI提示词包，辅以付费newsletter与线下AI培训。",
+   "moneyLogic": "个人与小团队为工作流效率买模板包，进阶者订阅通讯或报培训。",
+   "incomeEvidence": "访谈自述月入约8000-10000美元，约70%来自Gumroad；AI Toolbox售价37美元卖出3000多份；模板销售自述因AI下降30%-40%。",
+   "cost": "原文未披露启动成本；主要为制作时间与平台手续费。",
+   "timeCost": "自述每天上午工作、写作0.5-1小时；总工时未披露。",
+   "risks": "AI普及让基础模板贬值；平台依赖；个人IP单点故障；线下培训难规模化。",
+   "firstStep": "今天把一条成熟工作流整理成模板包目录页，先测免费下载转化。",
+   "matchScore": 72,
+   "matchReason": "内容分发与AI生产可复用，缺英文受众与Notion生态积累。",
+   "categoryId": 3,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "AI Solopreneur Trend引Niche Pursuits访谈",
+    "grade": "C",
+    "url": "https://www.aisolotrend.com/en/articles/anfernee-tan-solopreneur-code-ai-for-the-work-he-dislikes"
+   }
+  },
+  {
+   "id": 225,
+   "boardId": 254,
+   "title": "Rybbit：开源网站分析的付费托管版",
+   "what": "开源网站分析工具，代码免费可自托管，付费托管版按PV分级收费。",
+   "moneyLogic": "站长为免自建维护付托管费，年付折合13或26美元/月（10万PV）。",
+   "incomeEvidence": "TrustMRR验证（2026-12-10）：MRR 10134美元、350订阅、累计119650美元。",
+   "cost": "原文未披露启动成本；主要为服务器托管与开发维护。",
+   "timeCost": "创始人自述110天建成；日常工时未披露。",
+   "risks": "免费自托管分流付费用户；获客依赖Reddit/HN/Product Hunt波动；海外收单合规。",
+   "firstStep": "今天在自有站部署其自托管版，对比现有统计口径与成本。",
+   "matchScore": 72,
+   "matchReason": "自有内容站与游戏门户可自用验证，缺SaaS运维与海外收单经验。",
+   "categoryId": 6,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "LaunchVault / TrustMRR",
+    "grade": "A",
+    "url": "https://www.launchvault.ca/app/story/rybbit/"
+   }
+  },
+  {
+   "id": 226,
+   "boardId": 250,
+   "title": "GigRadar：Upwork AI投标Agent",
+   "what": "为Upwork机构/自由职业者扫描新单、筛选、按语气写提案快速投标并导入CRM。",
+   "moneyLogic": "接单者为抢速度与中标率付订阅费，129或499美元/月，另有2497美元终身档。",
+   "incomeEvidence": "TrustMRR经Stripe验证（2026-12-10）：MRR 71900美元约300订阅、近30天69900美元；月收入2026年9月约13.6万美元、10月降至6.9万美元。",
+   "cost": "原文未披露启动成本；主要为模型API、平台集成与反风控维护。",
+   "timeCost": "原文未披露工时；团队2-5人（创始人填写）。",
+   "risks": "Upwork未批准自动化可限号，官方已推自有MCP；收入曾单月近腰斩；依赖单一平台。",
+   "firstStep": "今天研读Upwork官方MCP与自动化规则，确认合规接入边界再谈产品。",
+   "matchScore": 72,
+   "matchReason": "AI自动化流水线可复用，但缺Upwork生态与海外获客渠道。",
+   "categoryId": 2,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/gigradar/"
+   }
+  },
+  {
+   "id": 227,
+   "boardId": 260,
+   "title": "无脸YouTube心理学频道（挂牌案例）",
+   "what": "每周7条Shorts加1条长视频，用公开访谈片段加原创旁白剪辑，AdSense变现，现挂牌出售。",
+   "moneyLogic": "观众观看产生广告展示，YouTube按AdSense分成付费。",
+   "incomeEvidence": "Empire Flippers核验口径净利53923美元、营收54145美元（周期原文未明示）；近六个月约3000-4000美元/月。",
+   "cost": "自建启动成本未披露；收购挂牌价97061美元，另需剪辑旁白人力。",
+   "timeCost": "卖家自述每周约30小时。",
+   "risks": "二创素材fair use政策风险；依赖YouTube算法与RPM；买入后需维持高产。",
+   "firstStep": "今天用原创脚本做一条同类Shorts样片，评估合规与制作耗时。",
+   "matchScore": 68,
+   "matchReason": "内容流水线与AI剪辑可复用，版权与英文赛道需另行评估。",
+   "categoryId": 13,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers挂牌",
+    "grade": "B",
+    "url": "https://empireflippers.com/listing/96333/"
+   }
+  },
+  {
+   "id": 228,
+   "boardId": 251,
+   "title": "SoundBoost：AI音乐母带工具",
+   "what": "上传曲目用自然语言或参考曲秒出母带，扩展分轨、去人声、视觉与音乐视频生成。",
+   "moneyLogic": "独立音乐人付订阅替代录音棚母带，4.99至24美元/月多档。",
+   "incomeEvidence": "TrustMRR经Stripe+RevenueCat验证（2026-12-01）：MRR 37100美元约3100订阅、近30天60500美元、累计421000美元。",
+   "cost": "原文未披露启动成本；主要为音频推理算力与多端维护。",
+   "timeCost": "原文未披露工时；2023年11月起步单人运营。",
+   "risks": "算力成本随用量涨；音频大厂入场；口碑渠道不可控；单人关键人风险。",
+   "firstStep": "今天用开源音频模型跑通上传到母带输出的最小Demo，测单次成本。",
+   "matchScore": 68,
+   "matchReason": "AI工具链与内容分发可复用，缺音频专业壁垒。",
+   "categoryId": 2,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-04-0826/"
+   }
+  },
+  {
+   "id": 229,
+   "boardId": 253,
+   "title": "EmailEngine：开源引流的邮件API许可证",
+   "what": "自托管邮件API，一个地址读写Gmail、Microsoft 365等邮箱，免费库引流、付费许可证变现。",
+   "moneyLogic": "开发者与企业为省自建邮件集成复杂度付1450美元/年或199美元/月授权费。",
+   "incomeEvidence": "TrustMRR验证（2026-12-10）：MRR 21306美元、250订阅、累计651124美元。",
+   "cost": "启动成本未披露；访谈自述固定成本近5000美元/月（2025-11口径）。",
+   "timeCost": "每周20-30小时（2025-11访谈口径）。",
+   "risks": "单人单点故障；邮件协议与大厂接口变更推高维护；企业销售周期长。",
+   "firstStep": "今天盘点自己流水线里最痛的一个开发者集成点，查是否已有付费许可证模式在卖。",
+   "matchScore": 62,
+   "matchReason": "SEO与技术内容可复用引流，缺邮件协议深度与B2B销售。",
+   "categoryId": 4,
+   "issueDate": "2026-12-11",
+   "featured": false,
+   "source": {
+    "name": "LaunchVault / TrustMRR",
+    "grade": "A",
+    "url": "https://www.launchvault.ca/app/story/emailengine/"
    }
   }
  ],
@@ -5521,6 +5836,42 @@
    "source": {
     "name": "Braintrust",
     "url": "https://www.usebraintrust.com/blog/how-to-make-money-with-ai"
+   }
+  },
+  {
+   "id": 44,
+   "boardId": 60,
+   "title": "先交激活费培训费才能做AI工作",
+   "reason": "以激活押金、培训费、入门套件、指定设备、账户升级或解锁收益的加密货币为名先收费。FTC口径：要付钱才能得到工作即诈骗；正规平台只向工作者付钱。",
+   "categoryId": null,
+   "issueDate": "2026-12-11",
+   "source": {
+    "name": "EvalGigs引FTC",
+    "url": "https://evalgigs.com/guides/are-ai-training-jobs-legit/"
+   }
+  },
+  {
+   "id": 45,
+   "boardId": 59,
+   "title": "买卖或租借AI训练平台账号",
+   "reason": "向不符合地区资格者出售或出租已验证账号、代过筛选，或借用他人账号分账；平台会封号，卖家可能收钱不交付或扣住报酬，借出身份者还承担身份风险。",
+   "categoryId": null,
+   "issueDate": "2026-12-11",
+   "source": {
+    "name": "RemoteApply",
+    "url": "https://remoteapply.ai/blog/ai-training-job-scams"
+   }
+  },
+  {
+   "id": 46,
+   "boardId": 58,
+   "title": "付押金解锁AI任务与提现",
+   "reason": "陌生消息以点赞、评分等简单任务引流，后台假佣金先小额到账建立信任，随后要求充值或加密货币押金解锁任务或提现，钱不退。FTC口径：屏幕收益不是真的，永不付钱换取报酬。",
+   "categoryId": null,
+   "issueDate": "2026-12-11",
+   "source": {
+    "name": "Trainwage引FTC",
+    "url": "https://trainwage.com/ai-job-scams"
    }
   }
  ]
