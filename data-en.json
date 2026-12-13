@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-12-11T10:40:00+08:00",
+ "exportedAt": "2026-12-13T10:40:00+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -277,6 +277,13 @@
    "id": 17,
    "date": "2026-12-11",
    "projectCount": 14,
+   "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 18,
+   "date": "2026-12-13",
+   "projectCount": 15,
    "warningCount": 3,
    "status": "done"
   }
@@ -5027,7 +5034,7 @@
    "matchReason": "Content site experience and AI pipeline can directly reuse materials and production process.",
    "categoryId": 12,
    "issueDate": "2026-12-11",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "Geek Max citing Shengcai Youshu Community sharing",
     "grade": "C",
@@ -5318,6 +5325,336 @@
     "name": "LaunchVault / TrustMRR",
     "grade": "A",
     "url": "https://www.launchvault.ca/app/story/emailengine/"
+   }
+  },
+  {
+   "id": 230,
+   "boardId": 268,
+   "title": "WeChat Mini Game 'Ant Moving Painting': Individual Uses AI to Write Code and Monetizes via Rewarded Ads",
+   "what": "Individual developer wrote code with Claude Code, released WeChat mini game with zero paid user acquisition, 440 levels of pixel art color sorting puzzles, monetized via rewarded video ads",
+   "moneyLogic": "Players play for free, watch rewarded video ads for hints/rewards, developer profits from ad revenue share (rewarded videos account for 90.6%)",
+   "incomeEvidence": "Author states: first day with ads ¥3.65; three weeks later on 2026-11-13 single day ¥2002.04; last 7 days total ¥2730.44; rewarded videos 90.6% of daily revenue, interstitials 1.9%; avg 7 rewarded videos watched per user per day; 57% of revenue from search last week; new game seed period users grew 10x",
+   "cost": "Approx ¥30/year individual certification fee, plus Claude Code subscription (amount not disclosed in original); no paid acquisition, main costs are certification, tool subscriptions, and time.",
+   "timeCost": "Original text does not disclose daily hours",
+   "risks": "Survivorship bias; WeChat review and traffic monetization thresholds may tighten; need to continuously produce 440+ levels; new game seed period traffic dividend only once, revenue decline risk",
+   "firstStep": "Today register WeChat mini game individual entity (¥30 certification), use Claude Code to prototype a color sorting level editor and get WeChat mini game basic framework running",
+   "matchScore": 85,
+   "matchReason": "User has mini game development experience and AI full-stack pipeline, can reuse tech stack and distribution channels to quickly replicate",
+   "categoryId": 5,
+   "issueDate": "2026-12-13",
+   "featured": true,
+   "source": {
+    "name": "100mini Case Library",
+    "grade": "C",
+    "url": "https://100mini.com/zh/showcase/crumb-colony"
+   }
+  },
+  {
+   "id": 231,
+   "boardId": 263,
+   "title": "PlugKit: MCP Connects Social Media Accounts to AI Assistants, Edit & Publish & Operate in One Sentence",
+   "what": "Via MCP protocol, connect Instagram/TikTok/YouTube and other social accounts to the user's existing paid ChatGPT/Claude subscriptions; users complete video editing, subtitles, scheduling, replying to comments and DMs, and reading analytics with natural-language commands — no new dashboard needed.",
+   "moneyLogic": "Creator subscription model: Creator tier $49/mo (5 accounts), Pro tier $97/mo (30 accounts), 7-day free trial requires card binding. AI inference costs are borne by the user's own AI subscription; PlugKit only takes a platform fee.",
+   "incomeEvidence": "TrustMRR verified via Whop API (2026-12-12): MRR $17,200, active subscriptions 330, last 30 days revenue $17,300, lifetime revenue $26,900; monthly breakdown: Sep $630, Oct $4,900, Nov $14,100.",
+   "cost": "Original source did not disclose startup costs. Main cost components: MCP server development & maintenance, social platform API compliance adaptation, customer acquisition marketing (founder self-reported Meta ads ~€269/CAC).",
+   "timeCost": "Original source did not disclose founder's daily hours.",
+   "risks": "Social platform API rule changes (e.g., throttling/bans), slow MCP directory review & listing affecting distribution, high Meta ads CAC (~€269), reliance on users bringing their own AI subscriptions may limit conversion of non-paying users.",
+   "firstStep": "Sign up for PlugKit free trial to experience the MCP integration flow, while reading the Anthropic MCP spec and Instagram/TikTok Graph API docs to assess technical feasibility of building a similar connector.",
+   "matchScore": 82,
+   "matchReason": "User is familiar with AI tools and automation pipelines, has content-site SEO experience reusable for organic acquisition; core stack (MCP + social APIs) not directly practiced but can be picked up quickly.",
+   "categoryId": 2,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/plugkit/"
+   }
+  },
+  {
+   "id": 232,
+   "boardId": 265,
+   "title": "Facecam AI: Browser-based Real-time AI Face Swap/Voice Change Studio",
+   "what": "Solo-developed browser-based real-time AI studio supporting face swap, voice change, AI filters, and virtual avatars for Zoom/Meet/Discord/OBS live streams; no installation required, also offers a Chrome extension; targets streamers/VTubers/gamers/creators; ~19,500 registered users.",
+   "moneyLogic": "Subscription model: free tier allows 1 photo face swap per day; paid tiers at $10/20/100 per month; core selling point is live real-time face swap (79% of paying users use it); buyers are streamers/content creators looking to enhance show effects or protect privacy.",
+   "incomeEvidence": "TrustMRR Stripe verified (2026-12-10): MRR $6,012, 448 subscribers, last 30 days revenue $8,063 (MoM +116%), cumulative revenue $17,038; founder reports gross margin ~83%.",
+   "cost": "Original text does not disclose startup capital; main costs are GPU inference (using Modal serverless pay-as-you-go, no fixed server bills), domain/infrastructure, development time.",
+   "timeCost": "Founder reports 5-10 hours of operations per week.",
+   "risks": "Cumulative revenue only $17k, business flywheel very young (ramped up after Oct 2026 restart); face swap tech faces compliance and platform policy risks (live platforms may ban/throttle); solo maintenance, code and models depend on third-party service (Modal).",
+   "firstStep": "Today list 10 'test my X/check my Y' type search queries, check Google result strength one by one, pick 3 weak result pages to build free tool page prototypes.",
+   "matchScore": 78,
+   "matchReason": "Familiar with AI toolchain and automation pipelines, skilled at SEO free tool page acquisition (this project got traffic via ~1000 tool pages), can reuse content production and distribution capabilities; but needs to build SaaS operations and compliance review experience.",
+   "categoryId": 6,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-11-1600/"
+   }
+  },
+  {
+   "id": 233,
+   "boardId": 276,
+   "title": "BoltAI: Mac All-in-One AI Client, Perpetual License Model",
+   "what": "BoltAI is a native Mac AI client; users can invoke the built-in model service for replies with a hotkey in any text field, no need to switch to the ChatGPT web page; it does not provide quotas and uses a bring-your-own-model mode.",
+   "moneyLogic": "Users purchase a perpetual license upfront (pricing from $9 rising to $100 for the Pro tier, includes 1 year of updates), paying for the convenience of invoking their own model service via hotkey in any input field.",
+   "incomeEvidence": "Founder states: BoltAI averages ~$25000/month (range $15000-$30000/month), gross margin near 90%; PDF Pals $1000-$2000/month, KTool $1500 MRR.",
+   "cost": "Original text does not disclose startup costs or daily hours; main costs are native Mac development maintenance, distribution, and support.",
+   "timeCost": "Original text does not disclose daily/weekly hours invested.",
+   "risks": "Non-subscription model requires continuous new customer acquisition; faces competition from official desktop apps; Mac-only single platform; sales dropped when price rose to $110.",
+   "firstStep": "Research Mac native dev stack or use Electron/Tauri cross-platform approach to validate core interaction prototype.",
+   "matchScore": 75,
+   "matchReason": "User is familiar with AI tools and automation pipelines, has paid/free model usage experience, reusable for AI client product thinking, but lacks native Mac development experience.",
+   "categoryId": 4,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "Indie Hackers Interview",
+    "grade": "C",
+    "url": "https://www.indiehackers.com/post/tech/making-30k-mo-from-an-ai-product-with-a-perpetual-license-cRvgt7fySrr3M76MSVas"
+   }
+  },
+  {
+   "id": 234,
+   "boardId": 269,
+   "title": "Xiaohongshu Virtual Resources Single-Product Store (Home Renovation Guides, etc.)",
+   "what": "Open multiple stores on Xiaohongshu selling virtual resources (e.g., home renovation guides), deepen single products, and funnel resources to private-domain website for secondary sales.",
+   "moneyLogic": "Users pay for virtual resources like home renovation pitfall-avoidance/practical guides; private-domain website secondarily converts same or related resources.",
+   "incomeEvidence": "Publicly shared compilation, not separately verified: single-store single-product annual revenue 110,000+; one home renovation guide sold 1,000 copies in under 1 year, nearly 30,000; summer vacation single month nearly 30,000, cumulative withdrawal 113,000+ as of November; private-domain site 10,000+ in two months; operations process post 306,000 impressions, 1,803 saves.",
+   "cost": "Original did not disclose startup costs or daily hours; main cost components: store deposit, product selection/content creation time, promotion/ad spend (if any), private-domain site maintenance.",
+   "timeCost": "Original did not disclose.",
+   "risks": "Multi-store matrix compliance risk, content copyright infringement risk, platform traffic and store rule changes, private-domain traffic diversion violations leading to bans, single-product dependency weak cycle resistance.",
+   "firstStep": "Today organize one Xiaohongshu account, publish 1 home renovation pitfall-avoidance/guide note to test traffic and save conversion, simultaneously research pricing and delivery process for similar virtual resources.",
+   "matchScore": 72,
+   "matchReason": "User has Chinese content site operations and AI content production automation experience, reusable for virtual resource production and Xiaohongshu grass-planting process, but lacks e-commerce store operations and private-domain conversion experience.",
+   "categoryId": 3,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "billyshaw compiled from public sharing",
+    "grade": "C",
+    "url": "https://billyshaw8.github.io/2026/11/24/09/"
+   }
+  },
+  {
+   "id": 235,
+   "boardId": 272,
+   "title": "Empire Flippers #97964 Health Affiliate Content Site",
+   "what": "WordPress affiliate content site publishing research-based guides on the daily routines and recommendations of well-known health figures (nutrition/supplements/exercise/sleep/healthy aging), monetized via Amazon Associates multi-country accounts and multiple affiliate programs, first monetized in 2018.",
+   "moneyLogic": "Readers click affiliate links in articles to purchase supplements/health products; Amazon Associates and other affiliate programs pay commissions based on sales revenue.",
+   "incomeEvidence": "Listing price $208,944, 2.4x annual net profit multiple, annual net profit $87,060, annual revenue $112,273 (listing period basis: year), profit margin 78%, traffic down ~20% YoY, revenue per page view up ~40% YoY, new articles in 2026 drive ~one-third of Google traffic.",
+   "cost": "Self-built startup cost undisclosed; listing price $208,944, operations mainly content production, domain/server, and WordPress maintenance.",
+   "timeCost": "Seller part-time ~20 hrs/week + 1 part-time contractor, division of labor: keyword research and writing.",
+   "risks": "Google algorithm update risk, affiliate offer change/cancellation risk, AI search traffic diversion risk, traffic down 20% YoY.",
+   "firstStep": "View full listing details for #97964 on Empire Flippers, assess keyword assets and affiliate contract transferability.",
+   "matchScore": 70,
+   "matchReason": "Have Chinese content site operations experience and AI content production pipeline, can reuse SEO and affiliate monetization model, but different language/niche requires rebuilding authority.",
+   "categoryId": 20,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers listing",
+    "grade": "A",
+    "url": "https://empireflippers.com/listing/97964/"
+   }
+  },
+  {
+   "id": 236,
+   "boardId": 264,
+   "title": "Local SEO Bot - Local Business Google Profile AI Agency Service",
+   "what": "US founder Devyn productized home service local SEO agency experience, using AI to automate Google Business Profile management for local businesses like plumbers/roofers/dentists, including posting, review replies, review requests, directory citations, rank tracking, AI mention reports, human review, agency white-label available",
+   "moneyLogic": "Local businesses subscribe to SaaS: Foundation $99/mo, Growth $200/mo, 3-day free trial; agencies can white-label resell for margin",
+   "incomeEvidence": "TrustMRR/Stripe synced (2026-12-09): MRR $10,500, 73 active subs, lifetime revenue $125,000, last 12 months $104,000; Sep peak $14,200 then declined, Nov $10,700; SEO channel 30-day 302,000 search impressions; listed for sale at $300,000, zero offers in ten days",
+   "cost": "Original did not disclose startup costs; main costs include AI model calls, human account manager review hours, Stripe fees, server/infrastructure",
+   "timeCost": "Original did not disclose daily hours",
+   "risks": "Revenue down 24% from peak with downward trend; highly dependent on Google Business Profile rule change risk; requires deep local service industry experience and English market operations capability; listed for sale with no interest suggests valuation or growth concerns",
+   "firstStep": "First research domestic peer merchant agency+AI demand and willingness to pay on local lifestyle platforms (e.g., Dianping/Meituan), then assess whether to enter Chinese market same track",
+   "matchScore": 68,
+   "matchReason": "Content site SEO and AI automation can reuse agency workflow, lack US local business experience and English market acquisition.",
+   "categoryId": 24,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-10-1200/"
+   }
+  },
+  {
+   "id": 237,
+   "boardId": 275,
+   "title": "Etsy Digital Download Shop (Printables/Planners/Canva Templates/Patterns/Clip Art)",
+   "what": "Open an Etsy digital product shop selling downloadable printables, planners, Canva templates, patterns, and clip art — no shipping required, near-zero marginal cost.",
+   "moneyLogic": "Global buyers pay to download digital files for aesthetic/practical needs; Etsy takes 6.5% transaction fee + payment processing fee, listing fee $0.20/item/4 months.",
+   "incomeEvidence": "Seller self-reported (unaudited): ~40 listings stable at 4-5 orders/day; ~300 listings one year 500 orders, ~$350/month revenue; ~400 listings three years no ads 50k orders, ~$3500/month profit; 461 listings 24 days 111 orders but profit -€14.61; 1400+ listings one year ~11000 orders.",
+   "cost": "~$20 startup (100 listing fees), ~$60/year maintenance (renewal fees when no sales); main costs are listing fees, production tool subscriptions not disclosed in source.",
+   "timeCost": "Source does not disclose daily time investment; ~2 hours per listing for quality production, ~200 hours for 100 listings; suggest producing 20-30 quality items in first month.",
+   "risks": "Severe homogenization, AI-generated image compliance risk (requires genuine unedited images), trademark infringement, heavy reliance on Etsy algorithm traffic, data from Reddit seller self-reports unaudited, high profit volatility (negative profit case exists).",
+   "firstStep": "Register Etsy seller account today, use Canva free tier to create 3-5 niche-themed printable checklist/planner PDFs, list them to test keywords and sales rhythm.",
+   "matchScore": 65,
+   "matchReason": "User excels at AI content production and automation pipelines, reusable for bulk digital asset creation, but lacks cross-border e-commerce operations and Etsy SEO practical experience.",
+   "categoryId": 3,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "Rushilo compilation of Reddit seller self-reports",
+    "grade": "C",
+    "url": "https://rushilo.com/blog/etsy-digital-shop-how-many-listings"
+   }
+  },
+  {
+   "id": 238,
+   "boardId": 274,
+   "title": "Creators x Brands 2026 Report: UGC Brand Collaboration Pricing & Income Reference",
+   "what": "161 US creators self-reported TikTok/IG/YouTube income with original video links; 45 broke down revenue: brand deals 50%, platform revenue share 25%, shopping commissions 16%, own products 5%; 55 reported total median ~$10K/month, middle 50% $1,680-$18,693.",
+   "moneyLogic": "Brands pay for UGC assets for ad placement/whitelisting/raw footage licensing; platforms revenue-share by views/engagement; affiliate shopping commissions; own product monetization.",
+   "incomeEvidence": "4.4K followers, single video with ad rights $875; under 900 followers first deal $550; 62K followers $1,000/video × 7 repeat purchases; @tayloredugc 32 orders/month total $7,627 (source avg: Shoutout $117/Backstage $235/brand direct $438/Popular Pays $700); @shopwithlyss_ quotes $150-200/video base, brand ad spend +30%, raw footage 1.5x, whitelisting +$300; brand payment terms Net30-Net120 often late.",
+   "cost": "Original report did not disclose startup costs; main costs are filming equipment (phone/lights/mic) and production time.",
+   "timeCost": "Original report did not disclose specific daily/weekly time investment.",
+   "risks": "Income is self-reported with survivorship bias and skewed toward good months; long collection cycles and frequent late payments; copyright/usage rights easily bought out cheaply; platform traffic ≠ stable income; pricing lacks standardization.",
+   "firstStep": "Today, pick one topic from your existing content site, shoot three 30-second UGC samples, create a rate card with tiered upsells for ad rights/raw footage/whitelisting.",
+   "matchScore": 65,
+   "matchReason": "User has content site ops and AI content production experience, can reuse topic selection and scripting skills, but UGC live-action is a new video track requiring filming/editing/distribution workflow build-out.",
+   "categoryId": 34,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "Creators x Brands Report",
+    "grade": "B",
+    "url": "https://creatorsxbrands.com/creator-pay"
+   }
+  },
+  {
+   "id": 239,
+   "boardId": 273,
+   "title": "Empire Flippers #94607 English Business News Site",
+   "what": "English business/info niche organic traffic site launched in 2020, pivoted from digital product e-commerce to display ads + link insertion/sponsored post model starting 2024, now profits from selling link placements and sponsored content on its own high-authority site.",
+   "moneyLogic": "Agencies and advertisers pay for on-site link placements and sponsored posts to acquire high-authority backlinks and brand exposure; also includes Mediavine display ad revenue share.",
+   "incomeEvidence": "Listing basis: revenue $192,060, net profit $163,768, profit margin 85%, asking price $212,898 (1.3x).",
+   "cost": "Self-built startup cost undisclosed; asking price $212,898, operating costs include 1 full-time employee, commission partner revenue share, and site maintenance.",
+   "timeCost": "Seller states approximately 1 hour per week (including 1 full-time employee daily operations).",
+   "risks": "Link insertion/sponsored post revenue highly volatile and may be flagged by Google as link trading leading to ranking drops; core algorithm update risk; advertiser budget changes; previously triggered Cloudflare Under Attack mode due to anomalous traffic; Mediavine Pro buyers must apply independently with no guarantee of approval.",
+   "firstStep": "Today verify if owned site's last 30-day sessions meet Mediavine's 50,000 threshold, and inventory pages available for selling link placements/sponsored posts.",
+   "matchScore": 65,
+   "matchReason": "User has Chinese content site operational experience and AI content production pipeline, can reuse content operations and monetization thinking, but language market, authority building path, and link trading model differ significantly.",
+   "categoryId": 7,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers Listing",
+    "grade": "A",
+    "url": "https://empireflippers.com/listing/94607/"
+   }
+  },
+  {
+   "id": 240,
+   "boardId": 270,
+   "title": "Xianyu AI Picture Book Custom Done-for-You Service",
+   "what": "Post-00s blogger Chen Shuo uses overseas models for image generation, open-source projects for one-click generation, and Canva for layout, taking orders on Xianyu for customized picture books (two types of demand: graduation season and homework/teaching aids).",
+   "moneyLogic": "During graduation season, college students/masters pay for customized thesis picture books (high ticket price, short window); during the semester, elementary students/teachers pay for homework/teaching aid picture books (low ticket price, stable).",
+   "incomeEvidence": "Master's thesis picture book 24 pages completed in half a day, ¥2800 received; video screenshot shows ¥240 × 12 orders (¥2880), ¥30, ¥10, ¥2 completed orders, and one ¥0.01 order closed with refund; claims daily income of ¥4000 but no daily transaction flow screenshots, read as peak value.",
+   "cost": "Original text did not disclose startup costs and daily hours; main cost composition: AI model call fees (some free quota), Canva membership fees, Xianyu promotion costs, time costs.",
+   "timeCost": "Original text did not disclose daily/weekly hours invested.",
+   "risks": "Thesis ghostwriting involves academic misconduct and platform compliance risks; business is highly seasonal (concentrated in graduation season); rework and scrap rate uncontrollable; author claims category ceiling low, hiring to scale failed, already abandoned; income only self-reported/screenshots, no independent verification from Xianyu backend.",
+   "firstStep": "Today pick a non-thesis topic, use existing models to make 3 complete sample books and record time spent and scrap count, then decide whether to list.",
+   "matchScore": 65,
+   "matchReason": "User has AI tools and automation pipeline experience that can be reused for image generation and layout, but business model is Xianyu service order-taking, very different from content site/game development, and compliance risk is high.",
+   "categoryId": 1,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "ai211 Daily Report citing btc5767 retelling",
+    "grade": "C",
+    "url": "https://ai211.vip/posts/398"
+   }
+  },
+  {
+   "id": 241,
+   "boardId": 267,
+   "title": "Tinkerer Club: Lifetime Paid Community for AI/Hardware Enthusiasts",
+   "what": "Lifetime paid community for AI/self-hosting/hardware enthusiasts founded by Sizzy developer Kitze, $299 one-time fee includes $200 Devin credits, self-built platform + iOS/Android native apps.",
+   "moneyLogic": "AI/self-hosting/hardware enthusiasts pay $299 lifetime membership (early bird $199) for community access + $200 Devin AI coding credits + native app experience; founder monetizes personal audience.",
+   "incomeEvidence": "Self-reported: nearly $400,000 revenue in under a year, approx 1,390-1,500 paid members, membership price $299 (last 99 spots at $199); revenue is self-reported without payment verification.",
+   "cost": "Original undisclosed; mainly self-built platform development (via AI tools), app store listing/maintenance and community operations, Devin credits are partner benefits.",
+   "timeCost": "Original undisclosed daily hours.",
+   "risks": "Lifetime model with no renewals creates long-term cash flow pressure; community operations and content supply continuity depend on founder; revenue is self-reported without third-party payment verification; platform migration risk (Discord to self-built to App).",
+   "firstStep": "Today research 1-2 similar lifetime paid communities on pricing/retention/content cadence, produce competitor comparison table.",
+   "matchScore": 65,
+   "matchReason": "Reuse content site operations and AI content production capabilities, but paid community cold start, hardware vertical, native app development, Devin partnership are entirely new skill trees.",
+   "categoryId": 16,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "OPC Report cites Kitze self-report",
+    "grade": "C",
+    "url": "https://opcreport.cn/opc-report-2026-12-08-1035/"
+   }
+  },
+  {
+   "id": 242,
+   "boardId": 266,
+   "title": "NotFair: AI Agent Manages Google Ads",
+   "what": "Solo-developed AI Agent that helps SMBs/agencies automatically audit Google Ads waste (overbidding, non-converting keywords, invalid placements) and auto-correct bids and keywords.",
+   "moneyLogic": "SaaS subscription: free tier entry, Growth plan ~$79/mo (annual), paid by SMB owners or ad agencies to save ad budgets.",
+   "incomeEvidence": "TrustMRR Stripe verified (2026-12-07): MRR $14400, 120 subs (~$120/cust/mo), cumulative $65400+; monthly: 2026-05 5300, 08 peak 15100, 09 14500, 10 13300. 2700+ connected ad accounts and ~95% gross margin per founder, unverified. Listed for sale at $1.5M on 2026-10-20.",
+   "cost": "Original did not disclose startup costs; mainly Google Ads API dev compliance, servers & model inference, payment fees.",
+   "timeCost": "Original did not disclose daily hours; solo-operated.",
+   "risks": "Heavy reliance on Google Ads API policy changes; long B2B sales cycles, high CAC; stepwise not explosive growth; solo single-point-of-failure; model inference costs may compress margins at scale.",
+   "firstStep": "Register for Google Ads API developer token today and read Policy Compliance guide to assess compliance threshold and review timeline.",
+   "matchScore": 65,
+   "matchReason": "Have AI tooling and automation pipeline experience, reusable for Agent dev; but lack Google Ads API domain knowledge and B2B SaaS sales experience, need to fill gaps.",
+   "categoryId": 2,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "OPC Report / TrustMRR",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-09-0900/"
+   }
+  },
+  {
+   "id": 243,
+   "boardId": 271,
+   "title": "House Goals: AI Interior Design iPhone App",
+   "what": "Take a photo of a room/garden, pick a style, and get a photorealistic makeover in seconds; can swap furniture colors/materials or chat with an AI designer",
+   "moneyLogic": "Hard paywall: 1 free design per install, then Pro subscription: $12.99/week, $9.99/month, $49.99/year (also a $19.99/year promo)",
+   "incomeEvidence": "TrustMRR verified via RevenueCat 2026-12-12: MRR $6,600, 620 active subs, last 30 days $6,600, lifetime $65,500; 2026 monthly: Aug $20,700, Sep $19,200, Oct $12,700, Nov $8,400 (revenue declining)",
+   "cost": "Original did not disclose startup cost or hours; main costs: image model inference fees, App Store commission, team of 2-5 salaries",
+   "timeCost": "Original did not disclose daily/weekly time investment",
+   "risks": "Trendy app declines fast, revenue declining consecutively, App Store rating only 4 stars, many paywall complaints, high image model costs, seller claims organic TikTok acquisition not replicable, 82% gross margin self-reported by founder unverified",
+   "firstStep": "Download House Goals to test paywall and retention, while researching competing AI interior design apps' tech stacks and acquisition channels",
+   "matchScore": 60,
+   "matchReason": "Have AI tool automation and content site experience to reuse traffic side, but lack iOS native dev and image model deployment skills; paywall ops and App Store optimization are entirely new skill trees",
+   "categoryId": 2,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/house-goals/"
+   }
+  },
+  {
+   "id": 244,
+   "boardId": 277,
+   "title": "Bedroom walls turned into TikTok ad slots sold to brands to fund tuition",
+   "what": "17-year-old Shayla Wolfe sold her four bedroom walls as TikTok video background ad slots, renting to brands at $25/month for 8x10 inches or $2,000 per full wall; within days of the video going viral, approximately 359 square feet of wall space were sold.",
+   "moneyLogic": "Brands pay for wall ad slots to gain product placement exposure in Shayla's TikTok video backgrounds, leveraging the authentic teenage bedroom setting and viral spread to achieve native seeding effects.",
+   "incomeEvidence": "Moneywise citing WSJ: within days of the video going viral, approximately 359 square feet of wall space sold; within weeks received approximately $18,000 from brands including the New York Mets, Lyft, and GoFundMe; protein bar brand paid $1,000; laundry dryer ball company co-founder told WSJ first-week organic sales rose 40%-50%.",
+   "cost": "Original source did not disclose startup costs; main costs are printing ad graphics, staging materials, manual installation time, and mother-assisted tax and payment management costs.",
+   "timeCost": "Original source did not disclose daily/weekly time investment; known to require manual spreadsheets for client management, printing and installing ads, handling brand communication and compliance screening.",
+   "risks": "One-time novelty traffic hard to sustain; overselling leading to delivery failures; minor-brand compliance risks (already rejected adult products/alcohol brands); tax and Venmo payment compliance; reliance on single-platform algorithm and uncertainty of viral spread.",
+   "firstStep": "Today research TikTok Creator Marketplace or third-party UGC order platforms, export past 30 days of daily chemical category brand task quotes and delivery specs, assess replicability.",
+   "matchScore": 35,
+   "matchReason": "User excels at Chinese graphic content sites and AI-automated content production, but lacks short video/TikTok operations, brand UGC business negotiation, and physical fulfillment experience; low reusability.",
+   "categoryId": 34,
+   "issueDate": "2026-12-13",
+   "featured": false,
+   "source": {
+    "name": "Moneywise citing Wall Street Journal",
+    "grade": "B",
+    "url": "https://moneywise.com/life/lifestyle/florida-teen-bedroom-wall-billboard-college-fund"
    }
   }
  ],
@@ -5872,6 +6209,42 @@
    "source": {
     "name": "Trainwage cited by FTC",
     "url": "https://trainwage.com/ai-job-scams"
+   }
+  },
+  {
+   "id": 47,
+   "boardId": 63,
+   "title": "Xiaohongshu fake recruitment, real course selling: buy course first, pay deposit to secure spot",
+   "reason": "Published fake recruitment notes in batches claiming easy on-site work, no major restrictions, etc., to divert traffic off-platform and sell paid training; Xiaohongshu has cleaned up over 3,500 violating notes and muted/banned accounts. Platform reminder: legitimate recruitment never requires buying courses first, paying registration fees or deposits; beware of internal channels/guaranteed pass/pay to secure spot.",
+   "categoryId": 15,
+   "issueDate": "2026-12-13",
+   "source": {
+    "name": "Sohu citing Beijing Business Daily",
+    "url": "https://www.sohu.com/a/1103295682_115865"
+   }
+  },
+  {
+   "id": 48,
+   "boardId": 62,
+   "title": "Do tasks, pay deposit first to unlock earnings/withdrawal",
+   "reason": "Strangers lure you in via simple tasks like liking and rating, with small payouts of $5-20 arriving first to build trust, then require deposits (often cryptocurrency) to unlock the next task batch, fix negative balances, or withdraw; per FTC/BBB: on-screen earnings aren't real, never pay to get paid, legitimate employers never ask for upfront deposits.",
+   "categoryId": null,
+   "issueDate": "2026-12-13",
+   "source": {
+    "name": "HustleMint citing FTC/BBB/FBI",
+    "url": "https://hustlemint.org/asked-to-pay-to-get-paid-how-to-verify-a-task-based-job-offer-before-you-send-money/"
+   }
+  },
+  {
+   "id": 49,
+   "boardId": 61,
+   "title": "AI Short Drama/Comic Drama Side Hustle Training: Pay Training Fee First, Then Layered Upsells",
+   "reason": "Luring with zero experience, guaranteed orders, monthly income of thousands; after 499 yuan entry fee, induces opening official authorization/order permissions/exclusive slots; university students persuaded into 5980 yuan installments; multiple court rulings found promotion inconsistent with reality constituting fraud or contract rescission, some institutions suspected of fraud transferred to police. Don't touch any that require paying training fee first to get orders, promise guaranteed profits.",
+   "categoryId": 10,
+   "issueDate": "2026-12-13",
+   "source": {
+    "name": "Sina Finance citing Yangcheng Evening News",
+    "url": "https://finance.sina.cn/2026-12-09/detail-inkcpavm6349362.d.html"
    }
   }
  ]
