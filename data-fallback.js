@@ -1,7 +1,7 @@
 window.FALLBACK_DATA = {
   "site": "搞钱项目库",
   "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
-  "exportedAt": "2026-12-11T10:40:00+08:00",
+  "exportedAt": "2026-12-13T10:40:00+08:00",
   "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
   "categories": [
     {
@@ -277,6 +277,13 @@ window.FALLBACK_DATA = {
       "id": 17,
       "date": "2026-12-11",
       "projectCount": 14,
+      "warningCount": 3,
+      "status": "done"
+    },
+    {
+      "id": 18,
+      "date": "2026-12-13",
+      "projectCount": 15,
       "warningCount": 3,
       "status": "done"
     }
@@ -5027,7 +5034,7 @@ window.FALLBACK_DATA = {
       "matchReason": "内容站经验与AI流水线可直接复用素材与生产流程。",
       "categoryId": 12,
       "issueDate": "2026-12-11",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "极客Max引生财有术社区分享",
         "grade": "C",
@@ -5318,6 +5325,336 @@ window.FALLBACK_DATA = {
         "name": "LaunchVault / TrustMRR",
         "grade": "A",
         "url": "https://www.launchvault.ca/app/story/emailengine/"
+      }
+    },
+    {
+      "id": 230,
+      "boardId": 268,
+      "title": "微信小游戏《蚂蚁搬画》：个人用AI写代码靠激励广告变现",
+      "what": "个人开发者用Claude Code编写代码、零买量发布的微信小游戏，440关像素画色彩排序解谜，靠激励视频广告变现",
+      "moneyLogic": "玩家免费游玩，通过观看激励视频广告获得游戏提示/奖励，开发者靠广告分成盈利（激励视频占比90.6%）",
+      "incomeEvidence": "作者自述：开广告首日3.65元；三周后2026-11-13单日2002.04元；近七天合计2730.44元；激励视频占单日收入90.6%、插屏1.9%；人均日主动看7次激励视频；近一周57%收入来自搜索；新游种子期用户增10倍",
+      "cost": "约30元/年个人认证费，另有Claude Code订阅（金额原文未披露）；没买量，主要成本为认证、工具订阅与时间。",
+      "timeCost": "原文未披露日常工时",
+      "risks": "幸存者偏差；微信审核与流量主准入门槛可能收紧；需持续产出440+关卡内容；新游种子期流量红利仅一次、收入回落风险",
+      "firstStep": "今天注册微信小游戏个人主体（30元认证），用Claude Code原型一个色彩排序关卡编辑器并跑通微信小游戏基础框架",
+      "matchScore": 85,
+      "matchReason": "用户具备小游戏开发经验与AI全栈流水线，可复用技术栈与分发渠道快速复刻",
+      "categoryId": 5,
+      "issueDate": "2026-12-13",
+      "featured": true,
+      "source": {
+        "name": "100mini案例库",
+        "grade": "C",
+        "url": "https://100mini.com/zh/showcase/crumb-colony"
+      }
+    },
+    {
+      "id": 231,
+      "boardId": 263,
+      "title": "PlugKit：MCP连接社媒账号到AI助手，一句话完成剪辑发布运营",
+      "what": "通过MCP协议将Instagram/TikTok/YouTube等社媒账号接入用户已付费的ChatGPT/Claude，用户用自然语言指令完成视频剪辑、配字幕、排期发布、回复评论私信、读取数据分析，无需新后台。",
+      "moneyLogic": "创作者订阅制：Creator版$49/月(5账号)、Pro版$97/月(30账号)，7天免费试用需绑卡。AI推理成本由用户自带的AI订阅承担，PlugKit仅收平台费。",
+      "incomeEvidence": "TrustMRR经Whop API验证(2026-12-12)：MRR $17,200、活跃订阅330、近30天收入$17,300、累计收入$26,900；单月：9月$630、10月$4,900、11月$14,100。",
+      "cost": "原文未披露启动成本。主要成本构成：MCP服务器开发维护、各社媒API合规适配、获客营销(创始人自述Meta广告约€269/CAC)。",
+      "timeCost": "原文未披露创始人日常工时。",
+      "risks": "社媒平台API规则变更风险(如限流/封禁)、MCP目录审核上架慢影响分发、Meta广告获客成本高(~€269/CAC)、依赖用户自带AI订阅的模式可能限制非付费用户转化。",
+      "firstStep": "注册PlugKit免费试用体验MCP接入流程，同时阅读Anthropic MCP规范与Instagram/TikTok Graph API文档，评估自建类似连接器的技术可行性。",
+      "matchScore": 82,
+      "matchReason": "用户熟悉AI工具与自动化流水线、有内容站SEO经验可复用做有机获客，核心技术栈(MCP+社媒API)虽未直接实操但可快速上手。",
+      "categoryId": 2,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/plugkit/"
+      }
+    },
+    {
+      "id": 232,
+      "boardId": 265,
+      "title": "Facecam AI：浏览器实时AI换脸/变声工作室",
+      "what": "单人开发的浏览器端实时AI工作室，支持Zoom/Meet/Discord/OBS直播换脸、变声、AI滤镜、虚拟形象，免安装，另提供Chrome扩展，面向主播/VTuber/玩家/创作者，约19500注册用户。",
+      "moneyLogic": "订阅制：免费档每天1次照片换脸；付费档$10/20/100/月，核心卖点为直播实时换脸（79%付费用户在用），买家为直播/内容创作者以提升节目效果或保护隐私。",
+      "incomeEvidence": "TrustMRR Stripe验证(2026-12-10)：MRR $6,012、448订阅、近30天收入$8,063(环比+116%)、累计收入$17,038；创始人自述毛利约83%。",
+      "cost": "原文未披露启动资金；主要成本为GPU推理（用Modal无服务器按量付费，无固定服务器账单）、域名/基础设施、开发时间。",
+      "timeCost": "创始人自述每周运营5-10小时。",
+      "risks": "累计收入仅$17k、商业飞轮极年轻(2026年10月重启后起量)；换脸技术面临合规与平台政策风险(直播平台可能封禁/限流)；单人维护、代码与模型依赖第三方服务(Modal)。",
+      "firstStep": "今天列10个test my X/check my Y类搜索词逐个查Google结果强弱，挑3个弱结果页做免费工具页原型。",
+      "matchScore": 78,
+      "matchReason": "熟悉AI工具链与自动化流水线、擅长SEO免费工具页获客(本项目即靠约1000工具页引流)，可复用内容生产与分发能力；但需补SaaS运维与合规审查经验。",
+      "categoryId": 6,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "OPC Report / TrustMRR",
+        "grade": "A",
+        "url": "https://opcreport.cn/opc-report-2026-12-11-1600/"
+      }
+    },
+    {
+      "id": 233,
+      "boardId": 276,
+      "title": "BoltAI：Mac全能AI客户端，永久许可证制",
+      "what": "BoltAI是Mac原生AI客户端，用户在任意文本框按快捷键即可调用自带模型服务得回复，无需切换到ChatGPT网页，不提供额度采用自带模型模式。",
+      "moneyLogic": "用户一次性购买永久许可证（定价从9美元涨至100美元高级版，含1年更新），为在任意输入框快捷调用自有模型服务的便利性付费。",
+      "incomeEvidence": "创始人自述：BoltAI平均约25000美元/月（区间15000-30000美元/月），毛利接近90%；PDF Pals 1000-2000美元/月、KTool 1500美元MRR。",
+      "cost": "原文未披露启动成本及日常工时；主要成本为Mac原生开发维护、分发与客服。",
+      "timeCost": "原文未披露每天/每周投入工时。",
+      "risks": "非订阅制需持续获取新客；面临官方桌面App竞争；仅支持Mac单平台；价格涨至110美元时销量曾下降。",
+      "firstStep": "调研Mac原生开发技术栈或用Electron/Tauri跨平台方案验证核心交互原型。",
+      "matchScore": 75,
+      "matchReason": "用户熟悉AI工具与自动化流水线、有付费/免费模型使用经验，可复用于AI客户端产品思路，但缺乏Mac原生开发经验。",
+      "categoryId": 4,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers访谈",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/making-30k-mo-from-an-ai-product-with-a-perpetual-license-cRvgt7fySrr3M76MSVas"
+      }
+    },
+    {
+      "id": 234,
+      "boardId": 269,
+      "title": "小红书虚拟资料单品店（家装指南等）",
+      "what": "在小红书开多家店销售虚拟资料（如家装指南），单品深耕，并把资料接到私域网站二次销售。",
+      "moneyLogic": "用户为获取家装避坑/实操指南等虚拟资料付费；私域网站二次转化同款或关联资料。",
+      "incomeEvidence": "公开分享整理、未另行核实：单店单品年收入11万+；一份家装指南不到1年卖1000份、近3万元；暑假单月近3万元，截至11月累计提现11.3万元+；私域站两个月1万元+；运营流程帖30.6万曝光、1803收藏。",
+      "cost": "原文未披露启动成本及日常工时；主要成本构成：店铺保证金、选品/制作资料时间、推广投流（如有）、私域站点维护。",
+      "timeCost": "原文未披露。",
+      "risks": "多店矩阵合规风险、资料版权侵权风险、平台流量与店铺规则变动、私域引流违规导致封号、单品依赖抗周期弱。",
+      "firstStep": "今天梳理一个小红书账号，发布1条家装避坑/指南类笔记测试流量与收藏转化，同步调研同类虚拟资料定价与交付流程。",
+      "matchScore": 72,
+      "matchReason": "用户有中文内容站运营与AI内容生产自动化经验，可复用于虚拟资料制作与小红书种草流程，但缺电商店铺实操与私域转化经验。",
+      "categoryId": 3,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "billyshaw整理引公开分享",
+        "grade": "C",
+        "url": "https://billyshaw8.github.io/2026/11/24/09/"
+      }
+    },
+    {
+      "id": 235,
+      "boardId": 272,
+      "title": "Empire Flippers #97964 健康联盟内容站",
+      "what": "WordPress联盟内容站，发布知名健康人物日常与推荐的研究型指南(营养/补剂/运动/睡眠/健康衰老)，靠Amazon Associates多国账户及多个联盟计划变现，2018年首次变现。",
+      "moneyLogic": "读者点击文章内联盟链接购买补剂/健康产品，Amazon Associates及其它联盟计划按销售额付佣金。",
+      "incomeEvidence": "挂牌价$208,944，2.4倍年净利倍数，年净利$87,060，年营收$112,273(挂牌口径周期为年)，利润率78%，流量同比降约20%，每页浏览收入同比升约40%，2026年新文章带来约三分之一Google流量。",
+      "cost": "自建启动成本未披露；挂牌价208944美元，运营主要为内容制作、域名服务器与WordPress维护。",
+      "timeCost": "卖家兼职约20小时/周 + 1名兼职承包者，分工关键词研究与写作。",
+      "risks": "Google算法更新风险、联盟offer变更或取消风险、AI搜索分流流量风险、流量同比下降20%。",
+      "firstStep": "在Empire Flippers查看#97964完整挂牌详情，评估关键词资产与联盟合同可转让性。",
+      "matchScore": 70,
+      "matchReason": "拥有中文内容站运营经验与AI内容生产流水线，可复用SEO与联盟变现模型，但语言垂类不同需重新建立权威。",
+      "categoryId": 20,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "Empire Flippers挂牌",
+        "grade": "A",
+        "url": "https://empireflippers.com/listing/97964/"
+      }
+    },
+    {
+      "id": 236,
+      "boardId": 264,
+      "title": "Local SEO Bot - 本地商家Google Profile AI代运营",
+      "what": "美国创始人Devyn将家居服务本地SEO代运营经验产品化，用AI自动化为水管工/屋顶工/牙医等本地商家管理Google Business Profile，含发帖、回评、索评、目录引用、排名监测、AI提及报告，人工复核，代理可白标",
+      "moneyLogic": "本地商家订阅SaaS：Foundation $99/月、Growth $200/月，3天免费试用；代理商可白标转售赚差价",
+      "incomeEvidence": "TrustMRR/Stripe同步(2026-12-09)：MRR $10,500、73活跃订阅、累计收入$125,000、近12个月$104,000；9月峰值$14,200后回落，11月$10,700；SEO渠道30天302,000搜索曝光；挂牌$300,000出售十天零报价",
+      "cost": "原文未披露启动成本；主要成本含AI模型调用、人工客户经理复核工时、Stripe手续费、服务器/基础设施",
+      "timeCost": "原文未披露日常工时",
+      "risks": "收入从峰值下跌24%且趋势向下；高度依赖Google Business Profile规则变更风险；需深厚本地服务行业经验与英语市场运营能力；挂牌出售无人问津暗示估值或增长存疑",
+      "firstStep": "先在本地生活服务平台(如大众点评/美团)调研国内同类商家代运营+AI需求与付费意愿，再评估是否切入中文市场同赛道",
+      "matchScore": 68,
+      "matchReason": "内容站SEO与AI自动化可复用代运营流程，缺美国本地商家经验与英语市场获客。",
+      "categoryId": 24,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "OPC Report / TrustMRR",
+        "grade": "A",
+        "url": "https://opcreport.cn/opc-report-2026-12-10-1200/"
+      }
+    },
+    {
+      "id": 237,
+      "boardId": 275,
+      "title": "Etsy数字下载店（可打印件/计划表/Canva模板/图样/剪贴画）",
+      "what": "在Etsy开设数字产品店铺，销售可打印文件、计划表、Canva模板、图样与剪贴画等可下载商品，无需发货、边际成本极低。",
+      "moneyLogic": "全球买家因审美/实用需求付费下载数字文件；Etsy抽取6.5%交易费+支付处理费，上架费$0.20/件/4个月。",
+      "incomeEvidence": "卖家自述（未审计）：约40件稳定后日出4-5单；约300件一年500单、约$350/月销售额；约400件三年无广告5万单、约$3500/月利润；461件24天111单但利润-€14.61；1400+件一年约11000单。",
+      "cost": "约$20启动（100件上架费），年维持约$60（无销售时续费）；主要成本为上架费、制作工具订阅原文未披露。",
+      "timeCost": "原文未披露日均投入；单件认真制作约2小时，100件约200小时；建议首月产出20-30件优质款。",
+      "risks": "同质化严重、AI生成图合规风险（需真实未修图）、商标侵权、强依赖Etsy算法流量、数据源为Reddit卖家自述未经审计、利润波动大（有负利润案例）。",
+      "firstStep": "今天注册Etsy卖家账号，用Canva免费版制作3-5款细分主题可打印清单/计划表PDF，上架测试关键词与出单节奏。",
+      "matchScore": 65,
+      "matchReason": "用户擅长AI内容生产与自动化流水线，可复用于数字素材批量制作，但缺乏跨境电商运营与Etsy SEO实战经验。",
+      "categoryId": 3,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "Rushilo汇总Reddit卖家自述",
+        "grade": "C",
+        "url": "https://rushilo.com/blog/etsy-digital-shop-how-many-listings"
+      }
+    },
+    {
+      "id": 238,
+      "boardId": 274,
+      "title": "Creators x Brands 2026报告：UGC品牌合作定价与收入参考",
+      "what": "161名美区创作者自述TikTok/IG/YouTube收入，附原视频链接；45人拆项显示品牌分成50%、平台分成25%、购物佣金16%、自有产品5%；55人报总额中位数约1万美元/月，中间半数1680-18693美元。",
+      "moneyLogic": "品牌方为获取UGC素材投放广告/白名单/原始素材授权付费；平台按播放/互动分成；联盟带货佣金；自有产品变现。",
+      "incomeEvidence": "4.4K粉单条含广告权875美元；不足900粉首单550美元；62K粉1000美元/条×7条回购；@tayloredugc月32单合计7627美元（来源均价：Shoutout117/Backstage235/品牌主动438/Popular Pays700）；@shopwithlyss_报价150-200美元/条起，品牌投广告+30%，原始素材1.5倍，白名单+300美元；品牌付款周期Net30-Net120且常迟付。",
+      "cost": "原文未披露启动成本；主要成本为拍摄设备（手机/灯光/麦克风）与制作时间。",
+      "timeCost": "原文未披露具体每日/每周投入时长。",
+      "risks": "收入为创作者自述存在幸存者偏差且偏向好月份；回款周期长且常迟付；版权/使用权易被低价买断；平台流量不等于稳定收入；定价缺乏标准化。",
+      "firstStep": "今天用现有内容站的一个选题拍3条30秒UGC样片，做一张含投放权/原始素材/白名单分档加价的报价卡。",
+      "matchScore": 65,
+      "matchReason": "用户有内容站运营与AI内容生产经验，可复用选题与脚本能力，但UGC实拍属视频新赛道，需补齐拍摄/剪辑/投放流程。",
+      "categoryId": 34,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "Creators x Brands报告",
+        "grade": "B",
+        "url": "https://creatorsxbrands.com/creator-pay"
+      }
+    },
+    {
+      "id": 239,
+      "boardId": 273,
+      "title": "Empire Flippers #94607 英文商业资讯站",
+      "what": "2020 年上线的英文商业/信息垂类自然流量站，2024 年起从数字产品电商转型为展示广告+链接插入/赞助帖模型，现靠自有高权重站出售链接位与赞助内容盈利。",
+      "moneyLogic": "代理商与广告主为获取高权重外链与品牌曝光，付费购买站内链接插入位与赞助帖；另含 Mediavine 展示广告分成。",
+      "incomeEvidence": "挂牌口径：营收 $192,060、净利 $163,768、利润率 85%、挂牌价 $212,898（1.3 倍）。",
+      "cost": "自建启动成本未披露；挂牌价212898美元，运营成本含1名全职员工、佣金合伙人分成与站务维护。",
+      "timeCost": "卖家自述每周约 1 小时（含 1 名全职员工日常运营）。",
+      "risks": "链接插入/赞助帖收入波动大且可能被 Google 判定为链接买卖导致降权；核心算法更新风险；广告主预算变化；曾因异常流量触发 Cloudflare Under Attack 模式；Mediavine Pro 买家需自行申请且不保证通过。",
+      "firstStep": "今天核对自有站近30天会话量是否达Mediavine 50000门槛，并盘点可卖链接位/赞助帖的页面清单。",
+      "matchScore": 65,
+      "matchReason": "用户拥有中文内容站运营经验与 AI 内容生产流水线，可复用内容运营与变现思路，但语言市场、权重建设路径与链接买卖模式差异较大。",
+      "categoryId": 7,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "Empire Flippers挂牌",
+        "grade": "A",
+        "url": "https://empireflippers.com/listing/94607/"
+      }
+    },
+    {
+      "id": 240,
+      "boardId": 270,
+      "title": "闲鱼AI绘本定制代做服务",
+      "what": "00后博主陈硕用海外模型出图、开源项目一键生成、Canva排版，在闲鱼接单定制绘本（毕业季与作业教辅两类需求）。",
+      "moneyLogic": "毕业季大学生/硕士付费定制论文绘本(高客单价窗口短)，学期中小学生/老师付费作业教辅绘本(低客单价稳定)",
+      "incomeEvidence": "硕士论文绘本24页半天做完2800元到账；视频截图显示240元×12份(2880元)、30元、10元、2元成交单，及一单0.01元关闭退款；自称日入4000但无日流水截图，按峰值读",
+      "cost": "原文未披露启动成本及日常工时；主要成本构成：AI模型调用费(部分免费额度)、Canva会员费、闲鱼推广成本、时间成本",
+      "timeCost": "原文未披露每天/每周投入工时",
+      "risks": "论文代做涉及学术不端与平台合规风险；业务强季节性(毕业季集中)；返工废图率不可控；作者称类目天花板低、招人放大失败已弃坑；收入仅自述/截图无闲鱼后台独立核实",
+      "firstStep": "今天选一个非论文题材，用现有模型做3本完整样张并记录耗时与废图次数，再决定是否上架。",
+      "matchScore": 65,
+      "matchReason": "用户有AI工具与自动化流水线经验可复用出图排版环节，但业务模式为闲鱼服务接单与内容站/游戏开发差异大，且合规风险高",
+      "categoryId": 1,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "ai211午报引btc5767转述",
+        "grade": "C",
+        "url": "https://ai211.vip/posts/398"
+      }
+    },
+    {
+      "id": 241,
+      "boardId": 267,
+      "title": "Tinkerer Club: AI/硬件爱好者终身制付费社区",
+      "what": "Sizzy开发者Kitze创办的面向AI/自托管/硬件爱好者终身制付费社区，299美元一次付费含200美元Devin额度，自建平台+iOS/Android原生App。",
+      "moneyLogic": "AI/自托管/硬件爱好者付299美元终身会员费(早鸟199美元)，获社区访问权+200美元Devin AI编程额度+原生App体验；创始人个人受众变现。",
+      "incomeEvidence": "自述：不到一年收入接近400000美元，约1390-1500付费会员，会员价299美元(最后99个名额199美元)；收入为自述未经支付验证。",
+      "cost": "原文未披露；主要为自建平台开发（靠AI工具）、App上架维护与社区运营，Devin额度为合作方权益。",
+      "timeCost": "原文未披露日常工时。",
+      "risks": "终身制无续费导致长期现金流压力；社区运营与内容供给持续性依赖创始人；收入为自述未经第三方支付验证；平台迁移风险(Discord到自建到App)。",
+      "firstStep": "今天调研1-2个同类终身制付费社区的定价/留存/内容节奏，产出竞品对比表。",
+      "matchScore": 65,
+      "matchReason": "复用内容站运营与AI内容生产能力，但付费社群冷启动、硬件垂直领域、原生App开发、Devin合作为全新技能树。",
+      "categoryId": 16,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "OPC Report引Kitze自述",
+        "grade": "C",
+        "url": "https://opcreport.cn/opc-report-2026-12-08-1035/"
+      }
+    },
+    {
+      "id": 242,
+      "boardId": 266,
+      "title": "NotFair：AI Agent代管Google Ads",
+      "what": "单人开发的AI Agent，帮中小企业/代理商自动排查Google Ads浪费支出（出价过高、不转化关键词、无效展示位）并自动修正出价与关键词。",
+      "moneyLogic": "SaaS订阅制：免费版入门，Growth套餐约79美元/月（年付），由中小企业主或广告代理商付费以节省广告预算。",
+      "incomeEvidence": "TrustMRR Stripe验证（2026-12-07）：MRR 14400美元、120订阅（约120美元/客户/月）、累计65400美元以上；月度：2026-05 5300、08峰值15100、09 14500、10 13300美元。2700+连接广告账户与约95%毛利为创始人自述未验证。2026-10-20挂牌150万美元出售。",
+      "cost": "原文未披露启动成本；主要为Google Ads API开发合规、服务器与模型调用、支付手续费。",
+      "timeCost": "原文未披露日常工时；单人运营。",
+      "risks": "强依赖Google Ads API政策变更；B2B销售周期长、获客成本高；增长呈阶梯式而非爆发式；单人单点故障；模型推理成本随量增可能压缩毛利。",
+      "firstStep": "今天注册Google Ads API开发者令牌并阅读Policy Compliance指南，评估合规门槛与审核周期。",
+      "matchScore": 65,
+      "matchReason": "有AI工具与自动化流水线经验，可复用于Agent开发；但缺Google Ads API领域知识与B2B SaaS销售经验，需补齐。",
+      "categoryId": 2,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "OPC Report / TrustMRR",
+        "grade": "A",
+        "url": "https://opcreport.cn/opc-report-2026-12-09-0900/"
+      }
+    },
+    {
+      "id": 243,
+      "boardId": 271,
+      "title": "House Goals：AI室内设计iPhone App",
+      "what": "拍照房间/花园选风格秒出写实改造图，可换家具颜色材质或与AI设计师聊天",
+      "moneyLogic": "硬付费墙：每安装免费1次设计，之后Pro订阅制，12.99美元/周、9.99美元/月、49.99美元/年（另有19.99美元年付优惠）",
+      "incomeEvidence": "TrustMRR经RevenueCat验证2026-12-12：MRR 6600美元、620活跃订阅、近30天6600美元、累计65500美元；2026年月度：8月20700、9月19200、10月12700、11月8400美元（收入下滑）",
+      "cost": "原文未披露启动成本与工时；主要成本构成为图像模型推理费用、App Store佣金、团队2-5人薪资",
+      "timeCost": "原文未披露每日/每周投入工时",
+      "risks": "趋势型App衰退快、收入连续下滑、App Store评分仅4个、付费墙差评多、图像模型成本高、卖家自述获客靠自然TikTok不可复现、82%毛利为创始人填写未验证",
+      "firstStep": "下载House Goals实测付费墙与留存，同时调研同类AI室内设计App的技术栈与获客渠道",
+      "matchScore": 60,
+      "matchReason": "有AI工具自动化与内容站经验可复用流量端，但缺iOS原生开发与图像模型部署能力，付费墙运营与App Store优化为全新技能树",
+      "categoryId": 2,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/house-goals/"
+      }
+    },
+    {
+      "id": 244,
+      "boardId": 277,
+      "title": "卧室墙面变TikTok广告位卖给品牌筹学费",
+      "what": "17岁Shayla Wolfe将卧室四面墙作为TikTok视频背景广告位出售，以8x10英寸$25/月或整面墙$2000的价格向品牌招租，视频爆火后几天售出约359平方英尺墙面。",
+      "moneyLogic": "品牌方付费购买墙面广告位，获得其产品在Shayla TikTok视频背景中的植入曝光，借助青少年真实卧室场景与病毒式传播获取原生种草效果。",
+      "incomeEvidence": "Moneywise引WSJ报道：视频爆火后几天售出约359平方英尺墙面，数周内从纽约大都会队、Lyft、GoFundMe等品牌收到约$18,000；蛋白棒品牌付$1,000；洗衣烘干球公司联合创始人对WSJ自称首周自然销售升40%-50%。",
+      "cost": "原文未披露启动成本，主要成本为打印广告画面费用、布置物料、人工贴装时间、母亲协助的税务与收款管理成本。",
+      "timeCost": "原文未披露每天/每周投入时长，已知需手写表格管客户、打印贴装广告、处理品牌沟通与合规筛选。",
+      "risks": "一次性新奇流量难持续、超卖导致交付失信、未成年人与品牌合规风险（已拒成人用品/酒精品牌）、税务与Venmo收款合规、依赖单一平台算法与病毒式传播的不确定性。",
+      "firstStep": "今天研究TikTok Creator Marketplace或第三方UGC接单平台，导出近30天日化类品牌任务报价单与交付规范，评估可复制性。",
+      "matchScore": 35,
+      "matchReason": "用户擅长中文图文内容站与AI自动化内容生产，但缺乏短视频/TikTok运营、品牌UGC商务谈判、实体履约经验，复用度低。",
+      "categoryId": 34,
+      "issueDate": "2026-12-13",
+      "featured": false,
+      "source": {
+        "name": "Moneywise引华尔街日报",
+        "grade": "B",
+        "url": "https://moneywise.com/life/lifestyle/florida-teen-bedroom-wall-billboard-college-fund"
       }
     }
   ],
@@ -5872,6 +6209,42 @@ window.FALLBACK_DATA = {
       "source": {
         "name": "Trainwage引FTC",
         "url": "https://trainwage.com/ai-job-scams"
+      }
+    },
+    {
+      "id": 47,
+      "boardId": 63,
+      "title": "小红书假招聘真卖课：先买课交押金占名额",
+      "reason": "批量发布坐班清闲、不限专业等虚假招聘笔记，引流站外推销付费培训；小红书已清理违规笔记超3500篇并禁言封号。平台提醒：正规招聘不会要求先买课、先交报名费或押金，内部渠道/包考包过/交钱占名额要警惕。",
+      "categoryId": 15,
+      "issueDate": "2026-12-13",
+      "source": {
+        "name": "搜狐引北京商报",
+        "url": "https://www.sohu.com/a/1103295682_115865"
+      }
+    },
+    {
+      "id": 48,
+      "boardId": 62,
+      "title": "做任务先充值押金解锁收益/提现",
+      "reason": "陌生消息以点赞评分等简单任务引流，先小额到账5-20美元建立信任，随后要求充值（常为加密货币）解锁下一组任务、修正负余额或提现；FTC/BBB口径：屏幕收益不是真的，永不付钱换取报酬，正规雇主不会要求先存款。",
+      "categoryId": null,
+      "issueDate": "2026-12-13",
+      "source": {
+        "name": "HustleMint引FTC/BBB/FBI",
+        "url": "https://hustlemint.org/asked-to-pay-to-get-paid-how-to-verify-a-task-based-job-offer-before-you-send-money/"
+      }
+    },
+    {
+      "id": 49,
+      "boardId": 61,
+      "title": "AI短剧/漫剧副业培训：先交培训费再层层加码",
+      "reason": "以零基础、包接单、月入数千引流，499元入门后诱导开通官方授权/接单权限/专属名额，大学生被劝办5980元分期；多起法院判例认定宣传与实际不符构成欺诈或解除合同，还有机构涉嫌诈骗被移送公安。凡先交培训费才让接单、承诺稳赚的不要碰。",
+      "categoryId": 10,
+      "issueDate": "2026-12-13",
+      "source": {
+        "name": "新浪财经引羊城晚报",
+        "url": "https://finance.sina.cn/2026-12-09/detail-inkcpavm6349362.d.html"
       }
     }
   ]
