@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-12-13T10:40:00+08:00",
+ "exportedAt": "2026-12-14T00:46:32+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -283,7 +283,7 @@
   {
    "id": 18,
    "date": "2026-12-13",
-   "projectCount": 15,
+   "projectCount": 13,
    "warningCount": 3,
    "status": "done"
   }
@@ -4847,12 +4847,12 @@
    "id": 208,
    "boardId": 242,
    "title": "Ant Moving Paintings: Individual Developer WeChat Mini-Game with Traffic Master Ads",
-   "what": "Former Tencent engineer Ben Shan De Biao used Claude Code to develop a pixel art moving/elimination WeChat mini-game, featuring Ant Nest 5-slot gameplay, with female players accounting for over 90%, monetizing purely through WeChat Traffic Master ads",
+   "what": "Former Tencent engineer Ben Shan De Biao used Claude Code to develop a pixel art moving/elimination WeChat mini-game (440 levels of color-sorting puzzles, Ant Nest 5-slot gameplay), with female players accounting for over 90%, zero paid user acquisition, monetizing purely through WeChat Traffic Master ads",
    "moneyLogic": "Integrated WeChat Traffic Master ads (rewarded video 90.6%, interstitial 1.9%, banner only on settlement page), advertisers pay per impression/click, WeChat settles revenue share to developers",
-   "incomeEvidence": "Author self-reported: first day ad revenue ¥3.65; after three weeks online, single-day peak ¥2002, single-week ¥16090, DAU ~6000, day-1 retention ~46% (source: Ben Shan De Biao X real-test, relayed via Lazy Cat Alex Juejin article)",
-   "cost": "~¥30 (WeChat mini-game individual entity certification fee), no company registration, no game license obtained",
+   "incomeEvidence": "Author self-reported: first day with ads ¥3.65; after three weeks online, single-day peak ¥2002 and single-week ¥16090 (issue 16 record; DAU ~6000, day-1 retention ~46%); on 2026-11-13 single day ¥2002.04 and last 7 days total ¥2730.44 (issue 18 new source); rewarded videos 90.6% of daily revenue, interstitials 1.9%, avg 7 rewarded videos watched per user per day, 57% of revenue from search last week, new game seed period users grew 10x. The two weekly figures are different periods (¥16090 peak week vs ¥2730.44 mid-November) and are not directly comparable",
+   "cost": "~¥30 (WeChat mini-game individual entity certification fee), no company registration, no game license obtained; plus Claude Code subscription (amount not disclosed in original)",
    "timeCost": "Original text did not disclose development hours",
-   "risks": "WeChat mini-game Traffic Master policy tightening/revenue share adjustment risk; individual entity no game license compliance risk (gray period policy may tighten); single ad monetization model weak risk resistance; user acquisition/organic acquisition costs rising; homogenized elimination game competition fierce; payout cycle depends on WeChat settlement account period",
+   "risks": "WeChat mini-game Traffic Master policy tightening/revenue share adjustment risk; individual entity no game license compliance risk (gray period policy may tighten); single ad monetization model weak risk resistance; need to continuously produce 440+ levels; new game seed period traffic dividend only once, revenue decline risk; homogenized elimination game competition fierce; payout cycle depends on WeChat settlement account period",
    "firstStep": "Today register individual entity in WeChat mini-game backend (¥30 certification), use Claude Code to build pixel-style elimination core gameplay prototype, integrate Traffic Master rewarded video ad slots",
    "matchScore": 85,
    "matchReason": "User already has DOIN mini-game portal and development experience, familiar with AI tool pipeline, operates Chinese content site, can reuse distribution channels and tech stack to quickly validate similar gameplay",
@@ -4981,12 +4981,12 @@
    "title": "PlugKit - AI Social Media Auto-Posting Agent",
    "what": "Integrates with six major platforms: Instagram, TikTok, YouTube, Facebook, X, and LinkedIn. A SaaS tool that leverages customers' own ChatGPT/Claude subscriptions to edit videos, schedule posts, auto-reply to comments and DMs, and view analytics.",
    "moneyLogic": "Subscription SaaS: Creator plan $49/month, Pro plan $97/month. Customers get a 7-day free trial after binding a card; trial-to-paid conversion ~1/3; mandatory card binding increased paying customers 2.5x.",
-   "incomeEvidence": "Author's self-report: First sale $630 in Sept 2026, broke $1,000 MRR on Oct 9, $3,000 MRR on Oct 22, $6,497 on Nov 12, $7,262/150 active subs on Nov 17, $10,103 on Nov 20; Whop payment verification (2026-12-04): $14,328 MRR, 272 active subs, $15,175 last 30 days, $21,540 cumulative. Meta ads CAC ~€269/person, spent €3,762 for 14 customers, ROI not yet proven.",
+   "incomeEvidence": "TrustMRR verified via Whop API (2026-12-12): MRR $17,200, active subscriptions 330, last 30 days revenue $17,300, lifetime revenue $26,900; monthly revenue Sep $630, Oct $4,900, Nov $14,100. Earlier Whop verification (2026-12-04): $14,328 MRR, 272 active subs. Meta ads CAC ~€269/person (spent €3,762 for 14 customers), ROI not yet proven",
    "cost": "Original text does not disclose startup costs; product uses customers' own ChatGPT/Claude subscriptions, does not resell inference; own costs mainly development and servers.",
    "timeCost": "Original text does not disclose specific hours; started Aug 2026, launched Sept 2026, founder then published daily MRR logs publicly.",
-   "risks": "Platform API policy tightening/ban risk (Meta, TikTok, etc.), fierce competition from similar AI auto-posting tools, subscription revenue depends on low churn, multi-platform compliance (GDPR, data privacy), high ad CAC with unproven ROI.",
+   "risks": "Platform API policy tightening/ban risk (Meta, TikTok, etc.); slow MCP directory review & listing affecting distribution; high Meta ads CAC (~€269/person) with unproven ROI; reliance on users bringing their own ChatGPT/Claude subscriptions limits conversion of non-paying users; fierce competition from similar AI auto-posting tools; subscription revenue depends on low churn; multi-platform compliance (GDPR, data privacy)",
    "firstStep": "Research official APIs and unofficial libraries for Instagram/TikTok/YouTube, build a minimal closed-loop demo for a single platform (e.g., Instagram) with posting + replying, validate the full flow of auth, scheduling, and publishing.",
-   "matchScore": 65,
+   "matchScore": 82,
    "matchReason": "User has AI automation pipeline and content production experience, can reuse prompt engineering and model scheduling skills, but lacks social media platform API integration, video editing/rendering, and multi-tenant SaaS architecture experience; needs to fill these technical gaps.",
    "categoryId": 2,
    "issueDate": "2026-12-09",
@@ -5329,50 +5329,6 @@
   },
   {
    "id": 230,
-   "boardId": 268,
-   "title": "WeChat Mini Game 'Ant Moving Painting': Individual Uses AI to Write Code and Monetizes via Rewarded Ads",
-   "what": "Individual developer wrote code with Claude Code, released WeChat mini game with zero paid user acquisition, 440 levels of pixel art color sorting puzzles, monetized via rewarded video ads",
-   "moneyLogic": "Players play for free, watch rewarded video ads for hints/rewards, developer profits from ad revenue share (rewarded videos account for 90.6%)",
-   "incomeEvidence": "Author states: first day with ads ¥3.65; three weeks later on 2026-11-13 single day ¥2002.04; last 7 days total ¥2730.44; rewarded videos 90.6% of daily revenue, interstitials 1.9%; avg 7 rewarded videos watched per user per day; 57% of revenue from search last week; new game seed period users grew 10x",
-   "cost": "Approx ¥30/year individual certification fee, plus Claude Code subscription (amount not disclosed in original); no paid acquisition, main costs are certification, tool subscriptions, and time.",
-   "timeCost": "Original text does not disclose daily hours",
-   "risks": "Survivorship bias; WeChat review and traffic monetization thresholds may tighten; need to continuously produce 440+ levels; new game seed period traffic dividend only once, revenue decline risk",
-   "firstStep": "Today register WeChat mini game individual entity (¥30 certification), use Claude Code to prototype a color sorting level editor and get WeChat mini game basic framework running",
-   "matchScore": 85,
-   "matchReason": "User has mini game development experience and AI full-stack pipeline, can reuse tech stack and distribution channels to quickly replicate",
-   "categoryId": 5,
-   "issueDate": "2026-12-13",
-   "featured": true,
-   "source": {
-    "name": "100mini Case Library",
-    "grade": "C",
-    "url": "https://100mini.com/zh/showcase/crumb-colony"
-   }
-  },
-  {
-   "id": 231,
-   "boardId": 263,
-   "title": "PlugKit: MCP Connects Social Media Accounts to AI Assistants, Edit & Publish & Operate in One Sentence",
-   "what": "Via MCP protocol, connect Instagram/TikTok/YouTube and other social accounts to the user's existing paid ChatGPT/Claude subscriptions; users complete video editing, subtitles, scheduling, replying to comments and DMs, and reading analytics with natural-language commands — no new dashboard needed.",
-   "moneyLogic": "Creator subscription model: Creator tier $49/mo (5 accounts), Pro tier $97/mo (30 accounts), 7-day free trial requires card binding. AI inference costs are borne by the user's own AI subscription; PlugKit only takes a platform fee.",
-   "incomeEvidence": "TrustMRR verified via Whop API (2026-12-12): MRR $17,200, active subscriptions 330, last 30 days revenue $17,300, lifetime revenue $26,900; monthly breakdown: Sep $630, Oct $4,900, Nov $14,100.",
-   "cost": "Original source did not disclose startup costs. Main cost components: MCP server development & maintenance, social platform API compliance adaptation, customer acquisition marketing (founder self-reported Meta ads ~€269/CAC).",
-   "timeCost": "Original source did not disclose founder's daily hours.",
-   "risks": "Social platform API rule changes (e.g., throttling/bans), slow MCP directory review & listing affecting distribution, high Meta ads CAC (~€269), reliance on users bringing their own AI subscriptions may limit conversion of non-paying users.",
-   "firstStep": "Sign up for PlugKit free trial to experience the MCP integration flow, while reading the Anthropic MCP spec and Instagram/TikTok Graph API docs to assess technical feasibility of building a similar connector.",
-   "matchScore": 82,
-   "matchReason": "User is familiar with AI tools and automation pipelines, has content-site SEO experience reusable for organic acquisition; core stack (MCP + social APIs) not directly practiced but can be picked up quickly.",
-   "categoryId": 2,
-   "issueDate": "2026-12-13",
-   "featured": false,
-   "source": {
-    "name": "The AI Receipts / TrustMRR",
-    "grade": "A",
-    "url": "https://theaireceipts.com/case-studies/plugkit/"
-   }
-  },
-  {
-   "id": 232,
    "boardId": 265,
    "title": "Facecam AI: Browser-based Real-time AI Face Swap/Voice Change Studio",
    "what": "Solo-developed browser-based real-time AI studio supporting face swap, voice change, AI filters, and virtual avatars for Zoom/Meet/Discord/OBS live streams; no installation required, also offers a Chrome extension; targets streamers/VTubers/gamers/creators; ~19,500 registered users.",
@@ -5386,7 +5342,7 @@
    "matchReason": "Familiar with AI toolchain and automation pipelines, skilled at SEO free tool page acquisition (this project got traffic via ~1000 tool pages), can reuse content production and distribution capabilities; but needs to build SaaS operations and compliance review experience.",
    "categoryId": 6,
    "issueDate": "2026-12-13",
-   "featured": false,
+   "featured": true,
    "source": {
     "name": "OPC Report / TrustMRR",
     "grade": "A",
@@ -5394,7 +5350,7 @@
    }
   },
   {
-   "id": 233,
+   "id": 231,
    "boardId": 276,
    "title": "BoltAI: Mac All-in-One AI Client, Perpetual License Model",
    "what": "BoltAI is a native Mac AI client; users can invoke the built-in model service for replies with a hotkey in any text field, no need to switch to the ChatGPT web page; it does not provide quotas and uses a bring-your-own-model mode.",
@@ -5416,7 +5372,7 @@
    }
   },
   {
-   "id": 234,
+   "id": 232,
    "boardId": 269,
    "title": "Xiaohongshu Virtual Resources Single-Product Store (Home Renovation Guides, etc.)",
    "what": "Open multiple stores on Xiaohongshu selling virtual resources (e.g., home renovation guides), deepen single products, and funnel resources to private-domain website for secondary sales.",
@@ -5438,7 +5394,7 @@
    }
   },
   {
-   "id": 235,
+   "id": 233,
    "boardId": 272,
    "title": "Empire Flippers #97964 Health Affiliate Content Site",
    "what": "WordPress affiliate content site publishing research-based guides on the daily routines and recommendations of well-known health figures (nutrition/supplements/exercise/sleep/healthy aging), monetized via Amazon Associates multi-country accounts and multiple affiliate programs, first monetized in 2018.",
@@ -5460,7 +5416,7 @@
    }
   },
   {
-   "id": 236,
+   "id": 234,
    "boardId": 264,
    "title": "Local SEO Bot - Local Business Google Profile AI Agency Service",
    "what": "US founder Devyn productized home service local SEO agency experience, using AI to automate Google Business Profile management for local businesses like plumbers/roofers/dentists, including posting, review replies, review requests, directory citations, rank tracking, AI mention reports, human review, agency white-label available",
@@ -5482,7 +5438,7 @@
    }
   },
   {
-   "id": 237,
+   "id": 235,
    "boardId": 275,
    "title": "Etsy Digital Download Shop (Printables/Planners/Canva Templates/Patterns/Clip Art)",
    "what": "Open an Etsy digital product shop selling downloadable printables, planners, Canva templates, patterns, and clip art — no shipping required, near-zero marginal cost.",
@@ -5504,7 +5460,7 @@
    }
   },
   {
-   "id": 238,
+   "id": 236,
    "boardId": 274,
    "title": "Creators x Brands 2026 Report: UGC Brand Collaboration Pricing & Income Reference",
    "what": "161 US creators self-reported TikTok/IG/YouTube income with original video links; 45 broke down revenue: brand deals 50%, platform revenue share 25%, shopping commissions 16%, own products 5%; 55 reported total median ~$10K/month, middle 50% $1,680-$18,693.",
@@ -5526,7 +5482,7 @@
    }
   },
   {
-   "id": 239,
+   "id": 237,
    "boardId": 273,
    "title": "Empire Flippers #94607 English Business News Site",
    "what": "English business/info niche organic traffic site launched in 2020, pivoted from digital product e-commerce to display ads + link insertion/sponsored post model starting 2024, now profits from selling link placements and sponsored content on its own high-authority site.",
@@ -5548,7 +5504,7 @@
    }
   },
   {
-   "id": 240,
+   "id": 238,
    "boardId": 270,
    "title": "Xianyu AI Picture Book Custom Done-for-You Service",
    "what": "Post-00s blogger Chen Shuo uses overseas models for image generation, open-source projects for one-click generation, and Canva for layout, taking orders on Xianyu for customized picture books (two types of demand: graduation season and homework/teaching aids).",
@@ -5570,7 +5526,7 @@
    }
   },
   {
-   "id": 241,
+   "id": 239,
    "boardId": 267,
    "title": "Tinkerer Club: Lifetime Paid Community for AI/Hardware Enthusiasts",
    "what": "Lifetime paid community for AI/self-hosting/hardware enthusiasts founded by Sizzy developer Kitze, $299 one-time fee includes $200 Devin credits, self-built platform + iOS/Android native apps.",
@@ -5592,7 +5548,7 @@
    }
   },
   {
-   "id": 242,
+   "id": 240,
    "boardId": 266,
    "title": "NotFair: AI Agent Manages Google Ads",
    "what": "Solo-developed AI Agent that helps SMBs/agencies automatically audit Google Ads waste (overbidding, non-converting keywords, invalid placements) and auto-correct bids and keywords.",
@@ -5614,7 +5570,7 @@
    }
   },
   {
-   "id": 243,
+   "id": 241,
    "boardId": 271,
    "title": "House Goals: AI Interior Design iPhone App",
    "what": "Take a photo of a room/garden, pick a style, and get a photorealistic makeover in seconds; can swap furniture colors/materials or chat with an AI designer",
@@ -5636,7 +5592,7 @@
    }
   },
   {
-   "id": 244,
+   "id": 242,
    "boardId": 277,
    "title": "Bedroom walls turned into TikTok ad slots sold to brands to fund tuition",
    "what": "17-year-old Shayla Wolfe sold her four bedroom walls as TikTok video background ad slots, renting to brands at $25/month for 8x10 inches or $2,000 per full wall; within days of the video going viral, approximately 359 square feet of wall space were sold.",

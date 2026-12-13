@@ -529,6 +529,14 @@ function runSync() {
 
   const projBase = path.join(rootDir, 'project');
   if (!fs.existsSync(projBase)) fs.mkdirSync(projBase, { recursive: true });
+  // 清理已删卡残留的详情页目录（删卡/重排后旧 id 目录不再生成，须主动移除）
+  const liveProjIds = new Set(dataZh.projects.map(p => String(p.id)));
+  fs.readdirSync(projBase).forEach(name => {
+    if (/^\d+$/.test(name) && !liveProjIds.has(name)) {
+      fs.rmSync(path.join(projBase, name), { recursive: true, force: true });
+      console.log(`🧹 已清理残留项目详情页目录 project/${name}/`);
+    }
+  });
   dataZh.projects.forEach(p => {
     const dir = path.join(projBase, String(p.id));
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
@@ -538,6 +546,13 @@ function runSync() {
 
   const warnBase = path.join(rootDir, 'warning');
   if (!fs.existsSync(warnBase)) fs.mkdirSync(warnBase, { recursive: true });
+  const liveWarnIds = new Set(dataZh.warnings.map(w => String(w.id)));
+  fs.readdirSync(warnBase).forEach(name => {
+    if (/^\d+$/.test(name) && !liveWarnIds.has(name)) {
+      fs.rmSync(path.join(warnBase, name), { recursive: true, force: true });
+      console.log(`🧹 已清理残留避坑详情页目录 warning/${name}/`);
+    }
+  });
   dataZh.warnings.forEach(w => {
     const dir = path.join(warnBase, String(w.id));
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
