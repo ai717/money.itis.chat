@@ -1,7 +1,7 @@
 window.FALLBACK_DATA = {
   "site": "搞钱项目库",
   "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
-  "exportedAt": "2026-12-13T10:40:00+08:00",
+  "exportedAt": "2026-12-14T00:46:32+08:00",
   "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
   "categories": [
     {
@@ -283,7 +283,7 @@ window.FALLBACK_DATA = {
     {
       "id": 18,
       "date": "2026-12-13",
-      "projectCount": 15,
+      "projectCount": 13,
       "warningCount": 3,
       "status": "done"
     }
@@ -4847,12 +4847,12 @@ window.FALLBACK_DATA = {
       "id": 208,
       "boardId": 242,
       "title": "蚂蚁搬画：个人开发微信小游戏接流量主广告",
-      "what": "前腾讯工程师本山德彪用Claude Code开发像素画搬运消除微信小游戏，蚁巢5槽位玩法，女性玩家占九成以上，纯接微信流量主广告变现",
+      "what": "前腾讯工程师本山德彪用Claude Code开发的像素画搬运消除微信小游戏（440关色彩排序解谜、蚁巢5槽位玩法），女性玩家占九成以上，零买量、纯接微信流量主广告变现",
       "moneyLogic": "接入微信流量主广告（激励视频占90.6%、插屏1.9%、Banner仅结算页），广告主按展示/点击付费，微信结算分成给开发者",
-      "incomeEvidence": "作者自述：首日广告收入3.65元；上线三周后单日峰值2002元、单周16090元，日活约6000、次日留存约46%（来源：本山德彪X实测，经懒猫Alex掘金文转述）",
-      "cost": "约30元（微信小游戏个人主体认证费），未注册公司、未办版号",
+      "incomeEvidence": "作者自述：开广告首日3.65元；上线三周后单日峰值2002元、单周16090元（第16期收录口径，日活约6000、次日留存约46%）；2026-11-13单日2002.04元、近七天合计2730.44元（第18期新信源口径）；激励视频占单日收入90.6%、插屏1.9%，人均日主动看7次激励视频，近一周57%收入来自搜索，新游种子期用户增10倍。两组周收入为不同时段口径（单周16090元为峰值周、近七天2730.44元为11月中旬口径），不可直接比较",
+      "cost": "约30元（微信小游戏个人主体认证费），未注册公司、未办版号；另有Claude Code订阅（金额原文未披露）",
       "timeCost": "原文未披露开发工时",
-      "risks": "微信小游戏流量主政策收紧/分成比例调整风险；个人主体无版号合规风险（灰度期政策可能收紧）；单一广告变现模式抗风险弱；买量/自然获量成本上升；同质化消除游戏竞争激烈；回款周期依赖微信结算账期",
+      "risks": "微信小游戏流量主政策收紧/分成比例调整风险；个人主体无版号合规风险（灰度期政策可能收紧）；单一广告变现模式抗风险弱；需持续产出440+关卡内容；新游种子期流量红利仅一次、收入回落风险；同质化消除游戏竞争激烈；回款周期依赖微信结算账期",
       "firstStep": "今天在微信小游戏后台注册个人主体（30元认证），用Claude Code搭建像素风消除核心玩法原型，接入流量主激励视频广告位",
       "matchScore": 85,
       "matchReason": "用户已有DOIN小游戏门户与开发经验、熟悉AI工具流水线、运营中文内容站，可复用分发渠道与技术栈快速跑通同类玩法",
@@ -4981,12 +4981,12 @@ window.FALLBACK_DATA = {
       "title": "PlugKit - AI社媒代发Agent",
       "what": "接入Instagram、TikTok、YouTube、Facebook、X、LinkedIn六大平台，利用客户自带ChatGPT/Claude订阅剪辑视频、排期发布、自动回复评论私信并看数据的SaaS工具。",
       "moneyLogic": "订阅制SaaS：Creator版49美元/月、Pro版97美元/月，客户绑卡后7天免费试用，试用转付费约1/3，强绑卡后付费客户量增2.5倍。",
-      "incomeEvidence": "作者自述：2026年9月首单630美元，10月9日破1000美元MRR，10月22日3000美元MRR，11月12日6497美元，11月17日7262美元/150活跃订阅，11月20日10103美元；Whop支付验证（2026-12-04）：14328美元MRR、272活跃订阅、近30天收入15175美元、累计21540美元。Meta广告获客约269欧元/人，花3762欧元获14客户尚未跑通。",
+      "incomeEvidence": "TrustMRR经Whop API验证（2026-12-12）：MRR 17,200美元、活跃订阅330、近30天收入17,300美元、累计收入26,900美元；月度收入9月630美元、10月4,900美元、11月14,100美元。此前Whop验证（2026-12-04）：MRR 14,328美元、272活跃订阅。Meta广告获客约269欧元/人（花3762欧元获14客户），尚未跑通",
       "cost": "原文未披露启动成本；产品用客户自有的ChatGPT/Claude订阅，不转售推理，自身成本主要为开发与服务器",
       "timeCost": "原文未披露具体工时；2026年8月起步、9月上线，之后创始人每日公开更新MRR日志",
-      "risks": "平台API政策收紧/封号风险（Meta、TikTok等）、同类AI代发工具竞争激烈、订阅制回款依赖低流失、多平台合规（GDPR、数据隐私）、广告获客成本高且未跑通ROI。",
+      "risks": "平台API政策收紧/封号风险（Meta、TikTok等）；MCP目录审核上架慢影响分发；Meta广告获客成本高（约269欧元/人）且未跑通ROI；依赖用户自带ChatGPT/Claude订阅，非付费用户转化受限；同类AI代发工具竞争激烈；订阅制回款依赖低流失；多平台合规（GDPR、数据隐私）",
       "firstStep": "调研Instagram/TikTok/YouTube官方API与非官方库现状，搭建单平台（如Instagram）发布+回复最小闭环Demo，跑通授权、排期、发布全链路。",
-      "matchScore": 65,
+      "matchScore": 82,
       "matchReason": "用户具备AI自动化流水线与内容生产经验，可复用提示词工程与模型调度能力，但缺社媒平台API对接、视频剪辑渲染、多租户SaaS架构经验，需补齐技术栈。",
       "categoryId": 2,
       "issueDate": "2026-12-09",
@@ -5329,50 +5329,6 @@ window.FALLBACK_DATA = {
     },
     {
       "id": 230,
-      "boardId": 268,
-      "title": "微信小游戏《蚂蚁搬画》：个人用AI写代码靠激励广告变现",
-      "what": "个人开发者用Claude Code编写代码、零买量发布的微信小游戏，440关像素画色彩排序解谜，靠激励视频广告变现",
-      "moneyLogic": "玩家免费游玩，通过观看激励视频广告获得游戏提示/奖励，开发者靠广告分成盈利（激励视频占比90.6%）",
-      "incomeEvidence": "作者自述：开广告首日3.65元；三周后2026-11-13单日2002.04元；近七天合计2730.44元；激励视频占单日收入90.6%、插屏1.9%；人均日主动看7次激励视频；近一周57%收入来自搜索；新游种子期用户增10倍",
-      "cost": "约30元/年个人认证费，另有Claude Code订阅（金额原文未披露）；没买量，主要成本为认证、工具订阅与时间。",
-      "timeCost": "原文未披露日常工时",
-      "risks": "幸存者偏差；微信审核与流量主准入门槛可能收紧；需持续产出440+关卡内容；新游种子期流量红利仅一次、收入回落风险",
-      "firstStep": "今天注册微信小游戏个人主体（30元认证），用Claude Code原型一个色彩排序关卡编辑器并跑通微信小游戏基础框架",
-      "matchScore": 85,
-      "matchReason": "用户具备小游戏开发经验与AI全栈流水线，可复用技术栈与分发渠道快速复刻",
-      "categoryId": 5,
-      "issueDate": "2026-12-13",
-      "featured": true,
-      "source": {
-        "name": "100mini案例库",
-        "grade": "C",
-        "url": "https://100mini.com/zh/showcase/crumb-colony"
-      }
-    },
-    {
-      "id": 231,
-      "boardId": 263,
-      "title": "PlugKit：MCP连接社媒账号到AI助手，一句话完成剪辑发布运营",
-      "what": "通过MCP协议将Instagram/TikTok/YouTube等社媒账号接入用户已付费的ChatGPT/Claude，用户用自然语言指令完成视频剪辑、配字幕、排期发布、回复评论私信、读取数据分析，无需新后台。",
-      "moneyLogic": "创作者订阅制：Creator版$49/月(5账号)、Pro版$97/月(30账号)，7天免费试用需绑卡。AI推理成本由用户自带的AI订阅承担，PlugKit仅收平台费。",
-      "incomeEvidence": "TrustMRR经Whop API验证(2026-12-12)：MRR $17,200、活跃订阅330、近30天收入$17,300、累计收入$26,900；单月：9月$630、10月$4,900、11月$14,100。",
-      "cost": "原文未披露启动成本。主要成本构成：MCP服务器开发维护、各社媒API合规适配、获客营销(创始人自述Meta广告约€269/CAC)。",
-      "timeCost": "原文未披露创始人日常工时。",
-      "risks": "社媒平台API规则变更风险(如限流/封禁)、MCP目录审核上架慢影响分发、Meta广告获客成本高(~€269/CAC)、依赖用户自带AI订阅的模式可能限制非付费用户转化。",
-      "firstStep": "注册PlugKit免费试用体验MCP接入流程，同时阅读Anthropic MCP规范与Instagram/TikTok Graph API文档，评估自建类似连接器的技术可行性。",
-      "matchScore": 82,
-      "matchReason": "用户熟悉AI工具与自动化流水线、有内容站SEO经验可复用做有机获客，核心技术栈(MCP+社媒API)虽未直接实操但可快速上手。",
-      "categoryId": 2,
-      "issueDate": "2026-12-13",
-      "featured": false,
-      "source": {
-        "name": "The AI Receipts / TrustMRR",
-        "grade": "A",
-        "url": "https://theaireceipts.com/case-studies/plugkit/"
-      }
-    },
-    {
-      "id": 232,
       "boardId": 265,
       "title": "Facecam AI：浏览器实时AI换脸/变声工作室",
       "what": "单人开发的浏览器端实时AI工作室，支持Zoom/Meet/Discord/OBS直播换脸、变声、AI滤镜、虚拟形象，免安装，另提供Chrome扩展，面向主播/VTuber/玩家/创作者，约19500注册用户。",
@@ -5386,7 +5342,7 @@ window.FALLBACK_DATA = {
       "matchReason": "熟悉AI工具链与自动化流水线、擅长SEO免费工具页获客(本项目即靠约1000工具页引流)，可复用内容生产与分发能力；但需补SaaS运维与合规审查经验。",
       "categoryId": 6,
       "issueDate": "2026-12-13",
-      "featured": false,
+      "featured": true,
       "source": {
         "name": "OPC Report / TrustMRR",
         "grade": "A",
@@ -5394,7 +5350,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 233,
+      "id": 231,
       "boardId": 276,
       "title": "BoltAI：Mac全能AI客户端，永久许可证制",
       "what": "BoltAI是Mac原生AI客户端，用户在任意文本框按快捷键即可调用自带模型服务得回复，无需切换到ChatGPT网页，不提供额度采用自带模型模式。",
@@ -5416,7 +5372,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 234,
+      "id": 232,
       "boardId": 269,
       "title": "小红书虚拟资料单品店（家装指南等）",
       "what": "在小红书开多家店销售虚拟资料（如家装指南），单品深耕，并把资料接到私域网站二次销售。",
@@ -5438,7 +5394,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 235,
+      "id": 233,
       "boardId": 272,
       "title": "Empire Flippers #97964 健康联盟内容站",
       "what": "WordPress联盟内容站，发布知名健康人物日常与推荐的研究型指南(营养/补剂/运动/睡眠/健康衰老)，靠Amazon Associates多国账户及多个联盟计划变现，2018年首次变现。",
@@ -5460,7 +5416,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 236,
+      "id": 234,
       "boardId": 264,
       "title": "Local SEO Bot - 本地商家Google Profile AI代运营",
       "what": "美国创始人Devyn将家居服务本地SEO代运营经验产品化，用AI自动化为水管工/屋顶工/牙医等本地商家管理Google Business Profile，含发帖、回评、索评、目录引用、排名监测、AI提及报告，人工复核，代理可白标",
@@ -5482,7 +5438,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 237,
+      "id": 235,
       "boardId": 275,
       "title": "Etsy数字下载店（可打印件/计划表/Canva模板/图样/剪贴画）",
       "what": "在Etsy开设数字产品店铺，销售可打印文件、计划表、Canva模板、图样与剪贴画等可下载商品，无需发货、边际成本极低。",
@@ -5504,7 +5460,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 238,
+      "id": 236,
       "boardId": 274,
       "title": "Creators x Brands 2026报告：UGC品牌合作定价与收入参考",
       "what": "161名美区创作者自述TikTok/IG/YouTube收入，附原视频链接；45人拆项显示品牌分成50%、平台分成25%、购物佣金16%、自有产品5%；55人报总额中位数约1万美元/月，中间半数1680-18693美元。",
@@ -5526,7 +5482,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 239,
+      "id": 237,
       "boardId": 273,
       "title": "Empire Flippers #94607 英文商业资讯站",
       "what": "2020 年上线的英文商业/信息垂类自然流量站，2024 年起从数字产品电商转型为展示广告+链接插入/赞助帖模型，现靠自有高权重站出售链接位与赞助内容盈利。",
@@ -5548,7 +5504,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 240,
+      "id": 238,
       "boardId": 270,
       "title": "闲鱼AI绘本定制代做服务",
       "what": "00后博主陈硕用海外模型出图、开源项目一键生成、Canva排版，在闲鱼接单定制绘本（毕业季与作业教辅两类需求）。",
@@ -5570,7 +5526,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 241,
+      "id": 239,
       "boardId": 267,
       "title": "Tinkerer Club: AI/硬件爱好者终身制付费社区",
       "what": "Sizzy开发者Kitze创办的面向AI/自托管/硬件爱好者终身制付费社区，299美元一次付费含200美元Devin额度，自建平台+iOS/Android原生App。",
@@ -5592,7 +5548,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 242,
+      "id": 240,
       "boardId": 266,
       "title": "NotFair：AI Agent代管Google Ads",
       "what": "单人开发的AI Agent，帮中小企业/代理商自动排查Google Ads浪费支出（出价过高、不转化关键词、无效展示位）并自动修正出价与关键词。",
@@ -5614,7 +5570,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 243,
+      "id": 241,
       "boardId": 271,
       "title": "House Goals：AI室内设计iPhone App",
       "what": "拍照房间/花园选风格秒出写实改造图，可换家具颜色材质或与AI设计师聊天",
@@ -5636,7 +5592,7 @@ window.FALLBACK_DATA = {
       }
     },
     {
-      "id": 244,
+      "id": 242,
       "boardId": 277,
       "title": "卧室墙面变TikTok广告位卖给品牌筹学费",
       "what": "17岁Shayla Wolfe将卧室四面墙作为TikTok视频背景广告位出售，以8x10英寸$25/月或整面墙$2000的价格向品牌招租，视频爆火后几天售出约359平方英尺墙面。",
