@@ -1,7 +1,7 @@
 window.FALLBACK_DATA_EN = {
   "site": "Money Project Library",
   "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
-  "exportedAt": "2026-12-14T00:46:32+08:00",
+  "exportedAt": "2026-12-16T10:40:00+08:00",
   "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
   "categories": [
     {
@@ -284,6 +284,13 @@ window.FALLBACK_DATA_EN = {
       "id": 18,
       "date": "2026-12-13",
       "projectCount": 13,
+      "warningCount": 3,
+      "status": "done"
+    },
+    {
+      "id": 19,
+      "date": "2026-12-16",
+      "projectCount": 14,
       "warningCount": 3,
       "status": "done"
     }
@@ -5342,7 +5349,7 @@ window.FALLBACK_DATA_EN = {
       "matchReason": "Familiar with AI toolchain and automation pipelines, skilled at SEO free tool page acquisition (this project got traffic via ~1000 tool pages), can reuse content production and distribution capabilities; but needs to build SaaS operations and compliance review experience.",
       "categoryId": 6,
       "issueDate": "2026-12-13",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "OPC Report / TrustMRR",
         "grade": "A",
@@ -5611,6 +5618,314 @@ window.FALLBACK_DATA_EN = {
         "name": "Moneywise citing Wall Street Journal",
         "grade": "B",
         "url": "https://moneywise.com/life/lifestyle/florida-teen-bedroom-wall-billboard-college-fund"
+      }
+    },
+    {
+      "id": 243,
+      "boardId": 278,
+      "title": "ControlResell: Automated Listing & Operations for Secondhand Clothing Sellers",
+      "what": "Automatically generates listing copy, refreshes items, adjusts prices, replies to discount requests, and relists slow-moving inventory for Vinted/Shopify secondhand clothing sellers.",
+      "moneyLogic": "Sellers subscribe monthly, buying time saved on repetitive listing operations; founder acquires customers through French YouTube and podcast educational content, no ads.",
+      "incomeEvidence": "TrustMRR verified via Stripe (2026-12-07): MRR $22,643, 468 paid subscriptions, cumulative revenue $201,289, approx. $48/customer/month.",
+      "cost": "Undisclosed; mainly development maintenance, servers, and Stripe fees; content acquisition primarily time investment.",
+      "timeCost": "Specific hours undisclosed; solo operation of product and content channels.",
+      "risks": "Risk of policy bans from automating third-party platforms; niche ceiling and solo key-person risk; free content acquisition hard to replicate.",
+      "firstStep": "List 3 repetitive weekly listing tasks of a familiar seller group, pick the most time-consuming one to build a chargeable minimal automation.",
+      "matchScore": 82,
+      "matchReason": "Can reuse AI automation pipeline and content acquisition experience, enter familiar seller niche with a narrow tool.",
+      "categoryId": 2,
+      "issueDate": "2026-12-16",
+      "featured": true,
+      "source": {
+        "name": "OPC Report / TrustMRR",
+        "grade": "A",
+        "url": "https://opcreport.cn/opc-report-2026-12-13-1200/"
+      }
+    },
+    {
+      "id": 244,
+      "boardId": 286,
+      "title": "WonderLang: Multi-language Learning RPG Long-term Operations",
+      "what": "Put language learning into RPG exploration, dialogue, and quests; start with French version then expand to multi-language versions, AI-assisted code translation, native speaker review.",
+      "moneyLogic": "Steam players purchase each language version; rely on continuous updates, wishlist conversion, and Meta ads for long-tail sales.",
+      "incomeEvidence": "Creator claims cumulative Steam revenue across all language versions exceeds $150,000; self-estimated ad ROAS ~2x but attribution inaccurate, not all costs deducted.",
+      "cost": "Art covered by Kickstarter; ads, outsourcing, taxes, etc. not fully disclosed.",
+      "timeCost": "Nearly three years full-time investment; marketing takes over one-third of time.",
+      "risks": "Long cycle with high marketing proportion, distorted ad attribution, undeducted taxes, niche language market ceiling.",
+      "firstStep": "Pick a language learning mini-gameplay to make a playable Demo, test wishlist conversion before deciding whether to expand language versions.",
+      "matchScore": 80,
+      "matchReason": "DOIN mini-game experience and AI translation pipeline reusable; gaps in Steam user acquisition and multi-language QA.",
+      "categoryId": 5,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "CoderHype",
+        "grade": "C",
+        "url": "https://coderhype.com/how-much-can-vibe-coded-games-earn-2026/"
+      }
+    },
+    {
+      "id": 245,
+      "boardId": 283,
+      "title": "SocialKit and PostPeer: Social Media Data and Publishing API",
+      "what": "SocialKit converts multi-platform social media content into transcripts, comments, statistics, and AI summaries; PostPeer provides a unified social media publishing API.",
+      "moneyLogic": "Developers and marketing teams subscribe by API usage or buy one-time credit packs, with 20 free credits to guide trials.",
+      "incomeEvidence": "Founder self-reported: SocialKit ~$3,500/month (MRR 2,800+ one-time ~700), PostPeer ~$2,900/month, total ~$6,400 MRR basis.",
+      "cost": "Mainly domain, server, and AI subscriptions; specific amounts undisclosed.",
+      "timeCost": "Undisclosed; author did it part-time for three years before going full-time.",
+      "risks": "High compliance risk from platform scraping and publishing review; SEO acquisition affected by algorithms; revenue not third-party verified.",
+      "firstStep": "Turn own content collection needs into a single-platform structured API, first verify platform terms and unit costs.",
+      "matchScore": 78,
+      "matchReason": "Content sites and automation pipelines need social media data APIs; can start with internal use then productize.",
+      "categoryId": 2,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/side-hustling-for-three-years-before-going-all-in-and-hitting-6-4k-mrr-5kZRj2Lln7jO7nVVoYFP"
+      }
+    },
+    {
+      "id": 246,
+      "boardId": 280,
+      "title": "CozyMac: Mac Desktop Seasonal Scenes Lifetime Purchase App",
+      "what": "Mac desktop displays seasonal scenes like snow and rain based on local weather, $9.99 one-time purchase, no subscription.",
+      "moneyLogic": "Users pay once for desktop ambience and seasonal ritual; acquire customers via Instagram/TikTok demo short videos.",
+      "incomeEvidence": "TrustMRR verified via Stripe: cumulative $8,304, mostly from last 30 days, approx. 830 customers.",
+      "cost": "Includes $99/year Apple Developer account; other development and operating costs undisclosed.",
+      "timeCost": "Undisclosed; need to continuously post demo content during seasonal windows.",
+      "risks": "Strong seasonality, one-time revenue resets to zero each month, reliance on short video channels, profit undisclosed.",
+      "firstStep": "Make a 15-second prototype video that shows the desktop ambience clearly; test short video completion rates and saves first before deciding development depth.",
+      "matchScore": 76,
+      "matchReason": "Mini-game and AI development experience can build ambience-type small apps; gap lies in overseas short video acquisition and Mac ecosystem operations.",
+      "categoryId": 4,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "OPC Report / TrustMRR",
+        "grade": "A",
+        "url": "https://opcreport.cn/opc-report-2026-12-14-0008/"
+      }
+    },
+    {
+      "id": 247,
+      "boardId": 282,
+      "title": "Nordpolgruß: AI Santa Name-Call Video",
+      "what": "Parents enter child's name and a few sentences; AI generates a Santa name-call praise video, €19.90 each, with sibling/song add-ons.",
+      "moneyLogic": "Parents pay once for personalized holiday ritual feel, no subscription; acquires customers via Meta and other social ads.",
+      "incomeEvidence": "TrustMRR verified via Stripe as of 2026-12-08: last 30 days $8,131, last 7 days $6,224, cumulative $12,493.",
+      "cost": "Launch estimate ~$60, excluding per-video AI generation and ad costs, latter undisclosed.",
+      "timeCost": "Solo operation, daily hours undisclosed; revenue concentrated in weeks before Christmas.",
+      "risks": "Highly seasonal, competitors priced lower, children's privacy and ad cost risks, post-holiday demand uncertain.",
+      "firstStep": "Calculate per-video generation and acquisition costs; build name pronunciation preview page to validate parent purchase intent.",
+      "matchScore": 74,
+      "matchReason": "AI video pipeline reusable for Chinese New Year, birthdays, etc.; gaps are overseas ad placement and children's privacy compliance.",
+      "categoryId": 2,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Webhunter / TrustMRR",
+        "grade": "A",
+        "url": "https://webhunter.io/en/stories/nordpolgruss"
+      }
+    },
+    {
+      "id": 248,
+      "boardId": 289,
+      "title": "Looker.so: SEO Rank Tracking Tool with BYOK",
+      "what": "Users bring their own DataForSEO Key and pay data costs at cost; software charges only tool fee. Previously sold lifetime licenses at tiered pricing, later switched to monthly subscription.",
+      "moneyLogic": "SEO practitioners pay tool fees for rank tracking and white-label reports; data costs are transparent and self-borne.",
+      "incomeEvidence": "TrustMRR verified via Stripe (2026-12-15): last 30 days $1,473, cumulative $16,416, MRR only $60/5 subscriptions, sharp drop after lifetime deal ended.",
+      "cost": "Launch estimate ~$55, excluding domain and founder time.",
+      "timeCost": "Not disclosed.",
+      "risks": "One-time lifetime revenue unsustainable, extremely low MRR, reliance on single data source and founder audience.",
+      "firstStep": "Build minimal rank dashboard using own site keywords, validate whether daily checks and report exports are worth paying for.",
+      "matchScore": 72,
+      "matchReason": "Own content sites have SEO needs; BYOK model avoids data costs; gap is continuous SaaS acquisition.",
+      "categoryId": 6,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Webhunter / TrustMRR",
+        "grade": "A",
+        "url": "https://webhunter.io/en/stories/looker-so"
+      }
+    },
+    {
+      "id": 249,
+      "boardId": 281,
+      "title": "Subscribr: Presell-Then-Build AI Scripting Tool",
+      "what": "AI scripting tool for YouTube creators; presold 50 lifetime licenses at tiered pricing with a refund guarantee and 60-day delivery promise, then built it with AI coding.",
+      "moneyLogic": "Creators subscribe at $49–300/month for script structure and time savings; presale validated willingness to pay and brought cash upfront.",
+      "incomeEvidence": "Founder claim (Starter Story, 2026-12-07): typically ~$30,000/month, over $700,000 in sales in the past year, 4,000+ customers, not payment-verified.",
+      "cost": "Founder states monthly cost ~$7,000: AI compute $3,500, ads $2,000, other $1,500.",
+      "timeCost": "Promised 60-day delivery after presale; actual hours not disclosed.",
+      "risks": "High AI compute cost, replaceable by general LLMs, lifetime licenses cannibalize future revenue, platform and creator demand volatility.",
+      "firstStep": "Pick a familiar creator niche, write a one-page presale pitch, and ask 10 target users for a refundable deposit to validate.",
+      "matchScore": 72,
+      "matchReason": "Content production and programmatic SEO experience transferable; presale validation method applicable to own tool ideation.",
+      "categoryId": 2,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "OPC Report / Starter Story",
+        "grade": "C",
+        "url": "https://opcreport.cn/opc-report-2026-12-12-0005/"
+      }
+    },
+    {
+      "id": 250,
+      "boardId": 284,
+      "title": "Virlo: Selling Short Video Trend Data to Agencies",
+      "what": "Aggregates trend, creator, and content data from TikTok, Reels, and Shorts for agencies to conduct client market research, topic selection, and reporting; also sells API access.",
+      "moneyLogic": "Agencies subscribe to the platform and purchase API access and usage quotas, paying to avoid manual video browsing for research.",
+      "incomeEvidence": "Founder self-reports MRR of approximately $31,000, ~$1,000 in March 2025, 35% MoM growth, not payment-verified.",
+      "cost": "Self-built data infrastructure; collection costs are high but specific amount undisclosed.",
+      "timeCost": "Undisclosed.",
+      "risks": "High data collection and refresh costs; platform rule changes; agency client churn and long sales cycles.",
+      "firstStep": "First, use existing topic selection process to create a niche short video weekly report sample, ask 3 agencies if they'd pay for a trial.",
+      "matchScore": 70,
+      "matchReason": "Relevant experience in short video topic selection and content sites; gaps are in large-scale data infrastructure and agency sales.",
+      "categoryId": 2,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/using-custom-infrastructure-as-a-competitive-advantage-and-hitting-31k-mrr-KgfHz813vyyWeszqJMIi"
+      }
+    },
+    {
+      "id": 251,
+      "boardId": 291,
+      "title": "Kommodo: Screen Recording Auto-Generates SOP Knowledge Platform",
+      "what": "Team screen recordings auto-generate step-by-step guides, AI meeting transcription and summaries, video library searchable by AI; subscription after 15 free videos.",
+      "moneyLogic": "Teams pay by subscription for knowledge retention, onboarding training, and meeting organization.",
+      "incomeEvidence": "Founder claims five-figure MRR, Indie Hackers page shows $42,000/month, 100,000+ users, not payment-verified.",
+      "cost": "Video storage, processing, and AI costs are high; specific amounts not disclosed.",
+      "timeCost": "Not disclosed, five-person bootstrapped team.",
+      "risks": "High video and AI costs, many competitors, ad acquisition costs too high so stopped investing, B2B sales barriers.",
+      "firstStep": "Record a segment of your own workflow operation, run through transcription to structured SOP, and have the team trial for a week.",
+      "matchScore": 69,
+      "matchReason": "AI automation pipeline can achieve minimum viable loop for screen recording to SOP; gaps lie in B2B sales and video infrastructure costs.",
+      "categoryId": 2,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/pivoting-to-reach-a-wider-audience-and-hitting-a-5-figure-mrr-BsyblK2pmWMVfkex10nU"
+      }
+    },
+    {
+      "id": 252,
+      "boardId": 287,
+      "title": "GameText: Veteran Game Journalist Paid Newsletter",
+      "what": "Independent game news, reviews, and reader letters newsletter by UK game journalist David Jenkins, £5/month, £50/year.",
+      "moneyLogic": "Longtime readers subscribe for independent judgment and ongoing columns; most content free or email-accessible, supported by loyal readers.",
+      "incomeEvidence": "Substack leaderboard basis (2026-12-04) approx 1,600 total subscribers, 100+ paid; based on 100 paid and monthly price, estimated annual gross revenue ~£6,000, an estimate not actual receipts.",
+      "cost": "Not disclosed.",
+      "timeCost": "Not disclosed; published 10 pieces in first week, relatively dense cadence.",
+      "risks": "Relies on personal reputation and migration of longtime readers, small paid scale, Chinese audience willingness to pay unvalidated.",
+      "firstStep": "Launch a niche weekly column on existing site, test open rates and willingness to pay for 4 consecutive weeks before putting up paywall.",
+      "matchScore": 68,
+      "matchReason": "Content site operations reusable, but lacks years of niche authority and ready-made paid readership.",
+      "categoryId": 12,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Neodrop / Substack Leaderboard",
+        "grade": "B",
+        "url": "https://neodrop.ai/post/zlFM-P62kyq"
+      }
+    },
+    {
+      "id": 253,
+      "boardId": 279,
+      "title": "Car Dealer Tracker: Used Car Dealer Per-Vehicle Profit Calculator App",
+      "what": "Independent used car dealers use a per-vehicle card to record VIN, photos, purchase price, repair and transport costs, and buyer payments, automatically calculating true net profit per vehicle.",
+      "moneyLogic": "Dealers subscribe to Solo at $24.49/month or Dealership at $49/month, paying to calculate true profit after previously missed costs.",
+      "incomeEvidence": "TrustMRR verified via RevenueCat (2026-12-15): last 30 days $3,425, MRR $1,657/92 subscriptions, cumulative $10,584; listed for sale at $119,000 the same day.",
+      "cost": "Launch estimated at ~$170; operations include Supabase ~$25/month, Cloudflare ~$5/month, etc., founder time not counted.",
+      "timeCost": "Specific hours not disclosed; founder handles product design, engineering, and support alone.",
+      "risks": "Niche vertical market, solo maintenance, user acquisition depends on app store search; listing for sale may mean future updates stop.",
+      "firstStep": "Interview 3 independent car dealers, record the cost items they most often miss when calculating per-vehicle profit, then decide whether to build a prototype.",
+      "matchScore": 66,
+      "matchReason": "Development and automation capabilities are reusable, but lacks frontline used car industry experience; need to find industry partner to validate first.",
+      "categoryId": 25,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Webhunter / TrustMRR",
+        "grade": "A",
+        "url": "https://webhunter.io/en/stories/car-dealer-tracker"
+      }
+    },
+    {
+      "id": 254,
+      "boardId": 285,
+      "title": "Empire Flippers #96058 Niche Affiliate Content Site Listed",
+      "what": "WordPress niche hobby content site, with about half of traffic from organic search, the rest from direct visits, social media, and communities; affiliate commissions as primary revenue.",
+      "moneyLogic": "Readers purchase via affiliate links after reading review guides, merchants pay commissions; also direct business partnership revenue.",
+      "incomeEvidence": "Empire Flippers platform-verified listing metrics: annual revenue $297,979, annual net profit $250,339, profit margin 84%, listed at 2.9x multiple.",
+      "cost": "Listing price $734,491; operating cost details not disclosed on public page.",
+      "timeCost": "Seller spends ~20 hours per week, plus full-time employees and contractors.",
+      "risks": "Google and social media algorithm changes, affiliate offer changes; site was down for nearly 72 hours in December 2026 due to WordPress plugin vulnerability; niche compliance requires self-review.",
+      "firstStep": "First, create an asset inventory for your own content site using 2-3x annual profit multiple, complete verifiable traffic and revenue records.",
+      "matchScore": 64,
+      "matchReason": "Content site and SEO affiliate monetization experience is reusable, but English-language niche, team management, and acquisition capital threshold are gaps.",
+      "categoryId": 8,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Empire Flippers",
+        "grade": "A",
+        "url": "https://empireflippers.com/listing/96058/"
+      }
+    },
+    {
+      "id": 255,
+      "boardId": 288,
+      "title": "ListMiner: B2B Decision-Maker Contact Tool",
+      "what": "Input a company website to return decision-maker work emails and LinkedIn profiles with real-time verification; also sells U.S. industry contact lists at $999 per list.",
+      "moneyLogic": "B2B sales teams pay per verification result (generic email $0.01, named contact $0.02) or buy entire lists.",
+      "incomeEvidence": "TrustMRR verified via Stripe as of 2026-12-08: $13,291 in last 30 days, MRR $1,000 with only 1 subscription, mostly one-time revenue.",
+      "cost": "Undisclosed data, verification infrastructure, and compliance costs.",
+      "timeCost": "Undisclosed.",
+      "risks": "Anti-spam and privacy compliance liability falls on user; data source and delivery guarantees limited; high proportion of one-time revenue.",
+      "firstStep": "Start by only compiling samples of public company information; clarify target market privacy and anti-spam rules before building the tool.",
+      "matchScore": 52,
+      "matchReason": "Automated data pipeline reusable, but lacks B2B sales channels and overseas compliance capability; synergy weak.",
+      "categoryId": 25,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Webhunter / TrustMRR",
+        "grade": "A",
+        "url": "https://webhunter.io/en/stories/listminer"
+      }
+    },
+    {
+      "id": 256,
+      "boardId": 290,
+      "title": "AgentaOS: Payment & Tax Service for SaaS Founders",
+      "what": "Acts as Merchant of Record to collect subscription payments, handle VAT and sales tax in 190+ countries, and disburse funds, with AI pricing review included.",
+      "moneyLogic": "SaaS founders pay a percentage of each sale plus a monthly subscription, buying freedom from building global payment and tax compliance themselves.",
+      "incomeEvidence": "Founder claims 2 months post-launch: $9,500 MRR, 400+ founder signups, 1,400+ real payments, not third-party verified.",
+      "cost": "Undisclosed; high barriers for licenses, banking relationships, tax and risk-control systems.",
+      "timeCost": "Undisclosed; founder says acquisition via content and 1-on-1 onboarding, zero ads.",
+      "risks": "Payment licenses and tax compliance extremely heavy, thin margins from partner revenue share, chargeback fraud and penalty risks.",
+      "firstStep": "First audit your own overseas product payment pain points, compare existing MoR rates, don't build a licensing system yourself.",
+      "matchScore": 35,
+      "matchReason": "Relevant to overseas product payment needs, but core licensing and banking resources are an entirely new skill tree.",
+      "categoryId": 9,
+      "issueDate": "2026-12-16",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/starting-from-scratch-and-hitting-9-5k-mrr-in-two-months-j5pMaED5FEbKw8qmeyj9"
       }
     }
   ],
@@ -6201,6 +6516,42 @@ window.FALLBACK_DATA_EN = {
       "source": {
         "name": "Sina Finance citing Yangcheng Evening News",
         "url": "https://finance.sina.cn/2026-12-09/detail-inkcpavm6349362.d.html"
+      }
+    },
+    {
+      "id": 50,
+      "boardId": 66,
+      "title": "Part-time job scam: fake order rebates, downloading fake software",
+      "reason": "Using part-time job recruitment to lure victims into adding friends, scanning QR codes to download fake software, and making multiple transfers for fake order rebates; residents have been defrauded of 10.62万元; any part-time job requiring advance payment transfers is a scam.",
+      "categoryId": null,
+      "issueDate": "2026-12-16",
+      "source": {
+        "name": "Ping'an Banan/Phoenix Net",
+        "url": "https://feng.ifeng.com/c/8yRwi7hUObr"
+      }
+    },
+    {
+      "id": 51,
+      "boardId": 65,
+      "title": "Free video editing learning task cashback and phone order brushing",
+      "reason": "Using zero-basics video editing learning and task cashback to attract victims, delaying rebates then inducing downloads of unofficial software and enabling screen sharing to steal bank card info; order brushing variants similarly require upfront payment. Police explicitly state all order brushing is fraud.",
+      "categoryId": 22,
+      "issueDate": "2026-12-16",
+      "source": {
+        "name": "Shanghai Public Security Bureau Jing'an Branch",
+        "url": "https://gaj.sh.gov.cn/jaga/list/toGjDetail?lmName=%E8%AD%A6%E6%96%B9%E6%96%B0%E9%97%BB&lmUrl=list/toGjIndex?type=jwbd&pa=c756679f93e8708fddcf4fea164524ff81e2c163fcaebbab9d9076ba21e074e3"
+      }
+    },
+    {
+      "id": 52,
+      "boardId": 64,
+      "title": "AI Short Drama Training Package: Order-Taking Monthly Income Over 10,000",
+      "reason": "After low-price enrollment, layered charges for tool fees, official authorization, order-taking permissions, and partner fees; course content does not match promotion, recordings passed off as live sessions, refunds difficult; court has confirmed fraud cases. Do not engage with those promising guaranteed orders and profits requiring upfront payment.",
+      "categoryId": 15,
+      "issueDate": "2026-12-16",
+      "source": {
+        "name": "Chuan Guan News / Human Resources News",
+        "url": "https://cbgc.scol.com.cn/news/8218144"
       }
     }
   ]
