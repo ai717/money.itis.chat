@@ -1,7 +1,7 @@
 {
  "site": "搞钱项目库",
  "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
- "exportedAt": "2026-12-16T10:40:00+08:00",
+ "exportedAt": "2026-12-18T10:40:00+08:00",
  "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
  "categories": [
   {
@@ -291,6 +291,13 @@
    "id": 19,
    "date": "2026-12-16",
    "projectCount": 14,
+   "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 20,
+   "date": "2026-12-18",
+   "projectCount": 16,
    "warningCount": 3,
    "status": "done"
   }
@@ -5635,7 +5642,7 @@
    "matchReason": "可复用AI自动化流水线与内容获客经验，切入熟悉的卖家垂类做窄工具。",
    "categoryId": 2,
    "issueDate": "2026-12-16",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "OPC Report / TrustMRR",
     "grade": "A",
@@ -5926,6 +5933,358 @@
     "name": "Indie Hackers",
     "grade": "C",
     "url": "https://www.indiehackers.com/post/tech/starting-from-scratch-and-hitting-9-5k-mrr-in-two-months-j5pMaED5FEbKw8qmeyj9"
+   }
+  },
+  {
+   "id": 257,
+   "boardId": 304,
+   "title": "AI技术小活接单：只留可验收的活",
+   "what": "利用AI工具接单做Excel多表合并、Word批量替换、批量改名、PPT美化等可验收的技术小活，后期停掉简历文案等非标业务。",
+   "moneyLogic": "中小商家与个人因缺技术或嫌麻烦付费，按单结算；技术小活单价200-500元含2次修改，电商客户月付300元复购整理商品表。",
+   "incomeEvidence": "作者自述：9月中至11月底23单进账2,640元、总投入61小时、整体时薪43元；技术小活6单960元、投入12小时、时薪80元；简历文案9单720元、时薪27元；PPT 8单960元、投入23小时。均为自述，未经第三方核验。",
+   "cost": "原文未披露。估算近零成本，仅需电脑、AI工具订阅约0-200元/月与发帖时间（估算）。",
+   "timeCost": "自述9月中至11月底累计61小时做23单，约合7.5小时/周；保守估算启动期每周10-15小时含找单、沟通、交付。",
+   "risks": "AI味被识破导致退款；需求范围蔓延超出报价；闲鱼违禁词导致链接下架；AI普及拉低单价；依赖闲鱼与小红书流量不稳定。",
+   "firstStep": "在闲鱼发布Excel多表合并、Word批量替换、批量重命名三项标准化服务，写明含2次修改、50%定金、水印预览。",
+   "matchScore": 90,
+   "matchReason": "直接复用AI自动化流水线能力，可将技术小活标准化为产品化清单，边际成本极低。",
+   "categoryId": 1,
+   "issueDate": "2026-12-18",
+   "featured": true,
+   "source": {
+    "name": "Bookpackage个人博客",
+    "grade": "C",
+    "url": "https://chris-z-su.github.io/2026/12/13/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E6%88%91%E9%9D%A0AI%E6%8E%A5%E5%8D%95%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%B5%9A%E4%BA%862640%E5%9D%97/"
+   }
+  },
+  {
+   "id": 258,
+   "boardId": 303,
+   "title": "批量做垂类目录站出售：五站成交案例",
+   "what": "用可复用代码引擎快速搭建垂直领域本地服务目录或招聘站，约1天上线一个站点，在Flippa逐个出售网站资产，后转为出售引擎本身。",
+   "moneyLogic": "买家为想切入细分赛道的创业者或中介，付费购买已上线、已有基础收录的现成站点，省去冷启动开发与初期内容填充成本；卖家后期转卖引擎。",
+   "incomeEvidence": "二手案例拆解称5站累计成交7,405美元（AppLauncher.io 2,500、MobileDetailing.io 2,300、WildlifeControl.io 1,000、HVAC USA 1,000、WindowCleaners.io 605）；多数站零收入，MobileDetailing.io出售时约50美元/月且已收录数百家商家。卖家称晒过Flippa收款截图，未经独立审计。",
+   "cost": "原文披露：域名约40美元/站、VPS 14美元/月、Flippa基础拍卖包29美元/站；引擎开发成本未披露，单站首月边际成本约83美元。",
+   "timeCost": "原文未披露每日或每周工时；保守估算引擎初建约2-3周全职，后续单站部署上线约1天，出售挂牌与交易约1-2周/站。",
+   "risks": "AI建站工具普及压低空壳目录站估值；真正护城河是商家供给而非代码，冷启动获客原文未解；单站收入近零，变现依赖买家溢价而非经营现金流；引擎售价未披露。",
+   "firstStep": "用现有AI工作流1天内搭建极简垂类目录原型，手工导入50-100家商家信息并记录真实咨询量，验证供给端能否快速凑齐。",
+   "matchScore": 88,
+   "matchReason": "AI自动化建站与内容站资产高度匹配，关键缺口是商家种子供给与冷启动获客能力。",
+   "categoryId": 6,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Case Distillery",
+    "grade": "C",
+    "url": "https://www.casedistillery.com/issue-069"
+   }
+  },
+  {
+   "id": 259,
+   "boardId": 306,
+   "title": "树的运营笔记：游戏化管理系统模板店",
+   "what": "小红书账号约1,141粉，店铺卖两款游戏化管理模板：备考版14.9元、人生版29.9元，把备考与人生管理做成任务、经验、升级的游戏系统，附视频教程与攻略模板。",
+   "moneyLogic": "备考与自我管理人群为把枯燥计划变成可玩系统付费，单次买断、无订阅；靠新版本与新模板复购。",
+   "incomeEvidence": "店铺页自显销量（两时点不一致）：截图时点备考版762套、人生版948套，榜单另一时点743与945套；定价14.9元与29.9元。原文明确按价乘量的推算不是已核收入、未扣退款、不是利润，故只记自显销量与定价。",
+   "cost": "原文未披露启动成本。估算主要为模板设计、视频教程制作与账号冷启动的时间投入，另有店铺交易费用（估算）。",
+   "timeCost": "原文未披露投入节奏。保守估算上架前集中制作2-3周，上架后每周维护发帖、引流、售后约5-8小时。",
+   "risks": "销量为店铺自显且两时点不一致，真实性未独立核实；模板门槛低易被仿制或转卖；涉及用户学习与生活数据隐私；AI半天搭一套为发帖者说法，未获店铺确认。",
+   "firstStep": "今天先做一个任务、经验、等级最小闭环模板原型，找5个备考或自律人群试用，验证付费意愿。",
+   "matchScore": 85,
+   "matchReason": "拥有DOIN小游戏开发经验与内容站资产，游戏化机制设计与数字产品分发高度契合，可快速复刻。",
+   "categoryId": 3,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Signalry整理稿",
+    "grade": "C",
+    "url": "https://signalry.motionsite.pro/posts/shop-xiaohongshu-ban-he-thong-song-kieu-game-anh-shop-ghi-hon-1700-bo"
+   }
+  },
+  {
+   "id": 260,
+   "boardId": 307,
+   "title": "ChatSEO：接搜索控制台的AI SEO助手",
+   "what": "接入Google Search Console诊断哪些页面优先优化、该写什么内容，并可起草文章发布到WordPress、Shopify、Webflow。",
+   "moneyLogic": "中小站长与电商卖家按月订阅（Starter 39欧元、Pro 59欧元、Ranker 89欧元，税前），为节省人工SEO分析与内容产出成本付费。",
+   "incomeEvidence": "Clownfish引TrustMRR/Stripe核验（2026-11-24记录）：近30天收入51,681美元、活跃付费订阅803个、自2025年11月累计326,870美元、MRR 36,618美元；30天收入高于MRR系年付预付。落地页48小时收300-400封邮箱为创始人自述，另一来源写200-300，口径不一且无预售定金；约80%转化来自自然渠道亦为自述。TrustMRR页面12月15日已显示Startup not found，后续数字无法再核。",
+   "cost": "原文未披露开发成本；估算自行用AI两天搭落地页与后端原型仅需域名、服务器与少量API费约100-500美元（估算）。",
+   "timeCost": "原文未披露持续投入；保守估算MVP期每周20-30小时做产品迭代、SEO内容运营与渠道维护。",
+   "risks": "售前只收邮箱未收款，支付意愿未验证；增长依赖SEO顾问合伙人受众与免费工具矩阵，无受众者难复刻；曾换便宜AI模型致流失率达25%；定价偏低难支撑付费获客；核验页面已失效，后续经营状况未知。",
+   "firstStep": "今天用AI搭一个单页落地页，演示诊断待优化页面的效果，发到站长群或SEO社区收意向邮箱验证需求。",
+   "matchScore": 84,
+   "matchReason": "中文内容站的SEO资产、免费工具矩阵导流打法与AI自动化内容流水线可直接迁移复用。",
+   "categoryId": 6,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Clownfish",
+    "grade": "B",
+    "url": "https://clownfish101.com/en/chart/articles/chatseo-sold-before-code"
+   }
+  },
+  {
+   "id": 261,
+   "boardId": 301,
+   "title": "Dirt Town：单人挖掘建造模拟游戏",
+   "what": "单人开发的露天采矿与建造模拟游戏，2026-12-04进入Steam抢先体验，买断制收费，靠挖掘建造核心循环与长线更新留住玩家。",
+   "moneyLogic": "Steam玩家一次性买断付费（中国区折后约69.6元），为挖掘建造核心玩法与长线内容更新付费。",
+   "incomeEvidence": "Video Game Insights第三方估计：首10天约223,000份、毛买断收入约360万美元，平均游玩约12.5小时；免费试玩版峰值同时在线4,635人来自SteamDB，付费版第二周末峰值27,079人为文章转述。均为估计或转述，非开发者官方披露，未扣平台分成、退款与税。",
+   "cost": "原文未披露开发成本与工时。保守估算单人全周期6-12个月，主要为生活费、美术音频、本地化、测试与营销预留（估算）。",
+   "timeCost": "原文未披露；保守估算全职投入每周40-50小时，持续6-12个月。",
+   "risks": "Steam爆款高度偶然，中位独立游戏收入远低于头部；抢先体验需持续内容更新；第三方销量估计误差大；平台分成、退款与税后到手明显缩水；单人开发单点故障；本地化与社区运营另有成本。",
+   "firstStep": "今天体验Dirt Town试玩版核心循环，并复盘同类挖掘建造游戏的首发销量分布与留存数据。",
+   "matchScore": 82,
+   "matchReason": "DOIN小游戏开发经验可复用核心循环，但Steam买断制分发、长线内容运营与发行推广是全新门槛。",
+   "categoryId": 5,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Medium / Joy Woon",
+    "grade": "C",
+    "url": "https://medium.com/@joywoon/one-developer-3-6-million-in-ten-days-what-makes-this-digging-game-work-d11c73c81b57"
+   }
+  },
+  {
+   "id": 262,
+   "boardId": 305,
+   "title": "老赵有只猫：AI萌宠短视频靠商单变现",
+   "what": "制作AI猫狗拟人化短剧与流水账短视频，建立强人设IP并系列化连载，主攻品牌商单植入变现。",
+   "moneyLogic": "品牌方付费植入商单（护肤、汽车、家电、食品等给人用的产品），商单占收入近八成；辅以平台播放激励与橱窗带货分成。",
+   "incomeEvidence": "媒体采访口径：老赵有只猫首条7秒视频600多万播放、点赞超25万；做账号一个多月税后净赚4万多元，商单占近八成；6万粉时一单报价5,500元，17万粉时一单约15,000元。同文对照：阿豆未接商单、10月即梦播放激励56,600元；中腰部博主一条算力400-500元、商单报价7,000-10,000元，扣平台费、投流、返点与税后到手砍近一半。",
+   "cost": "启动成本未披露。原文区间：单条算力成本300-1,000元、制作3-5天；另需AI工具订阅与可能的投流费用（估算）。",
+   "timeCost": "原文未披露每天或每周投入。保守估算单条制作3-5天，维持系列化连载每周至少2-3条，折合每周约15-25小时。",
+   "risks": "单条算力300-1,000元且制作3-5天；第三方返点从约20%涨到35%甚至更高，压缩到手收入；同质化抄袭与审美疲劳；平台播放激励是阶段性补贴不可持续；AIGC需如实标注；强依赖单一IP人设。",
+   "firstStep": "今天生成3组拟人化猫咪日常一致性角色图，跑通固定种子到图生视频到剪辑字幕到发布的最小闭环，验算单条算力成本与耗时。",
+   "matchScore": 80,
+   "matchReason": "AI短视频制作流程与选题资产可复用，但需持续剧情编写与角色IP深度运营，超出纯工具自动化范畴。",
+   "categoryId": 10,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "腾讯新闻转新京报贝壳财经",
+    "grade": "B",
+    "url": "https://news.qq.com/rain/a/20261208A05XCO00"
+   }
+  },
+  {
+   "id": 263,
+   "boardId": 300,
+   "title": "Unser Weihnachtsfilm：个性化AI圣诞电影礼物",
+   "what": "德国站点，用户上传家庭照片和故事，AI生成1.5-3分钟个性化动画圣诞电影作为礼物，免费预览后付费，24小时交付。",
+   "moneyLogic": "消费者一次性付费39.90-59.90欧元购买定制AI圣诞电影，可加购歌曲和绘本PDF，无订阅制。",
+   "incomeEvidence": "主办方榜单（审计中）称30天收入560,454美元、7,904名参赛者中第1，约64%收入集中在最后5天；创始人自报扣退款、手续费、广告后利润率55%未经核验；站点自称交付7,100多部；其TrustMRR页不公开。",
+   "cost": "创始人自称软件成本极低，真正成本是Meta广告；总广告费与单片AI成本未披露。估算启动需AI视频流水线开发与多国广告测试预算（估算）。",
+   "timeCost": "原文未披露运营投入；保守估算上线前集中开发2-3周，运营期每天4-6小时投素材、调广告、处理订单与客服。",
+   "risks": "强季节性无复购；收入不等于利润且广告成本未披露；仿品已出现；家庭照片隐私与肖像合规风险；圣诞窗口已过，需迁移至其他节日礼物场景。",
+   "firstStep": "今天搭建最小AI视频生成流水线，跑通从照片到1分钟成片的自动化，验证技术可行性与单片成本。",
+   "matchScore": 78,
+   "matchReason": "AI内容流水线高度可复用，核心缺口在海外广告投放与节日窗口运营经验。",
+   "categoryId": 3,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "B",
+    "url": "https://theaireceipts.com/blog/how-much-does-unser-weihnachtsfilm-make/"
+   }
+  },
+  {
+   "id": 264,
+   "boardId": 302,
+   "title": "马术垂类内容站挂牌：目录位加直客广告",
+   "what": "1997年建站的WordPress马术社区，靠商家目录付费推广、直客广告与展示广告变现，资产含邮件列表、YouTube频道、美加英商标与SOP。",
+   "moneyLogic": "马术商家付费买目录推广位，广告主买直客与展示广告位；直接广告约占收入55%，其余为程序化展示广告等。",
+   "incomeEvidence": "挂牌页显示收入41,007美元、净利27,250美元、利润率66%、倍数2.4倍，平台标Verified但公开页未展示损益明细，且统计周期未明示，不能写成月利润，买入前须解锁核对。挂牌价不等于成交价。",
+   "cost": "挂牌价65,397美元，含域名、邮件列表、YouTube、商标、SOP与承包商交接；后续运营成本未披露，买入前须核财务明细。",
+   "timeCost": "卖家自述约5小时/周；保守估算接手初期需15-20小时/周（含英文内容运营、广告销售、技术维护）。",
+   "risks": "Mediavine需月50,000 sessions门槛；Stripe订阅迁移流失风险；YouTube与Google算法波动；马术垂类极窄受众上限低；英文直客广告销售有语言与人脉门槛；利润统计周期不透明。",
+   "firstStep": "解锁该挂牌完整财务报表，核实收入与利润统计周期及广告与订阅后台数据。",
+   "matchScore": 76,
+   "matchReason": "内容站加目录加直客广告结构与现有中文资讯站同构，但英文垂类运营与买入资金是硬门槛。",
+   "categoryId": 8,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers",
+    "grade": "B",
+    "url": "https://empireflippers.com/listing/99203/"
+   }
+  },
+  {
+   "id": 265,
+   "boardId": 292,
+   "title": "AI搜索可见度监测订阅工具Rank Prompt",
+   "what": "监测品牌在9大AI搜索引擎中的提及与引用情况，提供内容优化与外联修复建议，支持API与MCP接入。",
+   "moneyLogic": "B2B订阅制：品牌方、代理商按月/年付费（49-299美元/月）获取AEO可见度报告与修复指引，以提升AI搜索曝光并保护品牌资产。",
+   "incomeEvidence": "TrustMRR/Stripe核验（2026-12-07）：MRR 55,800美元、活跃订阅220个、近30天收入60,400美元、2025年5月以来累计收入405,000美元、2026年11月现金51,700美元。注：收入非利润，成本未披露；MRR与近30天现金为不同口径。",
+   "cost": "原文未披露启动与运营成本。估算主要为多引擎查询与反爬维护、仪表盘开发、计费与客服的人力投入，模型/API调用为持续成本。",
+   "timeCost": "原文未披露创始人工时。保守估算：MVP上线前每周40-60小时（全栈+爬虫维护），上线后每周20-30小时（引擎适配迭代、客户成功、内容营销）。",
+   "risks": "AI引擎接口变更与反爬升级导致数据抓取失效；AEO赛道竞争加剧；B2B预算周期性收缩；MRR与现金口径差异掩盖真实盈利能力；多引擎维护工程复杂度高。",
+   "firstStep": "本周内搭建一个最小化爬虫原型，针对单一AI引擎（如Perplexity）抓取品牌提及数据，验证反爬难度与数据结构。",
+   "matchScore": 72,
+   "matchReason": "可复用中文内容站与AI搜索优化经验，但缺乏B2B销售渠道与多引擎监测工程能力。",
+   "categoryId": 36,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-rank-prompt-make/"
+   }
+  },
+  {
+   "id": 266,
+   "boardId": 298,
+   "title": "Stateshift：非程序员用AI重构的焦虑练习应用",
+   "what": "15天焦虑练习应用，提供呼吸引导、NSDR、睡眠音频等内容；创始人自称从未写过代码，用Claude Code与Codex重构，AI是建造方式而非产品本身。",
+   "moneyLogic": "用户按年付49.99-69.99美元或季付24.99-34.99美元订阅，为焦虑与睡眠练习内容付费，属预付订阅。",
+   "incomeEvidence": "RevenueCat经TrustMRR核验（2026-12-15同步）：MRR 8,600美元、活跃订阅1,200个、近30天15,800美元、累计135,000美元；2026年7月1,300美元、8月10,400美元、9至11月13,900至15,800美元。只卖年付与季付，现金约为MRR的1.85倍；收入为商店抽成前、退款后，非利润。",
+   "cost": "自述主要成本为Claude Code订阅200美元/月；第三方称付TikTok创作者约1,000美元/月但原文未能确认；启动成本未披露。",
+   "timeCost": "原文未披露创始人投入时间；保守估算内容制作与运营每周15-20小时、技术维护每周5-10小时。",
+   "risks": "单一TikTok创作者获客单点故障；预付年费季费不可等同经常性收入；健康功效宣称面临合规与平台审核风险；创始人自带付费课程受众，非冷启动可复制；创作者费用未确认。",
+   "firstStep": "今天用AI编程工具搭建极简焦虑练习音频播放器原型（含呼吸引导、计时器、本地音频），内测体验开发全链路。",
+   "matchScore": 70,
+   "matchReason": "AI编程与内容受众可复用，但健康应用合规与单达人获客模式难度较高。",
+   "categoryId": 4,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-stateshift-make/"
+   }
+  },
+  {
+   "id": 267,
+   "boardId": 296,
+   "title": "DataFast：把流量来源接到收款的分析工具",
+   "what": "面向创始人的收入归因网站分析工具，把流量来源与Stripe、Lemon Squeezy、Polar、Shopify真实收入连接，提供API与MCP服务器。",
+   "moneyLogic": "创始人、独立开发者与SaaS团队按月付费（9美元/月起），为解决哪个渠道真正带来付费用户的归因盲区付费。",
+   "incomeEvidence": "TrustMRR的Stripe核验页2026-12-03同步（创始人Marc Lou关联方，非完全独立第三方）：MRR 26,520美元、活跃订阅1,224个、近12个月收入282,597美元、累计收入355,007美元。均为收入口径，非利润。",
+   "cost": "原文未披露启动成本。估算自建同类MVP需多支付网关对接、事件追踪、归因模型、仪表盘与API，约1.5-3万美元（估算）。",
+   "timeCost": "原文未披露运营投入。保守估算：MVP期每周30-40小时开发与获客，上线后维护与客户成功约20-30小时/周。",
+   "risks": "高度依赖创始人个人受众分发，难以复制；网站分析赛道巨头挤压；2026年9月峰值后收入回落；核验数据来自关联方非独立审计；成本与流失率未披露。",
+   "firstStep": "在自有站点接入一款分析工具，先跑通内容页到UTM到注册或付费的最小闭环，验证归因需求真实性。",
+   "matchScore": 68,
+   "matchReason": "可复用站点运营与数据分析需求，但创始人个人受众分发模式难以复制。",
+   "categoryId": 4,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "StartupMeridian",
+    "grade": "B",
+    "url": "https://startupmeridian.com/startups/datafast"
+   }
+  },
+  {
+   "id": 268,
+   "boardId": 297,
+   "title": "WaLead AI：西班牙本地化B2B线索工具",
+   "what": "面向西班牙B2B销售团队，整合本地企业与联系人数据库、邮箱手机号补全、AI agents、LinkedIn自动化、多渠道触达，提供Chrome插件与API。",
+   "moneyLogic": "西班牙B2B销售团队按月付费（165欧元起），随LinkedIn发送账号数与数据额度升级；为合规线索、自动化外联与转化提升付费。",
+   "incomeEvidence": "Stripe经TrustMRR核验（2026-12-17读取）：MRR 28,800美元、240个活跃订阅、近30天收入56,600美元、2026年11月74,100美元、近12个月509,000美元、2023年12月以来累计602,000美元。现金约为MRR两倍，原文推测与预付和数据额度包有关，非公司声明；成本利润未披露。",
+   "cost": "原文未披露启动成本。估算主要为本地企业数据采购与更新、AI agents与自动化开发、数据合规与服务器接口费用（估算）。",
+   "timeCost": "原文未披露投入时间。保守估算：小团队每周40-60小时做产品、数据维护、销售与客户成功。",
+   "risks": "LinkedIn平台限流与封号风险；B2B数据质量与数据合规风险；预付和额度包导致现金波动；本地企业数据壁垒难复制。",
+   "firstStep": "调研一个目标市场的B2B数据源合法采购渠道，并小规模测试一条LinkedIn自动化外联流程是否触发风控。",
+   "matchScore": 60,
+   "matchReason": "营销自动化流水线可复用，但缺本地企业数据库、LinkedIn账号运营与欧盟数据合规经验。",
+   "categoryId": 24,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-walead-ai-make/"
+   }
+  },
+  {
+   "id": 269,
+   "boardId": 293,
+   "title": "Verbi：AI口语陪练订阅应用",
+   "what": "Verbi是面向语言学习者的AI口语陪练应用，主打真实对话练习而非闪卡记忆，采用React Native加Node.js构建，2026年4月在加拿大创立，团队2-5人自筹运营。",
+   "moneyLogic": "语言学习者订阅付费（具体定价原文未披露），为随时可练、低压力的AI口语对话体验付费，替代真人外教或单向课程。",
+   "incomeEvidence": "RevenueCat经TrustMRR核验（2026-12-17同步）：MRR 27,800美元、活跃订阅5,500个、近30天13,000美元、累计287,000美元。MRR显著高于近30天现金，可能与年付时点有关，MRR不是已收现金；成本、利润与留存未披露。",
+   "cost": "原文未披露启动成本。估算：开发上线首版约5-15万元（含双端开发、后端、AI模型API调用、应用商店上架与基础合规），不含市场推广（估算）。",
+   "timeCost": "原文未披露工时。保守估算：全职1人约需3-6个月上线MVP，随后每周投入20-30小时维护迭代、内容运营、用户支持与获客优化。",
+   "risks": "Duolingo等巨头已切入AI口语赛道，分发与品牌护城河极强；语言学习类目付费获客成本走高；MRR与现金落差大，年付流失或退款会压现金流；留存率未披露；依赖第三方AI模型API。",
+   "firstStep": "今天下载Verbi或同类竞品体验完整注册、付费、练习流程，记录10个关键交互节点与转化话术，输出竞品拆解笔记。",
+   "matchScore": 58,
+   "matchReason": "熟悉AI内容生产与自动化流水线，但移动应用获客、语言教学产品设计、海外订阅运营均为新技能。",
+   "categoryId": 2,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/verbi/"
+   }
+  },
+  {
+   "id": 270,
+   "boardId": 294,
+   "title": "LLM Gateway：开源大模型API网关托管收费",
+   "what": "LLM Gateway是可自托管的开源LLM API网关，对标OpenRouter/LiteLLM/Portkey，提供统一接口调用各大模型供应商。",
+   "moneyLogic": "开发者与企业为托管额度、订阅和企业授权付费；免费档平台费为额度使用量的5%。卖的是统一接入多家模型供应商的便利与企业级网关能力。",
+   "incomeEvidence": "2026-09-07 TrustMRR/Stripe核验：MRR 78,764美元、2026年8月收入249,922美元、累计核验收入1,000,116美元、1,386个订阅。口径：含模型供应商转付成本的毛收款非利润；Stripe密钥过期后核验停在2026-09-07，创始人自报累计122万美元未经第三方核验。",
+   "cost": "原文未披露启动成本。估算：服务器托管50-200美元/月、域名与SSL约20美元/年，开发维护人力为主（估算）。",
+   "timeCost": "原文未披露。保守估算：初期每周20-30小时（开发、运维、对接供应商），稳定后每周10-15小时。",
+   "risks": "网关毛利薄，毛收款含模型供应商转付成本；供应商价格与政策变化；企业合规与数据隐私要求高；核验数据停在2026-09-07已过期；开源同类竞争激烈。",
+   "firstStep": "部署LLM Gateway开源版到本地或测试服务器，跑通统一API调用流程，评估接入多家供应商的技术难度。",
+   "matchScore": 55,
+   "matchReason": "熟悉模型调用与自动化流水线，但企业级网关架构、供应商议价与合规运营是核心缺口。",
+   "categoryId": 25,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "LaunchVault",
+    "grade": "A",
+    "url": "https://www.launchvault.ca/blog/llm-gateway/"
+   }
+  },
+  {
+   "id": 271,
+   "boardId": 295,
+   "title": "Brawler：AI拳击教练订阅应用",
+   "what": "AI拳击教练应用，通过视频分析用户拳击动作技术并提供个性化训练指导。",
+   "moneyLogic": "健身与拳击爱好者按月付费9.99美元或年付59.99美元（折扣年付29.99美元）订阅，为专业级动作纠正和训练计划付费。",
+   "incomeEvidence": "RevenueCat经TrustMRR核验（2026-12-12读取，苹果抽成前毛额）：MRR约32,900美元、6,500个活跃订阅、近30天收入58,800美元、2026年11月收入62,500美元、2026年5月以来累计约262,000美元。创始人自报三应用工作室ARR破100万美元、2026-11-03至12-03广告支出67,398美元对收入155,500美元，均为自报且不能只归因于Brawler。",
+   "cost": "原文未披露启动成本。估算主要为应用开发、姿态分析接入、内容制作与广告测试预算，广告投放可能是最大持续成本（估算）。",
+   "timeCost": "原文未披露创始人时间投入。保守估算：初期全职开发3-6个月，上线后每周约20-30小时维护模型迭代、内容更新、广告优化和客服。",
+   "risks": "Meta与TikTok广告成本波动大、达人营销依赖度高、年付现金与MRR口径落差大、用户留存率未披露、单一应用收入占比不明、AI模型护城河较浅。",
+   "firstStep": "搭建最简MVP：调用现成姿态估计模型做拳击动作关键点检测并输出纠正建议，先跑通核心交互再考虑投放。",
+   "matchScore": 52,
+   "matchReason": "能复用AI视频与内容生产能力，但健身应用付费投放、达人获客和留存运营完全陌生。",
+   "categoryId": 9,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-brawler-make/"
+   }
+  },
+  {
+   "id": 272,
+   "boardId": 299,
+   "title": "Capgo：开源核心加付费托管的热更新服务",
+   "what": "为Capacitor混合应用提供绕过应用商店审核的热更新OTA与云构建服务，核心插件开源免费可自建，托管版按月活用户收费。",
+   "moneyLogic": "应用开发者为即时热更新、免等商店审核付费；托管版按月活分级订阅，Solo年付折合12美元/月起，企业版更高。",
+   "incomeEvidence": "TrustMRR经Stripe核验（2026-12-17读取）：MRR 35,031美元、累计642,900美元、2026年10月现金40,638美元、11月38,580美元；2025年12月仅14,401美元。MRR与当月现金为不同口径，分开看；收入非利润。",
+   "cost": "原文未披露启动成本；创始人自述2025年8月成本约5,560美元、服务器仅60美元、1名兼职员工。自建开源版需服务器与持续维护人力（估算）。",
+   "timeCost": "原文未披露创始人投入工时。保守估算：初期每周20-30小时做核心功能、插件维护、客户支持与内容营销，后期每周10-15小时维护。",
+   "risks": "强依赖Capacitor与Ionic生态政策，Ionic停售Appflow后指定官方迁移伙伴并非Capgo；开源免费版分流付费；竞品关停的一次性迁移窗口不可复制；企业合规成本上升；小团队关键人风险。",
+   "firstStep": "今天在本地跑通Capgo开源版Demo，体验OTA热更新全流程，评估技术门槛与文档完善度。",
+   "matchScore": 48,
+   "matchReason": "独立开发与内容运营经验可迁移，但Capacitor生态、企业合规、开发者技术支持均为陌生领域。",
+   "categoryId": 25,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "LaunchVault",
+    "grade": "A",
+    "url": "https://www.launchvault.ca/blog/capgo/"
    }
   }
  ],
@@ -6552,6 +6911,42 @@
    "source": {
     "name": "川观新闻/人力资源报",
     "url": "https://cbgc.scol.com.cn/news/8218144"
+   }
+  },
+  {
+   "id": 53,
+   "boardId": 70,
+   "title": "AI代运营网店先收4.5万美元管理费，FTC称多数人血本无归",
+   "reason": "Warning Shots汇总FTC案件：Click Profit以AI被动收入为卖点，收取至少45,000美元管理费加库存费，宣称与大品牌有关；FTC称多数消费者损失全部付款，约95%客户的Amazon店铺被封或停用。先交大额管理费加暴富宣传是红线，代运营应按效果或小额服务费结算并核验真实店铺数据。",
+   "categoryId": 18,
+   "issueDate": "2026-12-18",
+   "source": {
+    "name": "Warning Shots（汇总FTC案件）",
+    "url": "https://warningshots.ai/checks/ai-business-opportunity-scam/"
+   }
+  },
+  {
+   "id": 54,
+   "boardId": 69,
+   "title": "素人代发种草：低粉账号复制粘贴刷好评的灰产",
+   "reason": "新浪财经转运营社报道：代发商招募低粉素人用自己账号复制粘贴种草帖，小红书3-5元/条、抖音5-10元/条，背后是机器养号、AI批量改写模板、多账号协同评论的虚假营销；小红书2026-11-06已公告严打虚假低差营销与组织化营销并追溯品牌方。不要当UGC接单收，合规种草应走官方商单、真实体验、如实标注广告。",
+   "categoryId": 34,
+   "issueDate": "2026-12-18",
+   "source": {
+    "name": "新浪财经转运营社",
+    "url": "https://finance.sina.cn/2026-11-26/detail-inizzmzi9037235.d.html"
+   }
+  },
+  {
+   "id": 55,
+   "boardId": 68,
+   "title": "低门槛高收益理财培训，退款还要先交安全保证金",
+   "reason": "国际在线重庆频道报道：受害人被低门槛高收益理财培训广告吸引交9000多元培训费，申请退款时客服要求先交安全保证金，又诱导其取4.6万元现金线下交付，警方介入后才止付冻结。培训费加退款保证金加线下现金交付是典型诈骗升级链，任何退款要先交钱的直接报警。",
+   "categoryId": 15,
+   "issueDate": "2026-12-18",
+   "source": {
+    "name": "中央广电总台国际在线重庆频道",
+    "url": "https://cq.cri.cn/n/20261127/9297cce5-2bd3-4ec4-8178-6358e48fda45.html"
    }
   }
  ]

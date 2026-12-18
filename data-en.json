@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-12-16T10:40:00+08:00",
+ "exportedAt": "2026-12-18T10:40:00+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -291,6 +291,13 @@
    "id": 19,
    "date": "2026-12-16",
    "projectCount": 14,
+   "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 20,
+   "date": "2026-12-18",
+   "projectCount": 16,
    "warningCount": 3,
    "status": "done"
   }
@@ -5635,7 +5642,7 @@
    "matchReason": "Can reuse AI automation pipeline and content acquisition experience, enter familiar seller niche with a narrow tool.",
    "categoryId": 2,
    "issueDate": "2026-12-16",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "OPC Report / TrustMRR",
     "grade": "A",
@@ -5926,6 +5933,358 @@
     "name": "Indie Hackers",
     "grade": "C",
     "url": "https://www.indiehackers.com/post/tech/starting-from-scratch-and-hitting-9-5k-mrr-in-two-months-j5pMaED5FEbKw8qmeyj9"
+   }
+  },
+  {
+   "id": 257,
+   "boardId": 304,
+   "title": "AI Technical Micro-Gigs: Only Take Verifiable Work",
+   "what": "Use AI tools to take on verifiable technical micro-gigs like Excel multi-sheet merging, Word batch replacement, batch renaming, and PPT beautification; later stopped non-standardized services like resume copywriting.",
+   "moneyLogic": "SMBs and individuals pay per job because they lack technical skills or find it hassle; technical micro-gigs priced at ¥200-500 including 2 revisions; e-commerce clients pay ¥300/month recurring for product table organization.",
+   "incomeEvidence": "Author self-reported: 23 orders from mid-Sept to end-Nov brought in ¥2,640, total 61 hours invested, overall hourly rate ¥43; technical micro-gigs 6 orders ¥960, 12 hours, hourly ¥80; resume copywriting 9 orders ¥720, hourly ¥27; PPT 8 orders ¥960, 23 hours invested. All self-reported, not third-party verified.",
+   "cost": "Original did not disclose. Estimated near-zero cost: only computer, AI tool subscription ~¥0-200/month, and posting time (estimated).",
+   "timeCost": "Self-reported 61 cumulative hours for 23 orders from mid-Sept to end-Nov, approx 7.5 hours/week; conservative estimate for launch phase 10-15 hours/week including sourcing, communication, delivery.",
+   "risks": "AI artifacts detected leading to refunds; scope creep beyond quoted price; Xianyu banned words causing listing removal; AI proliferation driving down unit prices; reliance on Xianyu and Xiaohongshu traffic instability.",
+   "firstStep": "Post three standardized services on Xianyu: Excel multi-sheet merging, Word batch replacement, batch renaming; specify 2 revisions included, 50% deposit, watermarked preview.",
+   "matchScore": 90,
+   "matchReason": "Directly reuse AI automation pipeline capabilities, can standardize technical micro-gigs into productized checklists with near-zero marginal cost.",
+   "categoryId": 1,
+   "issueDate": "2026-12-18",
+   "featured": true,
+   "source": {
+    "name": "Bookpackage Personal Blog",
+    "grade": "C",
+    "url": "https://chris-z-su.github.io/2026/12/13/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E6%88%91%E9%9D%A0AI%E6%8E%A5%E5%8D%95%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%B5%9A%E4%BA%862640%E5%9D%97/"
+   }
+  },
+  {
+   "id": 258,
+   "boardId": 303,
+   "title": "Batch Building Vertical Directory Sites for Sale: Five-Site Deal Case Study",
+   "what": "Use a reusable code engine to quickly build vertical local service directories or job boards, ~1 day to launch a site, sell website assets individually on Flippa, later shifted to selling the engine itself.",
+   "moneyLogic": "Buyers are entrepreneurs or intermediaries wanting to enter niche verticals, paying for ready-made sites already live with basic listings, saving cold-start development and initial content-filling costs; seller later sold the engine.",
+   "incomeEvidence": "Second-hand case breakdown claims 5 sites cumulative $7,405 (AppLauncher.io 2,500, MobileDetailing.io 2,300, WildlifeControl.io 1,000, HVAC USA 1,000, WindowCleaners.io 605); most sites zero revenue, MobileDetailing.io at sale ~$50/mo with hundreds of merchants indexed. Seller claims posted Flippa payout screenshots, not independently audited.",
+   "cost": "Original discloses: domain ~$40/site, VPS $14/mo, Flippa basic auction pack $29/site; engine dev cost undisclosed, per-site first-month marginal cost ~$83.",
+   "timeCost": "Original does not disclose daily or weekly hours; conservative estimate engine initial build ~2-3 weeks full-time, subsequent per-site deployment ~1 day, listing and sale ~1-2 weeks/site.",
+   "risks": "Proliferation of AI site builders depresses hollow directory site valuations; true moat is merchant supply not code, cold-start acquisition unsolved in original; per-site revenue near zero, monetization relies on buyer premium not operating cash flow; engine sale price undisclosed.",
+   "firstStep": "Use existing AI workflow to build minimal vertical directory prototype in 1 day, manually import 50-100 merchant records and log real inquiry volume, verify if supply side can be assembled quickly.",
+   "matchScore": 88,
+   "matchReason": "AI automated site building and content site assets highly aligned; key gap is merchant seed supply and cold-start acquisition capability.",
+   "categoryId": 6,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Case Distillery",
+    "grade": "C",
+    "url": "https://www.casedistillery.com/issue-069"
+   }
+  },
+  {
+   "id": 259,
+   "boardId": 306,
+   "title": "Shu's Operations Notes: Gamified Management System Template Store",
+   "what": "Xiaohongshu account with ~1,141 followers, store sells two gamified management templates: Exam Prep version ¥14.9, Life version ¥29.9, turning exam prep and life management into task, experience, and level-up game systems, with video tutorials and strategy templates.",
+   "moneyLogic": "Exam prep and self-management audiences pay to turn dull plans into playable systems, one-time purchase, no subscription; relies on new versions and new templates for repeat purchases.",
+   "incomeEvidence": "Store page self-reported sales (inconsistent across two timestamps): at screenshot timestamp Exam Prep 762 sets, Life 948 sets, leaderboard at another timestamp 743 and 945 sets; priced at ¥14.9 and ¥29.9. Original text explicitly states price×volume estimate is not verified revenue, excludes refunds, not profit, so only self-reported sales and prices are recorded.",
+   "cost": "Original text did not disclose startup costs. Estimated mainly template design, video tutorial production, and account cold-start time investment, plus store transaction fees (estimated).",
+   "timeCost": "Original text did not disclose investment rhythm. Conservative estimate: 2-3 weeks concentrated production before launch, post-launch weekly maintenance posting, traffic driving, and after-sales ~5-8 hours.",
+   "risks": "Sales are store self-reported and inconsistent across two timestamps, authenticity not independently verified; low template barrier, easily copied or resold; involves user study and life data privacy; 'AI builds a set in half a day' is poster's claim, not store-confirmed.",
+   "firstStep": "Today first build a minimum loop template prototype with tasks, experience, and levels, find 5 exam prep or self-discipline users to test, verify willingness to pay.",
+   "matchScore": 85,
+   "matchReason": "Has DOIN mini-game development experience and content site assets, gamified mechanism design and digital product distribution highly compatible, can replicate quickly.",
+   "categoryId": 3,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Signalry compiled draft",
+    "grade": "C",
+    "url": "https://signalry.motionsite.pro/posts/shop-xiaohongshu-ban-he-thong-song-kieu-game-anh-shop-ghi-hon-1700-bo"
+   }
+  },
+  {
+   "id": 260,
+   "boardId": 307,
+   "title": "ChatSEO: AI SEO Assistant Connected to Search Console",
+   "what": "Connects to Google Search Console to diagnose which pages to prioritize for optimization and what content to write, and can draft articles for publishing to WordPress, Shopify, Webflow.",
+   "moneyLogic": "SMB webmasters and e-commerce sellers subscribe monthly (Starter €39, Pro €59, Ranker €89, pre-tax), paying to save on manual SEO analysis and content production costs.",
+   "incomeEvidence": "Clownfish cites TrustMRR/Stripe verification (recorded 2026-11-24): last 30 days revenue $51,681, 803 active paid subscriptions, cumulative $326,870 since Nov 2025, MRR $36,618; 30-day revenue exceeds MRR due to annual prepaid plans. Founder claims landing page collected 300-400 emails in 48 hours, another source says 200-300, inconsistent methodology and no pre-sale deposits; ~80% conversions from organic channels also per founder. TrustMRR page showed 'Startup not found' as of Dec 15, subsequent figures unverifiable.",
+   "cost": "Original did not disclose development cost; estimated DIY with AI in two days for landing page and backend prototype requires only domain, server, and minimal API fees ~$100-500 (estimate).",
+   "timeCost": "Original did not disclose ongoing investment; conservative estimate MVP phase 20-30 hours/week for product iteration, SEO content operations, and channel maintenance.",
+   "risks": "Pre-sale only collects emails without payment, willingness to pay unvalidated; growth depends on SEO consultant partner's audience and free tool matrix, hard to replicate without audience; once switched to cheaper AI model causing 25% churn; pricing too low to support paid acquisition; verification page now defunct, subsequent business status unknown.",
+   "firstStep": "Today build a single-page landing page with AI, demonstrate the effect of diagnosing pages pending optimization, post to webmaster groups or SEO communities to collect intent emails and validate demand.",
+   "matchScore": 84,
+   "matchReason": "Chinese content site's SEO assets, free tool matrix traffic strategy, and AI-automated content pipeline can be directly migrated and reused.",
+   "categoryId": 6,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Clownfish",
+    "grade": "B",
+    "url": "https://clownfish101.com/en/chart/articles/chatseo-sold-before-code"
+   }
+  },
+  {
+   "id": 261,
+   "boardId": 301,
+   "title": "Dirt Town: Solo-Developed Excavation & Building Simulation Game",
+   "what": "Solo-developed open-pit mining and building simulation game, entered Steam Early Access on 2026-12-04, one-time purchase model, retains players through excavation-building core loop and long-term updates.",
+   "moneyLogic": "Steam players pay one-time buyout fee (China region approx. ¥69.6 after discount), paying for excavation-building core gameplay and long-term content updates.",
+   "incomeEvidence": "Video Game Insights third-party estimate: ~223,000 copies in first 10 days, gross buyout revenue ~$3.6M, average playtime ~12.5 hours; free demo peak concurrent 4,635 from SteamDB, paid version second weekend peak 27,079 per article citation. All are estimates or citations, not official developer disclosure, platform share, refunds, and taxes not deducted.",
+   "cost": "Original source did not disclose development cost and hours. Conservative estimate: solo full-cycle 6-12 months, mainly living expenses, art/audio, localization, testing, and marketing reserve (estimate).",
+   "timeCost": "Original source did not disclose; conservative estimate full-time 40-50 hours/week for 6-12 months.",
+   "risks": "Steam hits highly contingent, median indie revenue far below top tier; Early Access requires continuous content updates; third-party sales estimates have large error margins; platform share, refunds, and taxes significantly reduce net; solo development single point of failure; localization and community ops incur additional costs.",
+   "firstStep": "Today experience Dirt Town demo core loop, and review launch sales distribution and retention data of similar excavation-building games.",
+   "matchScore": 82,
+   "matchReason": "DOIN mini-game dev experience can reuse core loop, but Steam buyout distribution, long-term content ops, and publishing/marketing are entirely new barriers.",
+   "categoryId": 5,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Medium / Joy Woon",
+    "grade": "C",
+    "url": "https://medium.com/@joywoon/one-developer-3-6-million-in-ten-days-what-makes-this-digging-game-work-d11c73c81b57"
+   }
+  },
+  {
+   "id": 262,
+   "boardId": 305,
+   "title": "Lao Zhao Has a Cat: AI Cute Pet Short Videos Monetized via Brand Deals",
+   "what": "Produce AI-generated anthropomorphic cat and dog short dramas and slice-of-life short videos, build a strong persona IP with serialized episodes, and monetize primarily through brand sponsorship placements.",
+   "moneyLogic": "Brands pay for sponsored placements (skincare, automotive, home appliances, food, etc. — products for human use), accounting for nearly 80% of revenue; supplemented by platform playback incentives and showcase commission revenue share.",
+   "incomeEvidence": "Media interview figures: Lao Zhao Has a Cat's first 7-second video got 6M+ views and 250K+ likes; after a little over one month, post-tax net profit was 40,000+ CNY, with brand deals making up nearly 80%; at 60K followers, one deal quoted at 5,500 CNY, at 170K followers, one deal around 15,000 CNY. Cross-reference from same article: A Dou had no brand deals, Jimeng playback incentive was 56,600 CNY in October; mid-tier creators: compute cost 400-500 CNY per video, brand deal quotes 7,000-10,000 CNY, after platform fees, ad spend, rebates, and taxes, take-home cut nearly in half.",
+   "cost": "Startup cost not disclosed. Original ranges: compute cost per video 300-1,000 CNY, production 3-5 days; plus AI tool subscriptions and possible ad spend (estimated).",
+   "timeCost": "Original does not disclose daily or weekly hours. Conservative estimate: 3-5 days per video, maintaining serialized updates requires at least 2-3 videos per week, equating to roughly 15-25 hours per week.",
+   "risks": "Per-video compute 300-1,000 CNY and 3-5 days production; third-party rebates rising from ~20% to 35% or higher, squeezing take-home income; homogenization, copycats, and aesthetic fatigue; platform playback incentives are temporary subsidies, not sustainable; AIGC must be labeled truthfully; heavy reliance on a single IP persona.",
+   "firstStep": "Today generate 3 sets of consistent anthropomorphic cat daily-life character images, run the minimal loop from fixed seed to image-to-video to editing and subtitles to publishing, verify per-video compute cost and time.",
+   "matchScore": 80,
+   "matchReason": "AI short video production workflow and topic assets are reusable, but requires continuous scriptwriting and deep IP persona operations, beyond pure tool automation.",
+   "categoryId": 10,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Tencent News reprint of Beijing News Shell Finance",
+    "grade": "B",
+    "url": "https://news.qq.com/rain/a/20261208A05XCO00"
+   }
+  },
+  {
+   "id": 263,
+   "boardId": 300,
+   "title": "Unser Weihnachtsfilm: Personalized AI Christmas Movie Gift",
+   "what": "German site where users upload family photos and stories, AI generates 1.5-3 minute personalized animated Christmas movies as gifts, free preview then pay, 24-hour delivery.",
+   "moneyLogic": "Consumers pay one-time €39.90-59.90 for custom AI Christmas movies, can add songs and storybook PDFs, no subscription model.",
+   "incomeEvidence": "Organizer leaderboard (under audit) claims $560,454 revenue in 30 days, #1 among 7,904 participants, ~64% revenue concentrated in last 5 days; founder self-reports 55% profit margin after refunds, fees, ads, unverified; site claims 7,100+ deliveries; TrustMRR page not public.",
+   "cost": "Founder claims software costs minimal, real cost is Meta ads; total ad spend and per-film AI cost undisclosed. Estimated launch requires AI video pipeline development and multi-country ad testing budget (estimate).",
+   "timeCost": "Original did not disclose operational investment; conservative estimate 2-3 weeks concentrated development pre-launch, 4-6 hours daily during operations for creative materials, ad optimization, order processing, and customer service.",
+   "risks": "Strong seasonality, no repeat purchases; revenue ≠ profit and ad costs undisclosed; copycats have emerged; family photo privacy and likeness compliance risks; Christmas window passed, need to pivot to other holiday gift scenarios.",
+   "firstStep": "Build minimal AI video generation pipeline today, run through automation from photos to 1-minute finished film, validate technical feasibility and per-film cost.",
+   "matchScore": 78,
+   "matchReason": "AI content pipeline highly reusable, core gap is overseas ad placement and holiday window operational experience.",
+   "categoryId": 3,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "B",
+    "url": "https://theaireceipts.com/blog/how-much-does-unser-weihnachtsfilm-make/"
+   }
+  },
+  {
+   "id": 264,
+   "boardId": 302,
+   "title": "Equestrian Niche Content Site Listing: Directory Placements + Direct Ad Sales",
+   "what": "WordPress equestrian community founded in 1997, monetized via paid merchant directory promotions, direct ad sales, and display ads. Assets include email list, YouTube channel, trademarks in US/Canada/UK, and SOPs.",
+   "moneyLogic": "Equestrian merchants pay for promoted directory placements; advertisers buy direct and display ad spots; direct ads account for ~55% of revenue, remainder from programmatic display ads.",
+   "incomeEvidence": "Listing shows revenue $41,007, net profit $27,250, margin 66%, multiple 2.4x; platform marked Verified but public page lacks P&L detail and reporting period is unspecified, so cannot be stated as monthly profit; buyer must unlock and verify before purchase. Listing price ≠ sale price.",
+   "cost": "Listing price $65,397, includes domain, email list, YouTube, trademarks, SOPs, and contractor handover; ongoing operating costs undisclosed, buyer must verify financials.",
+   "timeCost": "Seller claims ~5 hrs/week; conservative estimate for new owner 15-20 hrs/week initially (incl. English content ops, ad sales, tech maintenance).",
+   "risks": "Mediavine requires 50,000 monthly sessions threshold; Stripe subscription migration churn risk; YouTube and Google algorithm volatility; extremely narrow equestrian niche caps audience ceiling; English direct ad sales has language and network barriers; profit reporting period opaque.",
+   "firstStep": "Unlock full financial statements for the listing, verify revenue/profit reporting period and ad/subscription backend data.",
+   "matchScore": 76,
+   "matchReason": "Content site + directory + direct ad structure mirrors existing Chinese info sites, but English niche operations and acquisition capital are hard barriers.",
+   "categoryId": 8,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers",
+    "grade": "B",
+    "url": "https://empireflippers.com/listing/99203/"
+   }
+  },
+  {
+   "id": 265,
+   "boardId": 292,
+   "title": "AI Search Visibility Monitoring Subscription Tool Rank Prompt",
+   "what": "Monitors brand mentions and citations across 9 major AI search engines, provides content optimization and outreach repair suggestions, supports API and MCP integration.",
+   "moneyLogic": "B2B subscription model: brands and agencies pay monthly/annually ($49-299/month) for AEO visibility reports and repair guidance to boost AI search exposure and protect brand assets.",
+   "incomeEvidence": "TrustMRR/Stripe verified (2026-12-07): MRR $55,800, 220 active subscriptions, last 30 days revenue $60,400, cumulative revenue since May 2025 $405,000, November 2026 cash $51,700. Note: revenue is not profit, costs undisclosed; MRR and 30-day cash use different methodologies.",
+   "cost": "Original text does not disclose startup and operating costs. Estimated main costs: multi-engine query and anti-scraping maintenance, dashboard development, billing and customer support labor; model/API calls are ongoing costs.",
+   "timeCost": "Original text does not disclose founder hours. Conservative estimate: 40-60 hours/week pre-MVP launch (full-stack + scraper maintenance), 20-30 hours/week post-launch (engine adaptation iteration, customer success, content marketing).",
+   "risks": "AI engine API changes and anti-scraping upgrades cause data scraping failures; AEO track competition intensifies; B2B budget cyclical contraction; MRR vs cash methodology differences obscure true profitability; multi-engine maintenance engineering complexity is high.",
+   "firstStep": "Build a minimal scraper prototype this week targeting a single AI engine (e.g., Perplexity) to capture brand mention data, validate anti-scraping difficulty and data structure.",
+   "matchScore": 72,
+   "matchReason": "Can reuse Chinese content site and AI search optimization experience, but lacks B2B sales channels and multi-engine monitoring engineering capability.",
+   "categoryId": 36,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-rank-prompt-make/"
+   }
+  },
+  {
+   "id": 266,
+   "boardId": 298,
+   "title": "Stateshift: Anxiety Practice App Rebuilt by a Non-Programmer Using AI",
+   "what": "15-day anxiety practice app offering breathing guidance, NSDR, sleep audio, and other content; the founder claims to have never written code and rebuilt it with Claude Code and Codex — AI is the building method, not the product itself.",
+   "moneyLogic": "Users subscribe at $49.99–69.99/year or $24.99–34.99/quarter for anxiety and sleep practice content; a prepaid subscription model.",
+   "incomeEvidence": "RevenueCat verified by TrustMRR (synced 2026-12-15): MRR $8,600, 1,200 active subscriptions, $15,800 last 30 days, $135,000 cumulative; 2026 July $1,300, August $10,400, Sept–Nov $13,900–15,800. Only annual and quarterly plans sold; cash is ~1.85x MRR; revenue is post-refund, pre-store-fee, not profit.",
+   "cost": "Founder states main cost is $200/month for Claude Code subscription; third parties claim ~$1,000/month paid to TikTok creators but original source could not confirm; startup costs undisclosed.",
+   "timeCost": "Founder's time investment undisclosed; conservative estimate: 15–20 hrs/week for content production & operations, 5–10 hrs/week for technical maintenance.",
+   "risks": "Single-point-of-failure acquisition via one TikTok creator; prepaid annual/quarterly fees cannot be treated as recurring revenue; health efficacy claims face compliance and platform review risks; founder brought a paid-course audience, not a replicable cold start; creator costs unconfirmed.",
+   "firstStep": "Today, build a minimal anxiety-practice audio player prototype (breathing guide, timer, local audio) with AI coding tools to experience the full dev loop.",
+   "matchScore": 70,
+   "matchReason": "AI coding and content audience are reusable, but health-app compliance and single-creator acquisition model pose high difficulty.",
+   "categoryId": 4,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-stateshift-make/"
+   }
+  },
+  {
+   "id": 267,
+   "boardId": 296,
+   "title": "DataFast: Analytics Tool Connecting Traffic Sources to Revenue",
+   "what": "Revenue attribution website analytics tool for founders, connecting traffic sources to real revenue from Stripe, Lemon Squeezy, Polar, Shopify, with API and MCP server.",
+   "moneyLogic": "Founders, indie developers, and SaaS teams pay monthly (from $9/mo) to solve the attribution blind spot of which channels actually bring paying users.",
+   "incomeEvidence": "TrustMRR Stripe verification page synced 2026-12-03 (founder Marc Lou affiliated party, not fully independent third party): MRR $26,520, active subscriptions 1,224, last 12 months revenue $282,597, cumulative revenue $355,007. All revenue figures, not profit.",
+   "cost": "Original text does not disclose startup costs. Estimated self-built similar MVP requires multiple payment gateway integrations, event tracking, attribution models, dashboard and API, approx. $15,000-30,000 (estimate).",
+   "timeCost": "Original text does not disclose operational investment. Conservative estimate: MVP phase 30-40 hours/week dev and acquisition, post-launch maintenance and customer success approx. 20-30 hours/week.",
+   "risks": "Highly dependent on founder's personal audience distribution, hard to replicate; website analytics space squeezed by giants; revenue declined after Sep 2026 peak; verification data from affiliated party not independent audit; costs and churn rate undisclosed.",
+   "firstStep": "Integrate an analytics tool on own site, first close the minimal loop from content page to UTM to signup or payment, validate attribution demand authenticity.",
+   "matchScore": 68,
+   "matchReason": "Site ops and data analysis needs reusable, but founder's personal audience distribution model hard to replicate.",
+   "categoryId": 4,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "StartupMeridian",
+    "grade": "B",
+    "url": "https://startupmeridian.com/startups/datafast"
+   }
+  },
+  {
+   "id": 268,
+   "boardId": 297,
+   "title": "WaLead AI: Spain-localized B2B lead generation tool",
+   "what": "Targets Spanish B2B sales teams, integrating local company and contact databases, email/phone enrichment, AI agents, LinkedIn automation, multi-channel outreach; offers Chrome extension and API.",
+   "moneyLogic": "Spanish B2B sales teams pay monthly (from €165), scaling with LinkedIn sending accounts and data quotas; they pay for compliant leads, automated outreach, and conversion uplift.",
+   "incomeEvidence": "Stripe verified via TrustMRR (read 2026-12-17): MRR $28,800, 240 active subscriptions, last 30 days revenue $56,600, Nov 2026 $74,100, last 12 months $509,000, cumulative since Dec 2023 $602,000. Cash approx. 2× MRR; original speculates this relates to prepaid and data quota packs, not a company statement; costs and profits undisclosed.",
+   "cost": "Original does not disclose startup costs. Estimated mainly for local company data procurement and updates, AI agents and automation development, data compliance and server/API fees (estimate).",
+   "timeCost": "Original does not disclose time investment. Conservative estimate: small team 40-60 hours/week on product, data maintenance, sales, and customer success.",
+   "risks": "LinkedIn platform throttling and ban risk; B2B data quality and compliance risk; cash volatility from prepaid and quota packs; local company data moat hard to replicate.",
+   "firstStep": "Research legal procurement channels for B2B data sources in a target market, and small-scale test a LinkedIn automated outreach workflow for risk triggers.",
+   "matchScore": 60,
+   "matchReason": "Marketing automation pipeline reusable, but lacks local company database, LinkedIn account operations, and EU data compliance experience.",
+   "categoryId": 24,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-walead-ai-make/"
+   }
+  },
+  {
+   "id": 269,
+   "boardId": 293,
+   "title": "Verbi: AI Speaking Practice Subscription App",
+   "what": "Verbi is an AI speaking practice app for language learners, focusing on real conversation practice rather than flashcard memorization, built with React Native and Node.js, founded in Canada in April 2026, with a team of 2-5 people self-funded.",
+   "moneyLogic": "Language learners pay via subscription (specific pricing not disclosed in original), paying for an on-demand, low-pressure AI speaking conversation experience, replacing human tutors or one-way courses.",
+   "incomeEvidence": "RevenueCat verified by TrustMRR (synced 2026-12-17): MRR $27,800, 5,500 active subscriptions, $13,000 in last 30 days, cumulative $287,000. MRR significantly higher than last 30 days cash, possibly due to annual billing timing; MRR is not collected cash; costs, profits, and retention not disclosed.",
+   "cost": "Original did not disclose startup costs. Estimated: ~¥5-15万 to develop and launch first version (including dual-platform development, backend, AI model API calls, app store listing and basic compliance), excluding marketing (estimated).",
+   "timeCost": "Original did not disclose man-hours. Conservative estimate: ~3-6 months for 1 full-time person to launch MVP, then 20-30 hours/week for maintenance, iteration, content operations, user support, and acquisition optimization.",
+   "risks": "Giants like Duolingo have entered the AI speaking track, with extremely strong distribution and brand moats; paid acquisition costs rising in language learning category; large gap between MRR and cash, annual churn or refunds could strain cash flow; retention rate not disclosed; reliance on third-party AI model APIs.",
+   "firstStep": "Today, download Verbi or similar competitors to experience the full registration, payment, and practice flow, record 10 key interaction nodes and conversion scripts, output competitor teardown notes.",
+   "matchScore": 58,
+   "matchReason": "Familiar with AI content production and automation pipelines, but mobile app acquisition, language teaching product design, and overseas subscription operations are all new skills.",
+   "categoryId": 2,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/verbi/"
+   }
+  },
+  {
+   "id": 270,
+   "boardId": 294,
+   "title": "LLM Gateway: Monetizing Hosted Open-Source LLM API Gateway",
+   "what": "LLM Gateway is a self-hostable open-source LLM API gateway, benchmarked against OpenRouter/LiteLLM/Portkey, providing a unified interface to call major model providers.",
+   "moneyLogic": "Developers and enterprises pay for hosted quotas, subscriptions, and enterprise licenses; the free tier platform fee is 5% of quota usage. The product sells the convenience of unified access to multiple model providers and enterprise-grade gateway capabilities.",
+   "incomeEvidence": "2026-09-07 TrustMRR/Stripe verified: MRR $78,764, August 2026 revenue $249,922, cumulative verified revenue $1,000,116, 1,386 subscriptions. Scope: gross receipts including model provider pass-through costs, not profit; verification halted at 2026-09-07 due to Stripe key expiry; founder self-reports cumulative $1.22M unverified by third party.",
+   "cost": "Original text does not disclose startup costs. Estimated: server hosting $50-200/month, domain and SSL ~$20/year, development and maintenance labor is main cost (estimated).",
+   "timeCost": "Original text does not disclose. Conservative estimate: initial 20-30 hours/week (development, operations, provider integration), 10-15 hours/week after stabilization.",
+   "risks": "Thin gateway margins, gross receipts include model provider pass-through costs; provider price and policy changes; high enterprise compliance and data privacy requirements; verification data stopped at 2026-09-07 and is expired; intense open-source competition.",
+   "firstStep": "Deploy LLM Gateway open-source version locally or to a test server, run through the unified API call flow, assess technical difficulty of integrating multiple providers.",
+   "matchScore": 55,
+   "matchReason": "Familiar with model calling and automation pipelines, but enterprise-grade gateway architecture, provider negotiation, and compliance operations are core gaps.",
+   "categoryId": 25,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "LaunchVault",
+    "grade": "A",
+    "url": "https://www.launchvault.ca/blog/llm-gateway/"
+   }
+  },
+  {
+   "id": 271,
+   "boardId": 295,
+   "title": "Brawler: AI Boxing Coach Subscription App",
+   "what": "AI boxing coach app that analyzes users' boxing technique via video and provides personalized training guidance.",
+   "moneyLogic": "Fitness and boxing enthusiasts subscribe at $9.99/month or $59.99/year (discounted annual $29.99), paying for pro-level form correction and training plans.",
+   "incomeEvidence": "RevenueCat verified by TrustMRR (read 2026-12-12, gross pre-Apple cut): MRR ~$32,900, 6,500 active subs, last 30 days revenue $58,800, Nov 2026 revenue $62,500, cumulative ~$262,000 since May 2026. Founder self-reports three-app studio ARR >$1M, ad spend $67,398 vs revenue $155,500 from 2026-11-03 to 12-03; all self-reported and not solely attributable to Brawler.",
+   "cost": "Original did not disclose startup cost. Estimated main costs: app development, pose analysis integration, content production, and ad testing budget; ad spend likely the largest ongoing cost (estimate).",
+   "timeCost": "Original did not disclose founder time commitment. Conservative estimate: 3-6 months full-time dev initially, then ~20-30 hours/week post-launch for model iteration, content updates, ad optimization, and support.",
+   "risks": "High volatility in Meta/TikTok ad costs, heavy reliance on influencer marketing, large gap between annual cash and MRR definitions, user retention undisclosed, single-app revenue share unclear, shallow AI model moat.",
+   "firstStep": "Build minimal MVP: call an off-the-shelf pose estimation model to detect boxing keypoints and output corrections; validate core interaction before considering ad spend.",
+   "matchScore": 52,
+   "matchReason": "Can reuse AI video and content production capabilities, but paid acquisition, influencer growth, and retention ops for fitness apps are completely unfamiliar.",
+   "categoryId": 9,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-brawler-make/"
+   }
+  },
+  {
+   "id": 272,
+   "boardId": 299,
+   "title": "Capgo: Open-source core with paid hosting for live update service",
+   "what": "Provides live OTA updates and cloud builds for Capacitor hybrid apps, bypassing app store review. Core plugin is open-source, free, and self-hostable; hosted version charges per monthly active user.",
+   "moneyLogic": "App developers pay for instant hot updates and to avoid store review waits; hosted version uses tiered subscriptions by MAU, Solo annual plan equals $12/mo, enterprise tier higher.",
+   "incomeEvidence": "TrustMRR verified via Stripe (read 2026-12-17): MRR $35,031, cumulative $642,900, Oct 2026 cash $40,638, Nov $38,580; Dec 2025 only $14,401. MRR and monthly cash use different bases, view separately; revenue is not profit.",
+   "cost": "Original did not disclose startup cost; founder stated Aug 2025 costs ~$5,560, servers only $60, 1 part-time employee. Self-hosting open-source version needs server and ongoing maintenance labor (estimate).",
+   "timeCost": "Original did not disclose founder hours. Conservative estimate: early stage 20-30 hrs/week on core features, plugin maintenance, customer support, content marketing; later 10-15 hrs/week maintenance.",
+   "risks": "Heavy reliance on Capacitor and Ionic ecosystem policy; after Ionic shut down Appflow, official migration partner designated was not Capgo; open-source free version cannibalizes paid; one-time migration window from competitor shutdown not replicable; rising enterprise compliance costs; key-person risk in small team.",
+   "firstStep": "Run Capgo open-source demo locally today, experience full OTA hot-update flow, assess technical barrier and documentation maturity.",
+   "matchScore": 48,
+   "matchReason": "Indie dev and content ops experience transferable, but Capacitor ecosystem, enterprise compliance, and developer tech support are unfamiliar domains.",
+   "categoryId": 25,
+   "issueDate": "2026-12-18",
+   "featured": false,
+   "source": {
+    "name": "LaunchVault",
+    "grade": "A",
+    "url": "https://www.launchvault.ca/blog/capgo/"
    }
   }
  ],
@@ -6552,6 +6911,42 @@
    "source": {
     "name": "Chuan Guan News / Human Resources News",
     "url": "https://cbgc.scol.com.cn/news/8218144"
+   }
+  },
+  {
+   "id": 53,
+   "boardId": 70,
+   "title": "AI-managed online store charges $45,000 management fee upfront, FTC says most lose everything",
+   "reason": "Warning Shots summarizes FTC case: Click Profit sold AI passive income, charging at least $45,000 management fee plus inventory fees, claiming ties to big brands; FTC says most consumers lost all payments, about 95% of clients' Amazon stores suspended or deactivated. Large upfront management fees plus get-rich-quick claims are a red flag; managed operations should settle by performance or small service fees and verify real store data.",
+   "categoryId": 18,
+   "issueDate": "2026-12-18",
+   "source": {
+    "name": "Warning Shots (summarizes FTC cases)",
+    "url": "https://warningshots.ai/checks/ai-business-opportunity-scam/"
+   }
+  },
+  {
+   "id": 54,
+   "boardId": 69,
+   "title": "Amateur Proxy Posting for Grass-planting: Gray Industry of Low-follower Accounts Copy-pasting to Fake Good Reviews",
+   "reason": "Sina Finance reprints Yunchangshe report: Proxy posters recruit low-follower amateurs to use their own accounts to copy-paste grass-planting posts, Xiaohongshu ¥3-5/post, Douyin ¥5-10/post; behind this is machine account farming, AI batch rewriting templates, multi-account coordinated commenting for fake marketing; Xiaohongshu announced on 2026-11-06 a crackdown on fake low-quality marketing and organized marketing with brand liability tracing. Don't take UGC orders as gigs; compliant grass-planting should go through official brand orders, genuine experience, and truthful ad labeling.",
+   "categoryId": 34,
+   "issueDate": "2026-12-18",
+   "source": {
+    "name": "Sina Finance reprints Yunchangshe",
+    "url": "https://finance.sina.cn/2026-11-26/detail-inizzmzi9037235.d.html"
+   }
+  },
+  {
+   "id": 55,
+   "boardId": 68,
+   "title": "Low-threshold high-return financial training, refund requires paying security deposit first",
+   "reason": "CRI Online Chongqing Channel reports: victim lured by low-threshold high-return financial training ad, paid 9000+ yuan training fee; when applying for refund, customer service demanded security deposit first, then induced withdrawal of 46,000 yuan cash for offline delivery; police intervention halted payment and froze funds. Training fee plus refund deposit plus offline cash delivery is a typical scam escalation chain; any refund requiring upfront payment should be reported to police directly.",
+   "categoryId": 15,
+   "issueDate": "2026-12-18",
+   "source": {
+    "name": "CRI Online Chongqing Channel",
+    "url": "https://cq.cri.cn/n/20261127/9297cce5-2bd3-4ec4-8178-6358e48fda45.html"
    }
   }
  ]
