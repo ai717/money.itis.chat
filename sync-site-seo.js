@@ -25,6 +25,55 @@ function injectGA(html) {
   return html.replace('<head>', `<head>\n${GA_SNIPPET}`);
 }
 
+// Adsterra 广告（狗爸爸 2026-12-18 定版）：只用 Native + 728/320 横幅配对 + 300x250，
+// 不加 Popunder / Social Bar / Smartlink / 468x60 / 160x300 / 160x600。
+// 首页：Native 在项目网格/避坑区下方、页脚之前，横幅槽位紧随其后；
+// 728 与 320 共用全局 atOptions，按屏幕宽度二选一注入，避免互相覆盖。
+// 详情页（中文项目/避坑）：300x250 在正文读完之后、页脚之前。
+// 每块带「广告 / Sponsored」标识，style.css 预留固定高度防跳动（CLS）。
+function homeAdsHtml(isEn) {
+  const label = isEn ? 'Sponsored' : '广告';
+  return `    <!-- adsterra-home-start -->
+    <div class="ad-slot ad-native">
+      <div class="ad-label">${label}</div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/a20188e820252ccec026dd71bdbbf0be"></script>
+      <div id="container-a20188e820252ccec026dd71bdbbf0be"></div>
+    </div>
+    <div class="ad-slot ad-banner">
+      <div class="ad-label">${label}</div>
+      <script>
+        atOptions = window.innerWidth >= 768
+          ? {'key' : 'bd08a6b42573f1821fb675dee6755134', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {}}
+          : {'key' : '2a8dd969355fe3be332794a4ee2ddba0', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {}};
+        document.write('<script data-cfasync="false" src="https://bauval.org/22/' + atOptions.key + '"><\\/script>');
+      </script>
+    </div>
+    <!-- adsterra-home-end -->
+`;
+}
+
+// 首页广告注入：先剥掉旧广告块再插入页脚之前，幂等、重复生成不叠加
+function injectHomeAds(html, isEn = false) {
+  html = html.replace(/ *<!-- adsterra-home-start -->[\s\S]*?<!-- adsterra-home-end -->\n?/, '');
+  return html.replace('    <footer class="site-footer">', () => homeAdsHtml(isEn) + '    <footer class="site-footer">');
+}
+
+// 详情页 300x250（中文项目/避坑详情页共用；本站无英文详情页）
+const AD_DETAIL_HTML = `      <div class="ad-slot ad-rect">
+        <div class="ad-label">广告</div>
+        <script>
+          atOptions = {
+            'key' : 'e8eadd448606869c6cb8e520ab1cd077',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://bauval.org/22/e8eadd448606869c6cb8e520ab1cd077"></script>
+      </div>
+`;
+
 // 图标体系引用（prefix 为相对路径前缀：'' / '../' / '../../'）
 function iconLinksHtml(prefix) {
   return `<link rel="icon" type="image/svg+xml" href="${prefix}favicon.svg">
@@ -327,7 +376,7 @@ function projectPageHtml(p, catName, totalProjects, dataZh) {
           </div>
         </div>
       </div>
-    </main>
+${AD_DETAIL_HTML}    </main>
     <footer class="site-footer">
       <div class="footer-content">
 ${FOOTER_LINKS_HTML_ZH}
@@ -439,7 +488,7 @@ function warningPageHtml(w, catName, dataZh) {
           </div>
         </div>
       </div>
-    </main>
+${AD_DETAIL_HTML}    </main>
     <footer class="site-footer">
       <div class="footer-content">
 ${FOOTER_LINKS_HTML_ZH}
@@ -683,6 +732,7 @@ ${homeAlternates}    <lastmod>${today}</lastmod>
   indexHtml = replaceElementInner(indexHtml, 'warningsGrid', '\n' + staticWarningCards(dataZh, catMapZh, false) + '\n      ');
   indexHtml = injectGA(indexHtml);
   indexHtml = injectFooterLinks(indexHtml, false);
+  indexHtml = injectHomeAds(indexHtml, false);
   fs.writeFileSync(path.join(rootDir, 'index.html'), indexHtml);
   console.log('✅ index.html 更新完毕');
 
@@ -761,6 +811,7 @@ ${homeAlternates}    <lastmod>${today}</lastmod>
   enIndexHtml = replaceElementInner(enIndexHtml, 'warningsGrid', '\n' + staticWarningCards(dataEn, catMapEn, true) + '\n      ');
   enIndexHtml = injectGA(enIndexHtml);
   enIndexHtml = injectFooterLinks(enIndexHtml, true);
+  enIndexHtml = injectHomeAds(enIndexHtml, true);
   fs.writeFileSync(path.join(rootDir, 'en', 'index.html'), enIndexHtml);
   console.log('✅ en/index.html 更新完毕');
 
