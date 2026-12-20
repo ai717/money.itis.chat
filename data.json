@@ -1,7 +1,7 @@
 {
  "site": "搞钱项目库",
  "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
- "exportedAt": "2026-12-18T10:40:00+08:00",
+ "exportedAt": "2026-12-20T10:40:00+08:00",
  "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
  "categories": [
   {
@@ -299,6 +299,13 @@
    "date": "2026-12-18",
    "projectCount": 16,
    "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 21,
+   "date": "2026-12-20",
+   "projectCount": 14,
+   "warningCount": 2,
    "status": "done"
   }
  ],
@@ -5950,7 +5957,7 @@
    "matchReason": "直接复用AI自动化流水线能力，可将技术小活标准化为产品化清单，边际成本极低。",
    "categoryId": 1,
    "issueDate": "2026-12-18",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "Bookpackage个人博客",
     "grade": "C",
@@ -6285,6 +6292,314 @@
     "name": "LaunchVault",
     "grade": "A",
     "url": "https://www.launchvault.ca/blog/capgo/"
+   }
+  },
+  {
+   "id": 273,
+   "boardId": 308,
+   "title": "Skillry：把设计品味打包成智能体技能库订阅",
+   "what": "中国独立开发者Yihui把给编程智能体的设计规则做成可安装的技能文件库，30+免费技能目录引流，每周更新并在社交平台发布。",
+   "moneyLogic": "开发者为稳定的高质量输出付订阅费：促销9.99美元/月、79美元/年、169美元创始终身，企业版399美元/年。",
+   "incomeEvidence": "TrustMRR经Stripe核验：2026-11-19约6085美元MRR/475订阅，12-7为5899美元；近30天约12000美元含终身购；月收入8月27→9月1608→10月4297→11月约6000美元。",
+   "cost": "低于500美元（追踪方估计、非审计，含建站与工具；原文未披露明细）",
+   "timeCost": "每周数小时维护估计（原文未披露，主要为每周新增技能与发帖）",
+   "risks": "新标准窗口期红利会消退、平台内置同类规则、免费目录转化不稳、终身制透支未来收入、依赖社交平台流量。",
+   "firstStep": "今天从现有技能库挑10个最常用技能，整理成免费目录页并标出拟付费的进阶包。",
+   "matchScore": 88,
+   "matchReason": "直接复用AI自动化流水线与技能包积累，内容站可做免费目录引流。",
+   "categoryId": 3,
+   "issueDate": "2026-12-20",
+   "featured": true,
+   "source": {
+    "name": "OPC Report",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-17-1205/"
+   }
+  },
+  {
+   "id": 274,
+   "boardId": 313,
+   "title": "Idle Pixel Fantasy：免费点击游戏只卖可选装饰包",
+   "what": "德国开发者业余约6周单人做的免费点击游戏，无隐藏内购，只卖明确标注非必需的迷你装饰包，靠平台热门免费榜获量。",
+   "moneyLogic": "玩家自愿买装饰包支持开发者，免费本体换取榜单流量与口碑。",
+   "incomeEvidence": "媒体转述开发者数字：首5天23300玩家、卖出4400个装饰包、毛收入4800美元（未独立核实）。",
+   "cost": "原文未披露；主要为业余开发时间与平台入场费",
+   "timeCost": "开发约6周业余时间；上线后更新维护估计每周数小时",
+   "risks": "榜单流量不可控、可选付费转化天花板低、此前多款付费游戏表现不佳说明成功率有限。",
+   "firstStep": "今天挑一款DOIN存量小游戏，设计3个可选装饰付费点并小流量测试。",
+   "matchScore": 85,
+   "matchReason": "DOIN小游戏门户可直接试免费本体加可选装饰付费，制作成本低。",
+   "categoryId": 5,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "Sean & Von",
+    "grade": "C",
+    "url": "https://seanandvon.com/stories/a-solo-developer-s-free-steam-game-made-4-8k-in-its-first-five-days-from-optiona"
+   }
+  },
+  {
+   "id": 275,
+   "boardId": 317,
+   "title": "Rakazo：开源智能体团队应用卖托管便利",
+   "what": "开源的智能体团队应用，每只机器人专职一件事（收件箱/销售调研/报销/代码），可免费自托管，托管版收费。",
+   "moneyLogic": "团队为免自托管运维付15-199美元/月托管费，代码免费换信任与传播。",
+   "incomeEvidence": "作者自述：2026年10月MRR约120美元、11-25破5000美元MRR、12-11称年化10万美元节奏（非已收款，无公开核验页）。",
+   "cost": "原文未披露；含托管服务器与模型调用成本",
+   "timeCost": "高强度迭代估计（原文未披露，合并请求量大）",
+   "risks": "自述数字不可核验、作者自带大受众难复制、开源可被套壳、托管成本随用量上涨。",
+   "firstStep": "今天把现有自动化流水线拆成一个可演示的专职机器人，录1分钟演示视频。",
+   "matchScore": 78,
+   "matchReason": "AI自动化流水线可直接组装垂类智能体，内容站可做分发与案例传播。",
+   "categoryId": 2,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "AI Paid Me",
+    "grade": "C",
+    "url": "https://aipaidme.com/stories/open-source-ai-agent-app-rakazo-elie-steinbock-100k-arr/"
+   }
+  },
+  {
+   "id": 276,
+   "boardId": 314,
+   "title": "Furnish Master：治愈系家居布置模拟游戏",
+   "what": "单人业余两年做的家居布置沙盒游戏，先发清洁模拟原型听社区反馈，再扩展为布置玩法，抢先体验期持续更新。",
+   "moneyLogic": "玩家买断游戏付费，靠愿望单积累、演示版与治愈题材的视频传播获量。",
+   "incomeEvidence": "开发者自报超10万份、毛收入115万美元，退款率16.9%（多家媒体转述，未独立核实）。",
+   "cost": "媒体转述总预算约29000美元，另有约8000美元广告（两口径是否重叠未明）",
+   "timeCost": "业余开发约两年；上线后更新与客服持续投入",
+   "risks": "两年业余投入机会成本高、退款率不低、单人更新瓶颈、题材跟风竞争。",
+   "firstStep": "今天把一个DOIN在研玩法原型发到社区征集反馈，用评论决定是否扩玩法。",
+   "matchScore": 75,
+   "matchReason": "小游戏经验与内容站传播可复用，原型先行听反馈的打法适合DOIN。",
+   "categoryId": 5,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "Sean & Von",
+    "grade": "B",
+    "url": "https://seanandvon.com/stories/a-solo-developer-s-spare-time-decorating-sim-grossed-1-15-million-on-steam-in-ea"
+   }
+  },
+  {
+   "id": 277,
+   "boardId": 320,
+   "title": "TrustMRR：收入核验榜单把可信数字做成产品",
+   "what": "创始人接入只读支付接口自动同步收入并上榜，平台以公开可信数字与外链激励创始人主动交出核验数据。",
+   "moneyLogic": "创始人与用户为核验展示、榜单曝光与外链付订阅费，数据本身成为流量资产。",
+   "incomeEvidence": "支付核验口径（2026-12-6）：累计443457美元、近30天36419美元、13491美元MRR。",
+   "cost": "原文未披露；产品约一天建成，主要为服务器与域名",
+   "timeCost": "单人维护估计每周数小时（原文未披露）",
+   "risks": "作者自带数十万粉丝难复制、支付接口政策变化、榜单数据被刷、信任一旦破产即归零。",
+   "firstStep": "今天设计一个垂类公开榜单的最小版：先定3个可核验指标与数据来源。",
+   "matchScore": 72,
+   "matchReason": "内容站可做垂类核验榜单引流，自动化同步正是现有流水线强项。",
+   "categoryId": 36,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "SiliconByway",
+    "grade": "A",
+    "url": "https://siliconbyway.com/marc-lou-micro-saas-empire-solo-founder/"
+   }
+  },
+  {
+   "id": 278,
+   "boardId": 312,
+   "title": "InayaFlow：免登录短视频账号分析与选题工具",
+   "what": "非开发者用AI编程智能体做的账号分析工具，输入公开用户名约30秒给出表现诊断、选题、脚本与最佳发布时间，9个免费工具引流。",
+   "moneyLogic": "创作者先用免费工具，再为完整账号分析付订阅；先做阿拉伯语市场再扩英文。",
+   "incomeEvidence": "创始人自述现有18个付费账号；页面口径平均约2400美元/年（自述、未核验）。",
+   "cost": "原文未披露；主要为AI工具订阅、服务器与域名（估计）",
+   "timeCost": "维护估计每周数小时（原文未披露）",
+   "risks": "收入规模尚小、平台数据访问政策变化、免费工具SEO竞争、广告单独转化差。",
+   "firstStep": "今天选一个中文创作者高频问题，做一个免登录免费小工具页上线测试。",
+   "matchScore": 70,
+   "matchReason": "免费工具页SEO加AI流水线正是现有打法，可迁移到中文创作者垂类。",
+   "categoryId": 2,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "Starter Story",
+    "grade": "C",
+    "url": "https://www.starterstory.com/stories/inayaflow-ai"
+   }
+  },
+  {
+   "id": 279,
+   "boardId": 310,
+   "title": "Aifaceswap：免注册无水印换脸工具站卖额度包",
+   "what": "济南10人团队的浏览器换脸工具站（照片/视频/动图），自研模型加违规内容筛查，免注册、下载无水印，靠搜索流量获客。",
+   "moneyLogic": "每天10次免费额度，超量用户买10-100美元一次性额度包，匹配偶发使用、不续订的消费习惯。",
+   "incomeEvidence": "创始人自述约10232美元/月收入（单一访谈口径，未独立核验）。",
+   "cost": "原文未披露金额；含大半年模型训练与GPU云服务器成本",
+   "timeCost": "全职团队运营；个人复制需预留模型筛查与SEO维护时间",
+   "risks": "深度伪造与肖像合规、违规内容筛查失手即致命、GPU成本、搜索排名波动、同类工具同质化。",
+   "firstStep": "今天在内容站发一篇换脸工具实测与合规边界文，验证搜索词流量。",
+   "matchScore": 70,
+   "matchReason": "工具站SEO与AI流水线经验可复用，模型训练与合规审核是主要缺口。",
+   "categoryId": 6,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "Starter Story",
+    "grade": "C",
+    "url": "https://www.starterstory.com/stories/aifaceswap-tools"
+   }
+  },
+  {
+   "id": 280,
+   "boardId": 316,
+   "title": "Rankhog：社区意向帖获客工具靠发布日冲榜",
+   "what": "单人做的社区营销工具，自动寻找意向帖并辅助养号；选周日发布日冲榜，绑卡7天试用后集中转化。",
+   "moneyLogic": "做社区获客的软件商按月订阅，为持续找到意向客户付费。",
+   "incomeEvidence": "作者公开支付后台口径：发布前1287美元MRR、9天后3069美元、12-11达5148美元、12-17回落4950美元；5个新客首扣失败。",
+   "cost": "原文未披露；主要为服务器、域名与个人时间",
+   "timeCost": "单人全职式投入估计（原文未披露工时，发布期高强度）",
+   "risks": "养号与自动化触碰平台规则有封号风险、试用转化波动、单人支持瓶颈、发布红利衰减。",
+   "firstStep": "今天为自有产品列一份发布日清单：选低竞争日、备演示与熟人通知名单。",
+   "matchScore": 68,
+   "matchReason": "自动化流水线与内容获客经验可复用，海外社区规则需重新摸索。",
+   "categoryId": 24,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "Rankhog博客",
+    "grade": "B",
+    "url": "https://rankhog.com/blog/product-hunt-launch-doubled-my-mrr"
+   }
+  },
+  {
+   "id": 281,
+   "boardId": 318,
+   "title": "Maleeha网站模板店：数字下载加广告放大已验证款",
+   "what": "设计师在跨境平台卖网站模板数字下载，先备5-10款再日更上架，后期只给已有自然销量的款投平台广告。",
+   "moneyLogic": "买家付费下载模板文件，无库存无物流，平台抽成后归卖家，广告放大已验证款。",
+   "incomeEvidence": "视频逐月报数经第三方复核：首12个月收入4803.56美元、106单、净利约3815美元；2026年6-8月收入4339.31美元，广告带来约52%-65%（6-7月）。",
+   "cost": "开店与上架费数十美元量级，广告后期约130-160美元/月；软件与工时未披露",
+   "timeCost": "日更上架与客服估计每天1-2小时（原文未披露工时）",
+   "risks": "增长高度依赖广告、平台规则与封店风险、模板易被复制、前期数月无自然单。",
+   "firstStep": "今天用AI做3款垂类网站模板上架测试，记录自然曝光再决定是否投广告。",
+   "matchScore": 65,
+   "matchReason": "AI批量做模板与自动上架可复用，跨境平台运营与英文设计品味需补。",
+   "categoryId": 3,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "IncomeIdeaLab",
+    "grade": "B",
+    "url": "https://incomeidealab.com/research/etsy-website-template-shop-year-one-4804-revenue-monthly-figures-add-up-ads-drive-half-of-later-sales"
+   }
+  },
+  {
+   "id": 282,
+   "boardId": 321,
+   "title": "域名交易行情：公开成交榜看真实流动性",
+   "what": "靠低价注册或抢注有商业含义的域名，在交易平台挂牌转卖给终端买家，公开成交榜可看真实价格分布。",
+   "moneyLogic": "终端买家为好记的品牌域名付费，卖家赚买入与成交价差，扣除续费与平台佣金。",
+   "incomeEvidence": "公开榜单记录2026-12-17共749笔100美元以上成交、总额445879美元、均价595.30美元，另2593笔100美元以下；不含卖家成本。",
+   "cost": "单域名注册约数十元/年起，组合持有续费逐年累积（估计）",
+   "timeCost": "每周1-2小时看榜选名与挂牌维护（估计）",
+   "risks": "多数成交金额小、持有续费侵蚀利润、商标侵权风险、流动性差可能多年卖不出。",
+   "firstStep": "今天看一期公开成交榜，记下10个成交词的构词规律再决定是否小额试仓。",
+   "matchScore": 55,
+   "matchReason": "内容站可做成交情报栏目引流，域名投资本身需冷启动选名能力。",
+   "categoryId": 8,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "DNForum/NameBio",
+    "grade": "B",
+    "url": "https://www.dnforum.com/threads/445-879-in-sales-on-december-17th-surfersparadise-com-sold-for-17-551.645330/"
+   }
+  },
+  {
+   "id": 283,
+   "boardId": 309,
+   "title": "Toolbox：百余离线小工具打包一次性买断",
+   "what": "单人原生桌面应用打包100+离线工具（压视频、编辑PDF、去背景、转录），主打本机运行、无账号、无上传、无订阅。",
+   "moneyLogic": "用户一次性付19/29/39美元买断，为隐私、离线可用与免订阅付费，另有地区购买力折扣。",
+   "incomeEvidence": "TrustMRR经支付方核验（2026-12-1）：上线约六周累计19052美元、近30天14055美元、950+付费用户；已挂牌25万美元出售（挂牌价非成交）。",
+   "cost": "约99美元/年开发者计划加开发时间（原文口径）",
+   "timeCost": "维护估计每周数小时（原文未披露，工具多则支持负担重）",
+   "risks": "买断制收入每月清零需持续获新客、百余工具维护面宽、出售挂牌期收入曲线需谨慎看、系统更新兼容。",
+   "firstStep": "今天列出自己每月最常用的10个单点小工具，圈出可打包成离线合集的一组。",
+   "matchScore": 55,
+   "matchReason": "内容站可做工具类SEO引流，但原生桌面开发与海外买断获客是新技能树。",
+   "categoryId": 4,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-02-2103/"
+   }
+  },
+  {
+   "id": 284,
+   "boardId": 319,
+   "title": "种草短视频接单行情：单条中位价与月度包",
+   "what": "汇总2026年11-12月1477个付费种草招募的真实报价：单条、月度包与机构活动三种接单形态并存。",
+   "moneyLogic": "品牌为可投放的种草短视频及使用权付费，创作者按条或按月交付收费，使用权另计。",
+   "incomeEvidence": "招募数据中位：单条50美元、新手岗25美元、月度包500美元/月、机构活动1000-3000+美元/月；仅13%岗位对新手开放。",
+   "cost": "约0-数百美元（手机拍摄与剪辑工具，估计）",
+   "timeCost": "按单投入；月度包需每周稳定产出数条",
+   "risks": "新手价低且岗位少、使用权谈判易吃亏、收入随接单量波动、平台与品牌回款周期。",
+   "firstStep": "今天拍一条自有产品的种草样片并写明含使用权的报价单，作为接单样品。",
+   "matchScore": 50,
+   "matchReason": "内容生产与AI脚本可复用，缺海外品牌对接与出镜资源。",
+   "categoryId": 34,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "Become UGC Creator",
+    "grade": "B",
+    "url": "https://becomeugccreator.com/how-much-do-ugc-creators-make"
+   }
+  },
+  {
+   "id": 285,
+   "boardId": 311,
+   "title": "GetPaid：帮用户找集体诉讼赔偿与无人认领财产",
+   "what": "移动应用聚合集体诉讼和解与无人认领财产信息，帮美国用户发现可申领款项，创作者以股权合伙方式带量。",
+   "moneyLogic": "用户付39.99美元/年或9.99美元/周订阅，为省去自己检索申领信息的麻烦付费。",
+   "incomeEvidence": "创始人自述：首60天收入超100000美元、2万月活、现约30000美元/月全为订阅；付费订阅获客成本约20美元。",
+   "cost": "原文未披露启动成本；现每月约15000美元广告投放（创始人自述）",
+   "timeCost": "团队持续运营创作者合作与广告优化（原文未披露工时）",
+   "risks": "周付定价易引退款投诉、法律信息准确性与隐私合规、依赖创作者与广告、国内无同类制度土壤。",
+   "firstStep": "今天盘点国内可合规聚合的公开权益信息（如退费/补贴公示），列3个候选垂类。",
+   "matchScore": 45,
+   "matchReason": "信息差聚合思路可借鉴，但美国法律场景与创作者股权打法难以直接复用。",
+   "categoryId": 35,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "Starter Story",
+    "grade": "C",
+    "url": "https://www.starterstory.com/stories/trygetpaid-app"
+   }
+  },
+  {
+   "id": 286,
+   "boardId": 315,
+   "title": "Wormhole：跨电脑单窗口共享工具买断制",
+   "what": "单人桌面应用把另一台电脑的单个窗口带到当前电脑如本地窗口，端到端加密，阶梯定价买断、无订阅。",
+   "moneyLogic": "多电脑用户为单窗口跨机操控付一次性授权费，价格随销量阶梯上涨制造紧迫感。",
+   "incomeEvidence": "TrustMRR经支付方核验（2026-12-9）：近30天1125美元、累计1431美元、利润率95%；已挂牌3万美元出售。",
+   "cost": "约100美元估计（含99美元/年开发者计划，原文估计口径）",
+   "timeCost": "维护估计每周数小时（原文未披露，版本迭代频繁）",
+   "risks": "受众窄、买断制无经常性收入、远程操控稳定性要求高、挂牌出售后维护不确定。",
+   "firstStep": "今天记录自己跨设备办公的3个具体摩擦点，评估哪个值得做成小工具。",
+   "matchScore": 40,
+   "matchReason": "阶梯定价与窄痛点打法可借鉴，原生桌面开发与现有资产重叠低。",
+   "categoryId": 4,
+   "issueDate": "2026-12-20",
+   "featured": false,
+   "source": {
+    "name": "Webhunter",
+    "grade": "A",
+    "url": "https://webhunter.io/en/stories/wormhole-app"
    }
   }
  ],
@@ -6947,6 +7262,30 @@
    "source": {
     "name": "中央广电总台国际在线重庆频道",
     "url": "https://cq.cri.cn/n/20261127/9297cce5-2bd3-4ec4-8178-6358e48fda45.html"
+   }
+  },
+  {
+   "id": 56,
+   "boardId": 73,
+   "title": "区块链理财拉人头返利资金盘",
+   "reason": "以高年化收益为饵卖虚拟货币，核心模式是交入门费、按发展下线人数层级计酬，涉案超3亿元已被查处；收益来自下线投入而非真实经营，即传销资金盘。",
+   "categoryId": null,
+   "issueDate": "2026-12-20",
+   "source": {
+    "name": "IT之家",
+    "url": "https://m.ithome.com/html/1030723.htm"
+   }
+  },
+  {
+   "id": 57,
+   "boardId": 72,
+   "title": "代订酒店刷单赚佣金先垫付",
+   "reason": "假订房网站先小额返利建立信任，再要求垫付加码转账，账面盈利无法提现；警方一周接近30宗求职骗案、总损失逾840万港元。凡要求先垫付做任务的都是诈骗。",
+   "categoryId": null,
+   "issueDate": "2026-12-20",
+   "source": {
+    "name": "明报",
+    "url": "https://news.mingpao.com/ins/港聞/article/20261219/s00001/1797656083719/55歲男墮刷單網騙失250萬-警一周內接報30宗求職騙案"
    }
   }
  ]
