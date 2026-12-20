@@ -1,7 +1,7 @@
 window.FALLBACK_DATA_EN = {
   "site": "Money Project Library",
   "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
-  "exportedAt": "2026-12-18T10:40:00+08:00",
+  "exportedAt": "2026-12-20T10:40:00+08:00",
   "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
   "categories": [
     {
@@ -299,6 +299,13 @@ window.FALLBACK_DATA_EN = {
       "date": "2026-12-18",
       "projectCount": 16,
       "warningCount": 3,
+      "status": "done"
+    },
+    {
+      "id": 21,
+      "date": "2026-12-20",
+      "projectCount": 14,
+      "warningCount": 2,
       "status": "done"
     }
   ],
@@ -5950,7 +5957,7 @@ window.FALLBACK_DATA_EN = {
       "matchReason": "Directly reuse AI automation pipeline capabilities, can standardize technical micro-gigs into productized checklists with near-zero marginal cost.",
       "categoryId": 1,
       "issueDate": "2026-12-18",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "Bookpackage Personal Blog",
         "grade": "C",
@@ -6285,6 +6292,314 @@ window.FALLBACK_DATA_EN = {
         "name": "LaunchVault",
         "grade": "A",
         "url": "https://www.launchvault.ca/blog/capgo/"
+      }
+    },
+    {
+      "id": 273,
+      "boardId": 308,
+      "title": "Skillry: Packaging design taste into an agent skill library subscription",
+      "what": "Chinese indie developer Yihui turned design rules for programming agents into installable skill files; a 30+ free skill directory draws traffic, with weekly updates posted on social platforms.",
+      "moneyLogic": "Developers pay subscription fees for stable, high-quality output: promo $9.99/month, $79/year, $169 founder lifetime, enterprise $399/year.",
+      "incomeEvidence": "TrustMRR verified by Stripe: 2026-11-19 approx $6085 MRR / 475 subscriptions, Dec 7 $5899; last 30 days approx $12000 including lifetime purchases; monthly revenue Aug $27→Sep $1608→Oct $4297→Nov approx $6000.",
+      "cost": "Under $500 (tracker estimate, unaudited, including site building and tools; original did not disclose details).",
+      "timeCost": "Estimated a few hours per week for maintenance (original not disclosed; mainly weekly skill additions and posting).",
+      "risks": "The new-standard window bonus will fade, platform built-in similar rules, unstable free-directory conversion, lifetime model overdrafts future income, reliance on social-platform traffic.",
+      "firstStep": "Today pick the 10 most-used skills from the existing skill library, organize them into a free directory page, and mark the planned paid advanced pack.",
+      "matchScore": 88,
+      "matchReason": "Directly reuse the AI automation pipeline and skill-pack accumulation; a content site can serve as a free directory for traffic.",
+      "categoryId": 3,
+      "issueDate": "2026-12-20",
+      "featured": true,
+      "source": {
+        "name": "OPC Report",
+        "grade": "A",
+        "url": "https://opcreport.cn/opc-report-2026-12-17-1205/"
+      }
+    },
+    {
+      "id": 274,
+      "boardId": 313,
+      "title": "Idle Pixel Fantasy: Free clicker game sells only optional decoration packs",
+      "what": "A free clicker game made solo by a German developer in his spare time over about 6 weeks; no hidden in-app purchases, sells only mini decoration packs explicitly marked as non-essential, relying on the platform's popular free charts for traffic.",
+      "moneyLogic": "Players voluntarily buy decoration packs to support the developer; the free base game trades for chart traffic and word of mouth.",
+      "incomeEvidence": "Media-relayed developer figures: first 5 days 23300 players, 4400 decoration packs sold, $4800 gross revenue (independently unverified).",
+      "cost": "Not disclosed in the original; mainly spare development time and platform entry fees",
+      "timeCost": "Development: about 6 weeks of spare time; post-launch updates and maintenance estimated at a few hours per week",
+      "risks": "Chart traffic uncontrollable; low conversion ceiling for optional paid items; prior paid games performed poorly, indicating limited success rate.",
+      "firstStep": "Today pick an existing DOIN mini-game, design 3 optional decoration monetization points, and run small-traffic testing.",
+      "matchScore": 85,
+      "matchReason": "The DOIN mini-game portal can directly test free base game plus optional decoration paid model, with low production cost.",
+      "categoryId": 5,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "Sean & Von",
+        "grade": "C",
+        "url": "https://seanandvon.com/stories/a-solo-developer-s-free-steam-game-made-4-8k-in-its-first-five-days-from-optiona"
+      }
+    },
+    {
+      "id": 275,
+      "boardId": 317,
+      "title": "Rakazo: Open-source intelligent agent team application selling hosted convenience",
+      "what": "Open-source intelligent agent team application; each robot handles one task (inbox/sales research/expense reporting/code). Free self-hosting; hosted version is paid.",
+      "moneyLogic": "Teams pay $15-199/month in hosting fees to avoid self-hosting operations; code is free in exchange for trust and distribution.",
+      "incomeEvidence": "Author claims: MRR about $120 in October 2026, broke $5000 MRR on 11-25, claimed $100,000 annualized pace on 12-11 (not actual receipts, no public verification page).",
+      "cost": "Not disclosed in original; includes hosting server and model invocation costs.",
+      "timeCost": "High-intensity iteration estimated (not disclosed in original; large volume of pull requests).",
+      "risks": "Claimed figures cannot be verified; author's built-in large audience is hard to replicate; open source can be white-labeled; hosting costs rise with usage.",
+      "firstStep": "Today, split your existing automation pipeline into a single-task demo robot and record a 1-minute demo video.",
+      "matchScore": 78,
+      "matchReason": "AI automation pipelines can directly assemble vertical agents; content sites can handle distribution and case study propagation.",
+      "categoryId": 2,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "AI Paid Me",
+        "grade": "C",
+        "url": "https://aipaidme.com/stories/open-source-ai-agent-app-rakazo-elie-steinbock-100k-arr/"
+      }
+    },
+    {
+      "id": 276,
+      "boardId": 314,
+      "title": "Furnish Master: Cozy Home Arrangement Simulation Game",
+      "what": "Solo part-time home arrangement sandbox game made over two years; released a cleaning simulation prototype first to gather community feedback, then expanded into arrangement gameplay, with continuous updates during early access.",
+      "moneyLogic": "One-time purchase game; volume driven by wishlist accumulation, the demo version, and video promotion of the cozy theme.",
+      "incomeEvidence": "Developer self-reports over 100,000 copies sold, $1.15 million gross revenue, 16.9% refund rate (reported by multiple media outlets, not independently verified).",
+      "cost": "Total budget reportedly about $29000 per media reports, plus about $8000 for advertising (whether the two figures overlap is unclear).",
+      "timeCost": "Part-time development for about two years; ongoing investment in updates and customer service after launch.",
+      "risks": "High opportunity cost from two years of part-time investment, a relatively high refund rate, a solo-developer update bottleneck, and competition from copycats in the same genre.",
+      "firstStep": "Today, post a DOIN gameplay prototype under development to the community to solicit feedback, and use comments to decide whether to expand the gameplay.",
+      "matchScore": 75,
+      "matchReason": "Experience with mini-games and content-site promotion is reusable; the prototype-first, feedback-driven approach suits DOIN.",
+      "categoryId": 5,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "Sean & Von",
+        "grade": "B",
+        "url": "https://seanandvon.com/stories/a-solo-developer-s-spare-time-decorating-sim-grossed-1-15-million-on-steam-in-ea"
+      }
+    },
+    {
+      "id": 277,
+      "boardId": 320,
+      "title": "TrustMRR: Revenue Verification Leaderboard Turns Credible Numbers into a Product",
+      "what": "Founders connect a read-only payment interface to automatically sync revenue and get listed; the platform incentivizes founders to voluntarily submit verified data using public, trustworthy numbers and outbound links.",
+      "moneyLogic": "Founders and users pay subscription fees for verified display, leaderboard exposure, and outbound links; data itself becomes a traffic asset.",
+      "incomeEvidence": "Payment verification basis (2026-12-6): cumulative $443457, last 30 days $36419, MRR $13491.",
+      "cost": "Not disclosed in the original; product built in about a day, mainly server and domain.",
+      "timeCost": "Estimated a few hours per week for solo maintenance (not disclosed in the original).",
+      "risks": "Author brings hundreds of thousands of followers, hard to replicate; payment interface policy changes; leaderboard data can be manipulated; once trust is bankrupt, it's zero.",
+      "firstStep": "Today design a minimal version of a niche public leaderboard: first define 3 verifiable metrics and data sources.",
+      "matchScore": 72,
+      "matchReason": "Content sites can build niche verified leaderboards for traffic; automated sync is exactly the existing pipeline's strength.",
+      "categoryId": 36,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "SiliconByway",
+        "grade": "A",
+        "url": "https://siliconbyway.com/marc-lou-micro-saas-empire-solo-founder/"
+      }
+    },
+    {
+      "id": 278,
+      "boardId": 312,
+      "title": "InayaFlow: No-login short video account analysis and topic selection tool",
+      "what": "Account analysis tool built by non-developers using AI programming agents; enter a public username and get performance diagnosis, topic ideas, scripts, and optimal posting time in about 30 seconds; 9 free tools for traffic generation.",
+      "moneyLogic": "Creators use free tools first, then pay for full account analysis subscription; target Arabic market first, then expand to English.",
+      "incomeEvidence": "Founder states 18 existing paid accounts; page claims average about $2400/year (self-reported, unverified).",
+      "cost": "Not disclosed in original; mainly AI tool subscriptions, server and domain (estimated).",
+      "timeCost": "Maintenance estimated at several hours per week (not disclosed in original).",
+      "risks": "Small revenue scale, changes in platform data access policies, SEO competition from free tools, poor standalone ad conversion.",
+      "firstStep": "Today pick a high-frequency question among Chinese creators, launch a no-login free tool page for testing.",
+      "matchScore": 70,
+      "matchReason": "Free tool page SEO plus AI pipeline is exactly the existing playbook, transferable to Chinese creator vertical.",
+      "categoryId": 2,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "Starter Story",
+        "grade": "C",
+        "url": "https://www.starterstory.com/stories/inayaflow-ai"
+      }
+    },
+    {
+      "id": 279,
+      "boardId": 310,
+      "title": "Aifaceswap: No-registration, watermark-free face-swap tool site selling credit packages",
+      "what": "Jinan 10-person team's browser face-swap tool site (photos/videos/GIFs), self-developed model plus violation content screening, no registration required, watermark-free downloads, acquiring customers via search traffic.",
+      "moneyLogic": "10 free uses per day; users exceeding the limit buy one-time credit packages of $10-100, matching occasional usage and non-subscription spending habits.",
+      "incomeEvidence": "Founder claims approximately $10232/month income (single-interview source, not independently verified).",
+      "cost": "Amount not disclosed in original; includes about half a year of model training and GPU cloud server costs.",
+      "timeCost": "Full-time team operation; individual replication needs to reserve time for content screening and SEO maintenance.",
+      "risks": "Deepfake and likeness compliance, violation content screening failure is fatal, GPU costs, search ranking fluctuations, homogenization of similar tools.",
+      "firstStep": "Today publish a face-swap tool hands-on review and compliance boundary article on a content site to verify search keyword traffic.",
+      "matchScore": 70,
+      "matchReason": "Tool-site SEO and AI pipeline experience is reusable; model training and compliance review are the main gaps.",
+      "categoryId": 6,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "Starter Story",
+        "grade": "C",
+        "url": "https://www.starterstory.com/stories/aifaceswap-tools"
+      }
+    },
+    {
+      "id": 280,
+      "boardId": 316,
+      "title": "Rankhog: Community intent-post acquisition tool tops charts on launch day",
+      "what": "Solo-built community marketing tool that automatically finds intent posts and assists account nurturing; chose Sunday launch day to top charts, card-bound 7-day trial followed by concentrated conversion.",
+      "moneyLogic": "Software companies doing community customer acquisition pay monthly subscriptions to keep finding intent customers.",
+      "incomeEvidence": "Author's public payment backend: $1287 MRR before launch, $3069 after 9 days, reached $5148 on 12-11, fell back to $4950 on 12-17; 5 new customers' first charges failed.",
+      "cost": "Not disclosed in original; mainly servers, domain, and personal time",
+      "timeCost": "Estimated solo full-time commitment (original did not disclose hours, high intensity during launch period)",
+      "risks": "Account nurturing and automation touch platform rules with ban risk, trial conversion volatility, solo support bottleneck, launch bonus decay.",
+      "firstStep": "Today, make a launch day checklist for your own product: pick a low-competition day, prepare a demo and a list of acquaintances to notify.",
+      "matchScore": 68,
+      "matchReason": "Automation pipeline and content acquisition experience are reusable; overseas community rules need to be figured out anew.",
+      "categoryId": 24,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "Rankhog Blog",
+        "grade": "B",
+        "url": "https://rankhog.com/blog/product-hunt-launch-doubled-my-mrr"
+      }
+    },
+    {
+      "id": 281,
+      "boardId": 318,
+      "title": "Maleeha Website Template Store: Digital Downloads Plus Ads Scaling Verified Winners",
+      "what": "A designer sells website template digital downloads on a cross-border platform, first stocking 5-10 templates and then listing new ones daily; later, platform ads are run only for templates with existing organic sales.",
+      "moneyLogic": "Buyers pay to download template files—no inventory, no logistics; after the platform takes its cut, the rest goes to the seller, with ads used to scale verified winners.",
+      "incomeEvidence": "Monthly figures reported in the video, third-party verified: first 12 months revenue $4803.56, 106 orders, net profit about $3815; June–August 2026 revenue $4339.31, ads accounting for about 52%-65% (June–July).",
+      "cost": "Store setup and listing fees in the tens of dollars; later ads about $130-160/month; software and labor hours not disclosed.",
+      "timeCost": "Daily uploads and customer service estimated at 1-2 hours per day (original did not disclose labor hours).",
+      "risks": "Growth highly dependent on ads; platform rules and store-ban risk; templates easily copied; no organic orders for the first several months.",
+      "firstStep": "Today use AI to make 3 niche website templates, list them for testing, record organic exposure, then decide whether to run ads.",
+      "matchScore": 65,
+      "matchReason": "AI batch template creation and automated listing are reusable; cross-border platform operations and English design taste need improvement.",
+      "categoryId": 3,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "IncomeIdeaLab",
+        "grade": "B",
+        "url": "https://incomeidealab.com/research/etsy-website-template-shop-year-one-4804-revenue-monthly-figures-add-up-ads-drive-half-of-later-sales"
+      }
+    },
+    {
+      "id": 282,
+      "boardId": 321,
+      "title": "Domain trading market: public sales leaderboard shows real liquidity",
+      "what": "Register or snap up commercially meaningful domain names at low prices, list them on trading platforms for resale to end buyers; the public sales leaderboard shows real price distribution.",
+      "moneyLogic": "End buyers pay for memorable brand domain names; sellers earn the spread between purchase and sale price, minus renewal fees and platform commissions.",
+      "incomeEvidence": "Public leaderboard records 749 transactions above $100 on 2026-12-17, totaling $445879, average $595.30; another 2593 transactions under $100; excluding seller costs.",
+      "cost": "Registration costs tens of ¥ per domain per year; portfolio holding renewals accumulate year by year (estimated).",
+      "timeCost": "1-2 hours per week to review the leaderboard, select names, and maintain listings (estimated).",
+      "risks": "Most transaction amounts are small; renewals erode profits; trademark infringement risk; poor liquidity may leave domains unsold for years.",
+      "firstStep": "Check one edition of the public sales leaderboard today, note the word-formation patterns of 10 sold terms, then decide whether to make a small trial investment.",
+      "matchScore": 55,
+      "matchReason": "Content sites can run a sales intelligence column to drive traffic; domain investing itself requires cold-start name selection skills.",
+      "categoryId": 8,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "DNForum/NameBio",
+        "grade": "B",
+        "url": "https://www.dnforum.com/threads/445-879-in-sales-on-december-17th-surfersparadise-com-sold-for-17-551.645330/"
+      }
+    },
+    {
+      "id": 283,
+      "boardId": 309,
+      "title": "Toolbox: One-time buyout bundle of 100+ offline mini-tools",
+      "what": "Solo-developed native desktop app bundling 100+ offline tools (video compression, PDF editing, background removal, transcription), emphasizing local execution, no account, no upload, no subscription.",
+      "moneyLogic": "Users pay a one-time $19/$29/$39 buyout, paying for privacy, offline availability, and no subscription; regional purchasing-power discounts available.",
+      "incomeEvidence": "TrustMRR payment-verified (2026-12-1): cumulative $19,052 in about six weeks since launch, $14,055 over the last 30 days, 950+ paying users; listed for sale at $250,000 (listing price, not a completed sale).",
+      "cost": "About $99/year developer plan plus development time (original wording)",
+      "timeCost": "Maintenance estimated at several hours per week (not disclosed in original; many tools mean a heavy support burden)",
+      "risks": "Buyout revenue resets to zero each month, so new customers must be acquired continuously; maintaining 100+ tools spans a wide scope; treat the revenue curve during the sale listing period with caution; system update compatibility.",
+      "firstStep": "List the 10 single-purpose mini-tools you use most each month, then circle a set to package into an offline collection.",
+      "matchScore": 55,
+      "matchReason": "Content sites can draw traffic via tool-related SEO, but native desktop development and overseas buyout customer acquisition are new skill trees.",
+      "categoryId": 4,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "OPC Report",
+        "grade": "A",
+        "url": "https://opcreport.cn/opc-report-2026-12-02-2103/"
+      }
+    },
+    {
+      "id": 284,
+      "boardId": 319,
+      "title": "UGC product-seeding short video rates: per-video median price and monthly packages",
+      "what": "Aggregates real quotes from 1477 paid UGC product-seeding gigs in Nov-Dec 2026; per-video, monthly packages, and institutional campaigns coexist as three order-taking formats.",
+      "moneyLogic": "Brands pay for deployable grass-planting short videos and usage rights; creators charge per video or per month, with usage rights billed separately.",
+      "incomeEvidence": "Recruitment data medians: $50 per video, $25 for entry-level positions, $500/month for monthly packages, $1000-3000+/month for institutional campaigns; only 13% of positions are open to beginners.",
+      "cost": "Approximately $0 to several hundred dollars (mobile filming and editing tools, estimated)",
+      "timeCost": "Per-order investment; monthly packages require stable production of several videos per week",
+      "risks": "Low entry-level prices and few positions; easy to lose out in usage-rights negotiations; income fluctuates with order volume; platform and brand payment cycles.",
+      "firstStep": "Today, film a grass-planting sample video of your own product and write a quote including usage rights, as an order-taking sample.",
+      "matchScore": 50,
+      "matchReason": "Content production and AI scripts are reusable; lacks connections with overseas brands and on-camera talent resources.",
+      "categoryId": 34,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "Become UGC Creator",
+        "grade": "B",
+        "url": "https://becomeugccreator.com/how-much-do-ugc-creators-make"
+      }
+    },
+    {
+      "id": 285,
+      "boardId": 311,
+      "title": "GetPaid: Helping users find class action settlements and unclaimed property",
+      "what": "Mobile app aggregating class action settlements and unclaimed property information, helping US users discover claimable funds, creators drive volume through equity partnerships.",
+      "moneyLogic": "Users pay $39.99/year or $9.99/week subscription to avoid the hassle of searching and claiming information themselves.",
+      "incomeEvidence": "Founder self-reported: over $100000 revenue in first 60 days, 20000 monthly active users, now about $30000/month all from subscriptions; paid subscription customer acquisition cost about $20.",
+      "cost": "Original did not disclose launch costs; now about $15000 monthly ad spend (founder self-reported)",
+      "timeCost": "Team continuously operates creator partnerships and ad optimization (original did not disclose hours)",
+      "risks": "Weekly pricing prone to refund complaints, legal information accuracy and privacy compliance, reliance on creators and ads, no similar institutional foundation domestically.",
+      "firstStep": "Take inventory today of publicly compliant rights information aggregatable domestically (e.g., refund/subsidy announcements), list 3 candidate verticals.",
+      "matchScore": 45,
+      "matchReason": "Information asymmetry aggregation approach is worth referencing, but US legal scenario and creator equity playbook are hard to directly reuse.",
+      "categoryId": 35,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "Starter Story",
+        "grade": "C",
+        "url": "https://www.starterstory.com/stories/trygetpaid-app"
+      }
+    },
+    {
+      "id": 286,
+      "boardId": 315,
+      "title": "Wormhole: One-time-purchase tool for sharing a single window across computers",
+      "what": "A solo-developed desktop app brings a single window from another computer onto the current computer as a local window, with end-to-end encryption; tiered one-time pricing, no subscription.",
+      "moneyLogic": "Users with multiple computers pay a one-time license fee to control a single window across machines; price rises in tiers with sales volume, creating urgency.",
+      "incomeEvidence": "TrustMRR verified by the payment provider (2026-12-9): last 30 days $1125, cumulative $1431, profit margin 95%; listed for sale at $30000.",
+      "cost": "Estimated about $100 (includes $99/year developer plan; original estimate basis)",
+      "timeCost": "Maintenance estimated at a few hours per week (not disclosed in the original; frequent version iterations)",
+      "risks": "Narrow audience; one-time purchase means no recurring revenue; high stability requirements for remote control; maintenance uncertain after listing for sale.",
+      "firstStep": "Today, record 3 specific friction points in your cross-device work and assess which is worth building into a small tool.",
+      "matchScore": 40,
+      "matchReason": "The tiered-pricing and narrow-pain-point approach are worth borrowing; native desktop development overlaps little with existing assets.",
+      "categoryId": 4,
+      "issueDate": "2026-12-20",
+      "featured": false,
+      "source": {
+        "name": "Webhunter",
+        "grade": "A",
+        "url": "https://webhunter.io/en/stories/wormhole-app"
       }
     }
   ],
@@ -6947,6 +7262,30 @@ window.FALLBACK_DATA_EN = {
       "source": {
         "name": "CRI Online Chongqing Channel",
         "url": "https://cq.cri.cn/n/20261127/9297cce5-2bd3-4ec4-8178-6358e48fda45.html"
+      }
+    },
+    {
+      "id": 56,
+      "boardId": 73,
+      "title": "Blockchain wealth management downline-recruitment rebate Ponzi scheme",
+      "reason": "Using high annualized returns as bait to sell virtual currency; the core model is paying an entry fee and compensating based on the number of downline members developed at each level, with over ¥300 million involved and already investigated; profits come from downline investments rather than real operations, i.e., a multi-level marketing Ponzi scheme.",
+      "categoryId": null,
+      "issueDate": "2026-12-20",
+      "source": {
+        "name": "IT Home",
+        "url": "https://m.ithome.com/html/1030723.htm"
+      }
+    },
+    {
+      "id": 57,
+      "boardId": 72,
+      "title": "Proxy hotel booking order-brushing to earn commission, pay in advance first",
+      "reason": "Fake hotel-booking website first offers small rebates to build trust, then demands advance payment and larger transfers; on-screen profits cannot be withdrawn. Police received nearly 30 job-seeking fraud cases in a week, with total losses exceeding HK$8.4 million. Anyone asking for advance payment to do tasks is a scam.",
+      "categoryId": null,
+      "issueDate": "2026-12-20",
+      "source": {
+        "name": "Ming Pao",
+        "url": "https://news.mingpao.com/ins/港聞/article/20261219/s00001/1797656083719/55歲男墮刷單網騙失250萬-警一周內接報30宗求職騙案"
       }
     }
   ]
