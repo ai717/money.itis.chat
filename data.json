@@ -1,7 +1,7 @@
 {
  "site": "搞钱项目库",
  "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
- "exportedAt": "2026-12-20T10:40:00+08:00",
+ "exportedAt": "2026-12-23T10:40:00+08:00",
  "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
  "categories": [
   {
@@ -305,6 +305,13 @@
    "id": 21,
    "date": "2026-12-20",
    "projectCount": 14,
+   "warningCount": 2,
+   "status": "done"
+  },
+  {
+   "id": 22,
+   "date": "2026-12-23",
+   "projectCount": 17,
    "warningCount": 2,
    "status": "done"
   }
@@ -6309,7 +6316,7 @@
    "matchReason": "直接复用AI自动化流水线与技能包积累，内容站可做免费目录引流。",
    "categoryId": 3,
    "issueDate": "2026-12-20",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "OPC Report",
     "grade": "A",
@@ -6600,6 +6607,380 @@
     "name": "Webhunter",
     "grade": "A",
     "url": "https://webhunter.io/en/stories/wormhole-app"
+   }
+  },
+  {
+   "id": 287,
+   "boardId": 335,
+   "title": "RightBlogger：受众先行的博客自动化",
+   "what": "先积累博客受众，再做关键词、简报、草稿、配图到WordPress发布的自动化SaaS。",
+   "moneyLogic": "博主、内容团队与Agency订阅，Agency档249美元/月，为省选题写作发布时间付费。",
+   "incomeEvidence": "创始人自述ARR 350,000美元、约29,000美元MRR、50,000+用户，未经支付核验。",
+   "cost": "原文未披露金额；主要投入15年受众积累与合伙人开发。",
+   "timeCost": "受众积累15年，产品持续迭代。",
+   "risks": "受众积累极慢、AI写作同质化、模型成本与SEO算法变化。",
+   "firstStep": "把现有站高流量选题做成关键词到草稿的最小闭环并自用。",
+   "matchScore": 85,
+   "matchReason": "中文内容站与AI流水线可复用，缺英文SEO受众。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": true,
+   "source": {
+    "name": "Indie Hackers",
+    "grade": "C",
+    "url": "https://www.indiehackers.com/post/tech/hitting-29k-mrr-by-building-an-audience-first-KxUy5Zjfn1hJTTGYrl47"
+   }
+  },
+  {
+   "id": 288,
+   "boardId": 333,
+   "title": "Caitlin的Etsy AI墙面艺术店",
+   "what": "产假期间做AI墙面艺术数字下载，两个Etsy店聚焦单一客户做成套产品。",
+   "moneyLogic": "买家为可打印家居装饰文件付费，数字文件零边际成本，成套提升客单。",
+   "incomeEvidence": "作者自述2025-10至2026-10两店销售额超52,000澳元（销售非利润）；首月140、第二月4,700、2026年8月两店9,755澳元。",
+   "cost": "原文未披露具体启动金额；主要投入刊登、AI工具与上架工时。",
+   "timeCost": "原文未披露工时；产假碎片时间运营，靠自动交付。",
+   "risks": "Etsy政策与版权投诉、季节性、AI图同质化低价竞争。",
+   "firstStep": "选定一个客户画像，今天做一组同风格成套图并查Etsy在售价。",
+   "matchScore": 85,
+   "matchReason": "AI内容流水线可直接复用，只需补Etsy运营与选品。",
+   "categoryId": 3,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "Caitlin Goes Digital",
+    "grade": "C",
+    "url": "https://caitlingoesdigital.com/selling-digital-products-etsy-maternity-leave/"
+   }
+  },
+  {
+   "id": 289,
+   "boardId": 326,
+   "title": "kdpbook：AI图书工作室",
+   "what": "围绕Amazon KDP规格写书、配图、排版、校验并导出内页封面与EPUB，25/49/99美元/月。",
+   "moneyLogic": "KDP自出版作者订阅，用工具批量生产合规图书；免费计算器SEO加付费广告获客。",
+   "incomeEvidence": "TrustMRR经Stripe核验2026-12-21：MRR 15,623美元、540订阅、近30天22,529美元、86天累计31,773美元；70%利润率创始人自填未核验。",
+   "cost": "原文未披露启动资金；主要投入开发、模型API与广告测试。",
+   "timeCost": "原文未披露工时；单人开发运营与迭代。",
+   "risks": "KDP规则与封号、AI书质量版权、广告与API成本压缩利润。",
+   "firstStep": "用现有流水线做一本低内容书，完整跑通KDP上架与合规检查。",
+   "matchScore": 78,
+   "matchReason": "可复用AI内容流水线与SEO，缺KDP实操与英文图书市场认知。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-kdpbook-make/"
+   }
+  },
+  {
+   "id": 290,
+   "boardId": 336,
+   "title": "Motionvid：AI视频动效工具",
+   "what": "单人三周用Cursor做AI视频与动效生成工具，靠YouTube、SEO与AppSumo获客。",
+   "moneyLogic": "按用量/额度订阅，AppSumo终身 deal 带来一次性现金流。",
+   "incomeEvidence": "创始人自述AppSumo带来120,000美元、100,000+注册、MRR约7,000美元，未经支付核验。",
+   "cost": "创始人自述约300美元token加Cursor订阅。",
+   "timeCost": "单人约三周做MVP，之后持续迭代。",
+   "risks": "模型成本计量、终身 deal 长期兑付、获客偶然性。",
+   "firstStep": "做文案转关键帧动画原型，测单次生成成本与导出质量。",
+   "matchScore": 75,
+   "matchReason": "熟悉AI工具链与内容生产，可快速验证同类小工具。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "Indie Hackers",
+    "grade": "C",
+    "url": "https://www.indiehackers.com/post/tech/quitting-his-job-to-grow-his-5-figure-mrr-portfolio-f7ccINEtSYC74PsaFH5i"
+   }
+  },
+  {
+   "id": 291,
+   "boardId": 331,
+   "title": "Levla：习惯追踪加放置RPG",
+   "what": "完成习惯得XP与金币推进放置冒险，6美元/月、50美元/年、100美元终身。",
+   "moneyLogic": "会员订阅与终身买断，靠Meta广告获客。",
+   "incomeEvidence": "创始人自述2026年10月下旬月收入接近20,000美元，约90%来自年付/终身预付，首日ROAS约1.6-1.7倍；未经支付平台核验。",
+   "cost": "原文未披露开发金额；近一年开发，美术由表亲协助，广告自述8,000美元/月。",
+   "timeCost": "开发近一年，之后持续迭代与投放。",
+   "risks": "广告依赖、预付非经常收入、留存未验证、美术单点依赖。",
+   "firstStep": "做打卡得XP的最小原型，在小范围测7日留存。",
+   "matchScore": 75,
+   "matchReason": "有小游戏与AI生产经验，可复用玩法与运营思路。",
+   "categoryId": 4,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "Clownfish / Starter Story",
+    "grade": "C",
+    "url": "https://clownfish101.com/en/chart/articles/levla-habit-rpg"
+   }
+  },
+  {
+   "id": 292,
+   "boardId": 330,
+   "title": "CaptureFlow：素材转社媒帖工具",
+   "what": "把视频、语音、文件与链接转成可发布社媒帖，Pro 49美元/月、团队按席69/99美元。",
+   "moneyLogic": "创作者与代理商按席订阅，为节省转录改写排期时间付费。",
+   "incomeEvidence": "TrustMRR经Stripe核验2026-12-17：MRR约4,900美元但仅7个订阅、近30天约5,900美元、累计约34,300美元。",
+   "cost": "原文未披露启动成本；主要投入开发与模型API。",
+   "timeCost": "原文未披露工时；单人开发与客户支持。",
+   "risks": "客户高度集中，一个大客户流失冲击大；B2B销售周期长。",
+   "firstStep": "用现有流水线把一条长视频转成一周帖子，找一位创作者试用。",
+   "matchScore": 75,
+   "matchReason": "与内容站和AI流水线高度契合，缺B2B销售经验。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/captureflow/"
+   }
+  },
+  {
+   "id": 293,
+   "boardId": 334,
+   "title": "Unplugged：付费通讯加课程教练",
+   "what": "上班之余写Substack通讯，教创作者做通讯变现，收入含会员、课程、数字产品与教练。",
+   "moneyLogic": "创作者为系统方法、工具模板与陪跑付费。",
+   "incomeEvidence": "作者自述2026年1-9月毛收入146,005美元；2026-12-05有22,353订阅、1,571付费访问，订阅年化约80,800美元。",
+   "cost": "原文未披露启动金额；Substack免费发布，付费后平台抽10%加Stripe费。",
+   "timeCost": "作者自述每天约2小时，已积累约两年。",
+   "risks": "长周期积累、持续产出、平台与Stripe地区限制。",
+   "firstStep": "选一个你能持续写的垂类，先发4期免费通讯测订阅转化。",
+   "matchScore": 72,
+   "matchReason": "内容站经验可复用，但海外受众与收款合规是缺口。",
+   "categoryId": 15,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "Yana G.Y. / Unplugged",
+    "grade": "C",
+    "url": "https://www.yana-g-y.com/p/how-to-make-money-on-substack"
+   }
+  },
+  {
+   "id": 294,
+   "boardId": 324,
+   "title": "Leadverse：社媒求助帖线索工具",
+   "what": "输入产品后持续寻找正在社媒上求助的人并辅助私信，只联系已有需求者。",
+   "moneyLogic": "SaaS订阅，含19美元档与自定义档；用户为精准线索付费。",
+   "incomeEvidence": "创始人自述累计毛收入超20,000美元、130+付费客户、MRR 3,300美元，未经支付核验。",
+   "cost": "原文未披露金额；主要投入约1个月MVP人力与LLM调用，创始人称LLM占成本90%。",
+   "timeCost": "业余时间约1个月做MVP，之后持续迭代与获客。",
+   "risks": "平台私信与自动化规则、线索质量、免费试用滥用推高模型成本。",
+   "firstStep": "选一个垂类，手工整理20条求助帖验证回复率，再决定是否自动化。",
+   "matchScore": 70,
+   "matchReason": "可复用AI流水线与内容站获客经验，但需补海外社媒运营。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "Indie Hackers",
+    "grade": "C",
+    "url": "https://www.indiehackers.com/post/tech/launching-countless-apps-until-one-gained-momentum-and-hit-3-3-k-mrr-U9btJ44RYRcAaukCqHoj"
+   }
+  },
+  {
+   "id": 295,
+   "boardId": 325,
+   "title": "Defilade：单人AI辅助RTS游戏",
+   "what": "单人用AI辅助文本、建筑、特效、美术与动画做RTS，Steam抢先体验19美元。",
+   "moneyLogic": "玩家买断游戏，Steam抽成后开发者得净收入。",
+   "incomeEvidence": "第三方追踪估计首发数天卖61,000-65,000份、毛收入超100万美元、净估58万-68万美元，均为估计非官方数字。",
+   "cost": "原文未披露金额；主要投入单人开发时间与AI工具，核心素材部分人工制作。",
+   "timeCost": "原文未披露工时；单人全周期开发与后续更新。",
+   "risks": "抢先体验口碑、AI披露争议、爆款不可复制、单人更新压力。",
+   "firstStep": "在DOIN做一页同类玩法试玩或视频专题，测中文玩家兴趣。",
+   "matchScore": 68,
+   "matchReason": "有小游戏与AI流水线经验，但Steam硬核游戏发行是新领域。",
+   "categoryId": 5,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "SoftwareDevelopment.hu / Wccftech",
+    "grade": "B",
+    "url": "https://softwaredevelopment.hu/articles/defilade-ai-assisted-rts-steam-top/"
+   }
+  },
+  {
+   "id": 296,
+   "boardId": 327,
+   "title": "notis.ai：WhatsApp内AI助手",
+   "what": "在WhatsApp里把语音、消息、邮件与截图转成笔记和任务，免费加13/39/99美元档。",
+   "moneyLogic": "个人与专业用户为在常用聊天软件内整理碎片信息订阅付费。",
+   "incomeEvidence": "TrustMRR经Stripe核验2026-12-17：MRR约12,800美元、410订阅、累计约254,000美元、约17,000用户。",
+   "cost": "原文未披露启动资金；主要投入开发、接口与模型调用。",
+   "timeCost": "原文未披露工时；单人开发运营。",
+   "risks": "WhatsApp平台依赖、隐私合规、广告获客成本未披露。",
+   "firstStep": "做一个语音转结构化任务的最小演示，找5人试用一周。",
+   "matchScore": 65,
+   "matchReason": "契合AI自动化，但WhatsApp生态与现有业务协同弱。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/notis-ai/"
+   }
+  },
+  {
+   "id": 297,
+   "boardId": 338,
+   "title": "域名倒卖看日榜：多数成交价很低",
+   "what": "用NameBio公开成交榜判断域名流动性，低买高卖靠选品与持有，不只看当日最高价。",
+   "moneyLogic": "终端建站者与品牌方买域名，卖家赚价差，平台抽佣。",
+   "incomeEvidence": "NameBio记录2026-12-20：513笔100美元以上成交共240,609美元、均价469美元，另2,442笔100美元以下共37,129美元，最高KP3.com 7,804美元。",
+   "cost": "原文未披露；主要投入注册续费库存与筛选时间。",
+   "timeCost": "原文未披露；需持续盯榜、询价与管理库存。",
+   "risks": "续费库存累积、商标纠纷、流动性差、幸存者偏差。",
+   "firstStep": "整理最近7天成交榜，只统计你能看懂的后缀与词类再小额试。",
+   "matchScore": 60,
+   "matchReason": "可复用数据整理与内容能力，但缺域名买卖与商标风控经验。",
+   "categoryId": 8,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "DNForum / NameBio",
+    "grade": "B",
+    "url": "https://www.dnforum.com/threads/240-609-in-sales-on-december-20th-kp3-com-sold-for-7-804.645518/"
+   }
+  },
+  {
+   "id": 298,
+   "boardId": 332,
+   "title": "ZenMode：桌面端LinkedIn外联工具",
+   "what": "在本机IP上做LinkedIn意向筛选、连接请求与跟进，49/119/189美元/月。",
+   "moneyLogic": "B2B销售者订阅自动化外联，替代人工找人跟进。",
+   "incomeEvidence": "TrustMRR核验2026-12-04：近30天1,492美元、MRR 1,573美元、40订阅、累计11,571美元；半年月收入约800-1,900美元波动。",
+   "cost": "原文未披露启动成本；主要投入桌面开发与维护。",
+   "timeCost": "原文未披露工时；单人开发与客服。",
+   "risks": "LinkedIn自动化封号与规则收紧、收入平台期。",
+   "firstStep": "先读平台自动化规则，手工跑一轮外联验证话术再谈工具。",
+   "matchScore": 60,
+   "matchReason": "可复用自动化经验，但LinkedIn获客场景陌生且合规风险高。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "Solo100K / TrustMRR",
+    "grade": "A",
+    "url": "https://solo100k.com/en/cases/zenmode/"
+   }
+  },
+  {
+   "id": 299,
+   "boardId": 329,
+   "title": "PocketDPE：AI语音考官陪练飞行口试",
+   "what": "iPhone应用用AI语音考官陪学生飞行员练FAA口试，19.99美元/周、39.99/月、129.99/年。",
+   "moneyLogic": "考生为通过高 stakes 口试付高价订阅。",
+   "incomeEvidence": "TrustMRR经RevenueCat核验2026-12-17：MRR约7,600美元、310订阅、近30天约11,800美元、累计约31,700美元。",
+   "cost": "原文未披露启动资金；主要投入iOS开发与语音模型API。",
+   "timeCost": "原文未披露工时；单人开发与题库迭代。",
+   "risks": "市场小、AI答错、开发者自述重度用户API成本高于收入。",
+   "firstStep": "选一个你懂的口试/面试场景，列官方大纲做10题语音原型。",
+   "matchScore": 55,
+   "matchReason": "可复用AI陪练思路，但缺iOS与航空垂类知识。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/pocketdpe/"
+   }
+  },
+  {
+   "id": 300,
+   "boardId": 328,
+   "title": "Studizy：课件转学习页与测验",
+   "what": "把PDF、课件、笔记照片转学习页、测验与音频，9.99美元/月或34.99美元/年。",
+   "moneyLogic": "学生订阅解决整理资料与主动回忆需求，靠TikTok获客。",
+   "incomeEvidence": "TrustMRR经RevenueCat核验2026-12-17：MRR约11,200美元、约2,100订阅、近30天约18,200美元、累计约197,000美元；2026年8月4,677美元、11月20,086美元，季节波动大。",
+   "cost": "原文未披露启动成本；主要投入开发、应用商店与模型API。",
+   "timeCost": "原文未披露工时；单人开发运营推广。",
+   "risks": "学年季节性、学生流失、竞品多、TikTok渠道依赖。",
+   "firstStep": "用一份真实课件跑通转测验原型，找10名学生测完成率。",
+   "matchScore": 55,
+   "matchReason": "有AI工具链，但缺移动应用上架与学生获客经验。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts / TrustMRR",
+    "grade": "A",
+    "url": "https://theaireceipts.com/case-studies/studizy/"
+   }
+  },
+  {
+   "id": 301,
+   "boardId": 323,
+   "title": "MailCheap：低价Newsletter平台",
+   "what": "因beehiiv涨价用AI编码做的低价邮件通讯平台，19美元/月起，含编辑排期统计与自有域名发送。",
+   "moneyLogic": "创作者与小团队按发送量和名单规模订阅，卖点是比成熟平台便宜。",
+   "incomeEvidence": "TrustMRR经Stripe核验2026-12-12：MRR 4,726美元、144订阅、累计8,268美元。",
+   "cost": "创始人自述建造成本约4,000美元、运行约100美元/月。",
+   "timeCost": "原文未披露具体工时；单人开发与运营。",
+   "risks": "送达率与垃圾邮件、与成熟平台竞争；创始人有约43万X粉丝，无受众难复制冷启动。",
+   "firstStep": "访谈5位在用付费通讯工具的创作者，问清价格痛点与迁移门槛。",
+   "matchScore": 55,
+   "matchReason": "熟悉AI与内容运营，但缺大受众冷启动与邮件基础设施经验。",
+   "categoryId": 2,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "Webhunter / TrustMRR",
+    "grade": "A",
+    "url": "https://webhunter.io/en/stories/mailcheap"
+   }
+  },
+  {
+   "id": 302,
+   "boardId": 322,
+   "title": "Conductor：把本地财务软件封装成API与MCP",
+   "what": "单人把本地版QuickBooks Desktop封装为REST API与MCP，按每公司文件49美元/月收费，企业定制价。",
+   "moneyLogic": "垂直SaaS与集成商为接入客户本地财务数据付费，客户每新增一个公司文件自动多付49美元/月。",
+   "incomeEvidence": "TrustMRR经Stripe核验：2026-12-01 MRR 52,802美元、374订阅，近30天52,938美元，累计558,669美元；95%利润率为创始人自报。",
+   "cost": "原文未披露启动资金；主要投入为多年工程时间、合规与支持。",
+   "timeCost": "原文未披露工时；单人持续开发、维护与客户支持。",
+   "risks": "Intuit官方接口或规则变化、Windows COM边缘兼容、客户支持随规模增长、SOC2等合规成本。",
+   "firstStep": "列出一个你熟悉的本地软件，访谈3家潜在集成商是否愿为API付费。",
+   "matchScore": 55,
+   "matchReason": "可复用AI自动化与SEO经验，但财务软件集成与合规是全新技能树。",
+   "categoryId": 25,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "AlphaPengWang / TrustMRR",
+    "grade": "A",
+    "url": "https://alphapengwang.com/blog/conductor-trustmrr"
+   }
+  },
+  {
+   "id": 303,
+   "boardId": 337,
+   "title": "意大利美妆B2B媒体站挂牌",
+   "what": "2024年8月上线的美妆专业B2B媒体站，靠品牌赞助与咨询合同，约16个付费企业客户。",
+   "moneyLogic": "品牌为触达沙龙与专业人群付赞助与咨询费，合同多提前谈定。",
+   "incomeEvidence": "Empire Flippers挂牌披露月收入5,800美元、月利润4,900美元、2.4倍年利润；页面称平台数据质量分100，当前在售状态未确认。",
+   "cost": "挂牌要价139,700美元；迁移与接管成本原文未披露。",
+   "timeCost": "卖家每周20-30小时做内容、客户与商务。",
+   "risks": "前三客户占收入39%、合同转让需同意、站龄短、语言与本地商务门槛。",
+   "firstStep": "先确认挂牌状态并索要合同转让条款与近3月财务后台。",
+   "matchScore": 48,
+   "matchReason": "有内容站经验，但意大利语、美妆垂类与B2B销售全陌生。",
+   "categoryId": 8,
+   "issueDate": "2026-12-23",
+   "featured": false,
+   "source": {
+    "name": "WebsitesForSaleOnline / Empire Flippers",
+    "grade": "B",
+    "url": "https://websitesforsaleonline.com/deals/2026-12-08/08606e8f-30b7-42e3-b92b-a3cbc26f934b"
    }
   }
  ],
@@ -7286,6 +7667,30 @@
    "source": {
     "name": "明报",
     "url": "https://news.mingpao.com/ins/港聞/article/20261219/s00001/1797656083719/55歲男墮刷單網騙失250萬-警一周內接報30宗求職騙案"
+   }
+  },
+  {
+   "id": 58,
+   "boardId": 76,
+   "title": "任务兼职先垫付解锁收益",
+   "reason": "先给小额返利建立信任，再要求充值、交培训/设备费或押金解锁提现，是典型任务诈骗；正规雇主不会要你先付钱上班。",
+   "categoryId": null,
+   "issueDate": "2026-12-23",
+   "source": {
+    "name": "ScamBear / FTC",
+    "url": "https://scambear.app/en/articles/is-this-a-scam-job/"
+   }
+  },
+  {
+   "id": 59,
+   "boardId": 75,
+   "title": "AI赚钱课低价入口后高价教练升级",
+   "reason": "课程卖收入结果而非具体技能，低价课后升级到数万美元教练、代做店或许可证是FTC案件常见结构；只看大纲、总价与退款条款。",
+   "categoryId": 15,
+   "issueDate": "2026-12-23",
+   "source": {
+    "name": "Human Lantern / FTC",
+    "url": "https://humanlantern.com/blog/side-income/make-money-with-ai-course-scam"
    }
   }
  ]
