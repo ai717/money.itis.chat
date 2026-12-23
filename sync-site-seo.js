@@ -645,14 +645,7 @@ ${homeAlternates}    <lastmod>${today}</lastmod>
     <priority>0.7</priority>
   </url>\n`;
   });
-  dataZh.categories.forEach(cat => {
-    sitemapXml += `  <url>
-    <loc>${BASE}/?cat=${cat.id}</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>\n`;
-  });
+  // ?cat= 分类参数 URL 不进 sitemap：打开即首页、canonical 指首页，会被 GSC 判重复网页（2026-12-23 狗爸爸批准修复）
   sitemapXml += `</urlset>\n`;
   fs.writeFileSync(path.join(rootDir, 'sitemap.xml'), sitemapXml);
   console.log('✅ sitemap.xml 全量重建完毕');
