@@ -1,7 +1,7 @@
 window.FALLBACK_DATA_EN = {
   "site": "Money Project Library",
   "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
-  "exportedAt": "2026-12-20T10:40:00+08:00",
+  "exportedAt": "2026-12-23T10:40:00+08:00",
   "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
   "categories": [
     {
@@ -305,6 +305,13 @@ window.FALLBACK_DATA_EN = {
       "id": 21,
       "date": "2026-12-20",
       "projectCount": 14,
+      "warningCount": 2,
+      "status": "done"
+    },
+    {
+      "id": 22,
+      "date": "2026-12-23",
+      "projectCount": 17,
       "warningCount": 2,
       "status": "done"
     }
@@ -6309,7 +6316,7 @@ window.FALLBACK_DATA_EN = {
       "matchReason": "Directly reuse the AI automation pipeline and skill-pack accumulation; a content site can serve as a free directory for traffic.",
       "categoryId": 3,
       "issueDate": "2026-12-20",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "OPC Report",
         "grade": "A",
@@ -6600,6 +6607,380 @@ window.FALLBACK_DATA_EN = {
         "name": "Webhunter",
         "grade": "A",
         "url": "https://webhunter.io/en/stories/wormhole-app"
+      }
+    },
+    {
+      "id": 287,
+      "boardId": 335,
+      "title": "RightBlogger: Audience-First Blog Automation",
+      "what": "First build a blog audience, then automate keywords, briefs, drafts, images to WordPress publishing SaaS.",
+      "moneyLogic": "Bloggers, content teams, and agencies subscribe; Agency tier at $249/month, paying to save topic selection, writing, and publishing time.",
+      "incomeEvidence": "Founder self-reports ARR $350,000, ~$29,000 MRR, 50,000+ users, not payment-verified.",
+      "cost": "Original text discloses no amount; main investment is 15 years of audience building and partner development.",
+      "timeCost": "15 years of audience building, ongoing product iteration.",
+      "risks": "Audience building extremely slow, AI writing homogenization, model costs and SEO algorithm changes.",
+      "firstStep": "Turn high-traffic topics from existing site into minimum viable loop from keywords to drafts and use internally.",
+      "matchScore": 85,
+      "matchReason": "Chinese content sites and AI pipelines reusable, lacking English SEO audience.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": true,
+      "source": {
+        "name": "Indie Hackers",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/hitting-29k-mrr-by-building-an-audience-first-KxUy5Zjfn1hJTTGYrl47"
+      }
+    },
+    {
+      "id": 288,
+      "boardId": 333,
+      "title": "Caitlin's Etsy AI Wall Art Store",
+      "what": "Created AI wall art digital downloads during maternity leave, ran two Etsy shops focused on a single customer persona with bundled products.",
+      "moneyLogic": "Buyers pay for printable home decor files; digital files have zero marginal cost, bundles increase average order value.",
+      "incomeEvidence": "Author self-reported two shops' revenue exceeded 52,000 AUD from 2025-10 to 2026-10 (revenue not profit); first month 140, second month 4,700, August 2026 both shops 9,755 AUD.",
+      "cost": "Original did not disclose specific startup amount; main investments were listing fees, AI tools, and listing labor hours.",
+      "timeCost": "Original did not disclose hours; operated in fragmented maternity leave time, relied on automated delivery.",
+      "risks": "Etsy policy and copyright complaints, seasonality, AI image homogenization driving low-price competition.",
+      "firstStep": "Pick a customer persona, today create a bundle of same-style images and check Etsy listing prices.",
+      "matchScore": 85,
+      "matchReason": "AI content pipeline can be directly reused, only need to add Etsy operations and product selection.",
+      "categoryId": 3,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "Caitlin Goes Digital",
+        "grade": "C",
+        "url": "https://caitlingoesdigital.com/selling-digital-products-etsy-maternity-leave/"
+      }
+    },
+    {
+      "id": 289,
+      "boardId": 326,
+      "title": "kdpbook: AI Book Studio",
+      "what": "Write, illustrate, format, validate, and export interiors, covers, and EPUBs to Amazon KDP specs; $25/49/99 per month.",
+      "moneyLogic": "KDP self-publishers subscribe, using the tool to mass-produce compliant books; free calculator SEO plus paid ads for acquisition.",
+      "incomeEvidence": "TrustMRR verified via Stripe 2026-12-21: MRR $15,623, 540 subs, last 30 days $22,529, 86-day cumulative $31,773; 70% margin founder-reported, unverified.",
+      "cost": "Original did not disclose startup capital; main spend on dev, model APIs, and ad testing.",
+      "timeCost": "Original did not disclose hours; solo dev, ops, and iteration.",
+      "risks": "KDP rule changes and bans, AI book quality and copyright, ad and API costs compressing margins.",
+      "firstStep": "Use existing pipeline to make one low-content book, fully run KDP listing and compliance checks.",
+      "matchScore": 78,
+      "matchReason": "Can reuse AI content pipeline and SEO; lack KDP hands-on and English book market knowledge.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/blog/how-much-does-kdpbook-make/"
+      }
+    },
+    {
+      "id": 290,
+      "boardId": 336,
+      "title": "Motionvid: AI Video Motion Effects Tool",
+      "what": "Solo developer built AI video and motion effects generation tool in three weeks using Cursor, acquired users via YouTube, SEO, and AppSumo.",
+      "moneyLogic": "Subscription based on usage/quota; AppSumo lifetime deal brought one-time cash flow.",
+      "incomeEvidence": "Founder claims AppSumo brought $120,000, 100,000+ signups, MRR ~$7,000, unverified by payment data.",
+      "cost": "Founder claims ~$300 in tokens plus Cursor subscription.",
+      "timeCost": "Solo ~three weeks to build MVP, then continuous iteration.",
+      "risks": "Model cost metering, lifetime deal long-term fulfillment, acquisition randomness.",
+      "firstStep": "Build copy-to-keyframe animation prototype, test per-generation cost and export quality.",
+      "matchScore": 75,
+      "matchReason": "Familiar with AI toolchain and content production, can quickly validate similar small tools.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/quitting-his-job-to-grow-his-5-figure-mrr-portfolio-f7ccINEtSYC74PsaFH5i"
+      }
+    },
+    {
+      "id": 291,
+      "boardId": 331,
+      "title": "Levla: Habit Tracking + Idle RPG",
+      "what": "Complete habits to earn XP and gold to advance idle adventure, $6/mo, $50/yr, $100 lifetime.",
+      "moneyLogic": "Subscription and lifetime purchase, acquiring users via Meta ads.",
+      "incomeEvidence": "Founder claims late Oct 2026 monthly revenue near $20,000, ~90% from annual/lifetime prepaid, day-1 ROAS ~1.6-1.7x; not verified by payment platform.",
+      "cost": "Original did not disclose dev cost; developed over ~1 year, art assisted by cousin, ads self-reported at $8,000/mo.",
+      "timeCost": "Developed for ~1 year, then ongoing iteration and ad spend.",
+      "risks": "Ad dependency, prepaid non-recurring revenue, retention unverified, art single-point dependency.",
+      "firstStep": "Build minimal prototype of check-in for XP, test 7-day retention at small scale.",
+      "matchScore": 75,
+      "matchReason": "Has mini-game and AI production experience, can reuse gameplay and ops approach.",
+      "categoryId": 4,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "Clownfish / Starter Story",
+        "grade": "C",
+        "url": "https://clownfish101.com/en/chart/articles/levla-habit-rpg"
+      }
+    },
+    {
+      "id": 292,
+      "boardId": 330,
+      "title": "CaptureFlow: Asset-to-Social-Post Tool",
+      "what": "Converts videos, audio, files, and links into publishable social posts. Pro $49/month, team per seat $69/$99.",
+      "moneyLogic": "Creators and agencies subscribe per seat, paying to save transcription/rewriting/scheduling time.",
+      "incomeEvidence": "TrustMRR Stripe-verified 2026-12-17: MRR ~$4,900 but only 7 subscriptions, last 30 days ~$5,900, cumulative ~$34,300.",
+      "cost": "Original did not disclose startup cost; main investment in development and model APIs.",
+      "timeCost": "Original did not disclose hours; solo development and customer support.",
+      "risks": "High customer concentration, loss of one major client has large impact; long B2B sales cycle.",
+      "firstStep": "Use existing pipeline to turn one long video into a week of posts, find one creator to trial.",
+      "matchScore": 75,
+      "matchReason": "Highly aligned with content sites and AI pipelines, lacks B2B sales experience.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/captureflow/"
+      }
+    },
+    {
+      "id": 293,
+      "boardId": 334,
+      "title": "Unplugged: Paid Newsletter + Course Coaching",
+      "what": "Writes Substack newsletter after work, teaches creators to monetize newsletters; income includes memberships, courses, digital products, and coaching.",
+      "moneyLogic": "Creators pay for systematic methods, tool templates, and guided implementation.",
+      "incomeEvidence": "Author states Jan-Sep 2026 gross revenue $146,005; as of 2026-12-05 has 22,353 subscribers, 1,571 paid subscribers, subscription ARR ~$80,800.",
+      "cost": "Original did not disclose startup cost; Substack free to publish, platform takes 10% plus Stripe fees on paid.",
+      "timeCost": "Author states ~2 hours/day, accumulated ~two years.",
+      "risks": "Long accumulation cycle, sustained output required, platform and Stripe regional restrictions.",
+      "firstStep": "Pick a niche you can write consistently, publish 4 free newsletter issues first to test subscription conversion.",
+      "matchScore": 72,
+      "matchReason": "Content site experience reusable, but overseas audience and payment compliance are gaps.",
+      "categoryId": 15,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "Yana G.Y. / Unplugged",
+        "grade": "C",
+        "url": "https://www.yana-g-y.com/p/how-to-make-money-on-substack"
+      }
+    },
+    {
+      "id": 294,
+      "boardId": 324,
+      "title": "Leadverse: Social Media Help-Seeking Post Lead Tool",
+      "what": "After entering a product, continuously find people seeking help on social media and assist with DMs, only contacting those with existing needs.",
+      "moneyLogic": "SaaS subscription, including $19 tier and custom tier; users pay for precise leads.",
+      "incomeEvidence": "Founder claims cumulative gross revenue over $20,000, 130+ paying customers, MRR $3,300, not payment-verified.",
+      "cost": "Original text does not disclose amount; main investment ~1 month MVP labor and LLM calls, founder says LLM accounts for 90% of cost.",
+      "timeCost": "Spare time ~1 month for MVP, then continuous iteration and acquisition.",
+      "risks": "Platform DM and automation rules, lead quality, free trial abuse driving up model costs.",
+      "firstStep": "Pick a niche, manually organize 20 help posts to verify reply rate, then decide whether to automate.",
+      "matchScore": 70,
+      "matchReason": "Can reuse AI pipeline and content site acquisition experience, but need to build overseas social media operations.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/launching-countless-apps-until-one-gained-momentum-and-hit-3-3-k-mrr-U9btJ44RYRcAaukCqHoj"
+      }
+    },
+    {
+      "id": 295,
+      "boardId": 325,
+      "title": "Defilade: Solo AI-Assisted RTS Game",
+      "what": "Solo developer uses AI to assist with text, buildings, effects, art, and animation to make an RTS; Steam Early Access at $19.",
+      "moneyLogic": "Players buy the game outright; developer receives net revenue after Steam's cut.",
+      "incomeEvidence": "Third-party tracking estimates 61,000-65,000 copies sold in first few days at launch, gross revenue over $1 million, net estimated $580,000-680,000; all estimates, not official figures.",
+      "cost": "Original source did not disclose amount; main investment is solo development time and AI tools, core assets partly hand-crafted.",
+      "timeCost": "Original source did not disclose hours; solo full-cycle development and ongoing updates.",
+      "risks": "Early Access reception, AI disclosure controversy, hit not replicable, solo update pressure.",
+      "firstStep": "Create a playable demo or video feature of similar gameplay on DOIN to test Chinese player interest.",
+      "matchScore": 68,
+      "matchReason": "Have mini-game and AI pipeline experience, but Steam hardcore game publishing is a new domain.",
+      "categoryId": 5,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "SoftwareDevelopment.hu / Wccftech",
+        "grade": "B",
+        "url": "https://softwaredevelopment.hu/articles/defilade-ai-assisted-rts-steam-top/"
+      }
+    },
+    {
+      "id": 296,
+      "boardId": 327,
+      "title": "notis.ai: AI Assistant inside WhatsApp",
+      "what": "Convert voice, messages, emails, and screenshots into notes and tasks within WhatsApp, with free tier plus $13/$39/$99 plans.",
+      "moneyLogic": "Individual and professional users subscribe to organize fragmented information within their go-to chat app.",
+      "incomeEvidence": "TrustMRR verified via Stripe on 2026-12-17: MRR ~$12,800, 410 subscriptions, cumulative ~$254,000, ~17,000 users.",
+      "cost": "Original source did not disclose startup capital; main investment in development, APIs, and model calls.",
+      "timeCost": "Original source did not disclose hours; solo development and operations.",
+      "risks": "WhatsApp platform dependency, privacy compliance, ad acquisition costs undisclosed.",
+      "firstStep": "Build a minimal demo converting voice to structured tasks, get 5 people to trial for a week.",
+      "matchScore": 65,
+      "matchReason": "Fits AI automation, but WhatsApp ecosystem has weak synergy with existing business.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/notis-ai/"
+      }
+    },
+    {
+      "id": 297,
+      "boardId": 338,
+      "title": "Domain Flipping by Watching Daily Rankings: Most Sale Prices Are Low",
+      "what": "Use NameBio's public sales rankings to gauge domain liquidity; buy low, sell high relies on selection and holding, not just the day's highest price.",
+      "moneyLogic": "End-users and brands buy domains; sellers profit from the spread; platforms take commissions.",
+      "incomeEvidence": "NameBio records 2026-12-20: 513 sales above $100 totaling $240,609, average $469; another 2,442 sales below $100 totaling $37,129; highest KP3.com at $7,804.",
+      "cost": "Original text undisclosed; main investment is registration/renewal inventory and screening time.",
+      "timeCost": "Original text undisclosed; requires continuously monitoring rankings, inquiring prices, and managing inventory.",
+      "risks": "Renewal inventory accumulation, trademark disputes, poor liquidity, survivorship bias.",
+      "firstStep": "Compile the last 7 days of sales rankings, only tally suffixes and word categories you understand, then test with small amounts.",
+      "matchScore": 60,
+      "matchReason": "Can reuse data organization and content skills, but lacks domain trading and trademark risk control experience.",
+      "categoryId": 8,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "DNForum / NameBio",
+        "grade": "B",
+        "url": "https://www.dnforum.com/threads/240-609-in-sales-on-december-20th-kp3-com-sold-for-7-804.645518/"
+      }
+    },
+    {
+      "id": 298,
+      "boardId": 332,
+      "title": "ZenMode: Desktop LinkedIn Outreach Tool",
+      "what": "Runs on local IP for LinkedIn prospect filtering, connection requests, and follow-ups, priced at $49/119/189 per month.",
+      "moneyLogic": "B2B sellers subscribe to automated outreach, replacing manual prospecting and follow-up.",
+      "incomeEvidence": "TrustMRR verified 2026-12-04: last 30 days $1,492, MRR $1,573, 40 subscriptions, cumulative $11,571; 6-month monthly revenue fluctuates around $800-1,900.",
+      "cost": "Original did not disclose startup cost; main investment is desktop development and maintenance.",
+      "timeCost": "Original did not disclose hours; solo development and support.",
+      "risks": "LinkedIn automation bans and tightening rules, revenue plateau.",
+      "firstStep": "Read platform automation rules first, run a manual outreach round to validate scripts before building tool.",
+      "matchScore": 60,
+      "matchReason": "Can reuse automation experience, but LinkedIn acquisition scenario unfamiliar and compliance risk high.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "Solo100K / TrustMRR",
+        "grade": "A",
+        "url": "https://solo100k.com/en/cases/zenmode/"
+      }
+    },
+    {
+      "id": 299,
+      "boardId": 329,
+      "title": "PocketDPE: AI Voice Examiner for Flight Oral Exam Practice",
+      "what": "iPhone app uses AI voice examiner to help student pilots practice FAA oral exams, $19.99/week, $39.99/month, $129.99/year.",
+      "moneyLogic": "Test-takers pay high subscription fees to pass high-stakes oral exams.",
+      "incomeEvidence": "TrustMRR verified via RevenueCat 2026-12-17: MRR ~$7,600, 310 subscriptions, last 30 days ~$11,800, cumulative ~$31,700.",
+      "cost": "Original did not disclose startup capital; main investment in iOS development and voice model API.",
+      "timeCost": "Original did not disclose hours; solo development and question bank iteration.",
+      "risks": "Small market, AI errors, developer states heavy user API costs exceed revenue.",
+      "firstStep": "Pick an oral exam/interview scenario you know, list official outline, build 10-question voice prototype.",
+      "matchScore": 55,
+      "matchReason": "Can reuse AI practice concept, but lacks iOS and aviation vertical knowledge.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/pocketdpe/"
+      }
+    },
+    {
+      "id": 300,
+      "boardId": 328,
+      "title": "Studizy: Courseware to Study Pages & Quizzes",
+      "what": "Convert PDFs, courseware, and note photos into study pages, quizzes, and audio, $9.99/month or $34.99/year.",
+      "moneyLogic": "Student subscriptions address the need to organize materials and active recall, acquiring customers via TikTok.",
+      "incomeEvidence": "TrustMRR verified via RevenueCat on 2026-12-17: MRR ~$11,200, ~2,100 subscriptions, last 30 days ~$18,200, cumulative ~$197,000; Aug 2026 $4,677, Nov 2026 $20,086, high seasonal fluctuation.",
+      "cost": "Original text did not disclose startup costs; main investments in development, app store, and model APIs.",
+      "timeCost": "Original text did not disclose hours; solo development, operations, and promotion.",
+      "risks": "Academic year seasonality, student churn, many competitors, TikTok channel dependency.",
+      "firstStep": "Run a prototype converting a real piece of courseware into quizzes, find 10 students to test completion rate.",
+      "matchScore": 55,
+      "matchReason": "Has AI toolchain, but lacks mobile app publishing and student acquisition experience.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts / TrustMRR",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/studizy/"
+      }
+    },
+    {
+      "id": 301,
+      "boardId": 323,
+      "title": "MailCheap: Low-cost Newsletter Platform",
+      "what": "Built with AI coding after beehiiv price hikes, a low-cost email newsletter platform starting at $19/month, including editing, scheduling, analytics, and custom domain sending.",
+      "moneyLogic": "Creators and small teams subscribe based on send volume and list size; the selling point is being cheaper than established platforms.",
+      "incomeEvidence": "TrustMRR verified via Stripe on 2026-12-12: MRR $4,726, 144 subscribers, cumulative $8,268.",
+      "cost": "Founder states build cost ~$4,000, running cost ~$100/month.",
+      "timeCost": "Original did not disclose specific hours; solo development and operations.",
+      "risks": "Deliverability and spam issues, competition with established platforms; founder has ~430k X followers, hard to replicate cold start without audience.",
+      "firstStep": "Interview 5 creators using paid newsletter tools to understand price pain points and migration barriers.",
+      "matchScore": 55,
+      "matchReason": "Familiar with AI and content operations, but lacks cold-start experience with large audiences and email infrastructure.",
+      "categoryId": 2,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "Webhunter / TrustMRR",
+        "grade": "A",
+        "url": "https://webhunter.io/en/stories/mailcheap"
+      }
+    },
+    {
+      "id": 302,
+      "boardId": 322,
+      "title": "Conductor: Wrapping Local Accounting Software into API and MCP",
+      "what": "Solo developer wraps local QuickBooks Desktop into REST API and MCP, charging $49/month per company file, enterprise custom pricing.",
+      "moneyLogic": "Vertical SaaS and integrators pay to access clients' local accounting data; clients automatically pay an additional $49/month for each new company file added.",
+      "incomeEvidence": "TrustMRR verified via Stripe: Dec 1, 2026 MRR $52,802, 374 subscriptions, last 30 days $52,938, cumulative $558,669; 95% profit margin self-reported by founder.",
+      "cost": "Original text does not disclose startup capital; main investment is years of engineering time, compliance, and support.",
+      "timeCost": "Original text does not disclose hours; solo continuous development, maintenance, and customer support.",
+      "risks": "Intuit official API or rule changes, Windows COM edge compatibility, customer support scaling with growth, SOC2 and other compliance costs.",
+      "firstStep": "List a local software you know well, interview 3 potential integrators on whether they'd pay for an API.",
+      "matchScore": 55,
+      "matchReason": "Can reuse AI automation and SEO experience, but accounting software integration and compliance are entirely new skill trees.",
+      "categoryId": 25,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "AlphaPengWang / TrustMRR",
+        "grade": "A",
+        "url": "https://alphapengwang.com/blog/conductor-trustmrr"
+      }
+    },
+    {
+      "id": 303,
+      "boardId": 337,
+      "title": "Italian Beauty B2B Media Site Listed for Sale",
+      "what": "Beauty-focused B2B media site launched in August 2024, earning from brand sponsorships and consulting contracts, with approximately 16 paying enterprise clients.",
+      "moneyLogic": "Brands pay sponsorship and consulting fees to reach salons and professionals; contracts are mostly negotiated in advance.",
+      "incomeEvidence": "Empire Flippers listing discloses monthly revenue of $5,800, monthly profit of $4,900, 2.4x annual profit; page states platform data quality score of 100, current for-sale status unconfirmed.",
+      "cost": "Listing asking price $139,700; migration and takeover costs not disclosed in original.",
+      "timeCost": "Seller spends 20-30 hours per week on content, clients, and business development.",
+      "risks": "Top 3 clients account for 39% of revenue, contract assignment requires consent, short site history, language and local business barriers.",
+      "firstStep": "First confirm listing status and request contract assignment terms and last 3 months of financial backend data.",
+      "matchScore": 48,
+      "matchReason": "Has content site experience, but Italian language, beauty niche, and B2B sales are all unfamiliar.",
+      "categoryId": 8,
+      "issueDate": "2026-12-23",
+      "featured": false,
+      "source": {
+        "name": "WebsitesForSaleOnline / Empire Flippers",
+        "grade": "B",
+        "url": "https://websitesforsaleonline.com/deals/2026-12-08/08606e8f-30b7-42e3-b92b-a3cbc26f934b"
       }
     }
   ],
@@ -7286,6 +7667,30 @@ window.FALLBACK_DATA_EN = {
       "source": {
         "name": "Ming Pao",
         "url": "https://news.mingpao.com/ins/港聞/article/20261219/s00001/1797656083719/55歲男墮刷單網騙失250萬-警一周內接報30宗求職騙案"
+      }
+    },
+    {
+      "id": 58,
+      "boardId": 76,
+      "title": "Task Part-time: Pay Upfront to Unlock Earnings",
+      "reason": "First give small rebates to build trust, then require recharging, paying training/equipment fees or deposits to unlock withdrawal — this is a typical task scam; legitimate employers won't ask you to pay money upfront to work.",
+      "categoryId": null,
+      "issueDate": "2026-12-23",
+      "source": {
+        "name": "ScamBear / FTC",
+        "url": "https://scambear.app/en/articles/is-this-a-scam-job/"
+      }
+    },
+    {
+      "id": 59,
+      "boardId": 75,
+      "title": "AI money-making course low-price entry then high-price coach upsell",
+      "reason": "Course sells income results not specific skills; low-price course then upsells to tens of thousands of dollars coaching, done-for-you stores or licenses is common FTC case structure; only check syllabus, total price and refund terms.",
+      "categoryId": 15,
+      "issueDate": "2026-12-23",
+      "source": {
+        "name": "Human Lantern / FTC",
+        "url": "https://humanlantern.com/blog/side-income/make-money-with-ai-course-scam"
       }
     }
   ]
