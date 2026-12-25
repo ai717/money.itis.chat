@@ -1,7 +1,7 @@
 window.FALLBACK_DATA = {
   "site": "搞钱项目库",
   "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
-  "exportedAt": "2026-12-23T10:40:00+08:00",
+  "exportedAt": "2026-12-25T10:40:00+08:00",
   "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
   "categories": [
     {
@@ -313,6 +313,13 @@ window.FALLBACK_DATA = {
       "date": "2026-12-23",
       "projectCount": 17,
       "warningCount": 2,
+      "status": "done"
+    },
+    {
+      "id": 23,
+      "date": "2026-12-25",
+      "projectCount": 14,
+      "warningCount": 3,
       "status": "done"
     }
   ],
@@ -6624,7 +6631,7 @@ window.FALLBACK_DATA = {
       "matchReason": "中文内容站与AI流水线可复用，缺英文SEO受众。",
       "categoryId": 2,
       "issueDate": "2026-12-23",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "Indie Hackers",
         "grade": "C",
@@ -6981,6 +6988,314 @@ window.FALLBACK_DATA = {
         "name": "WebsitesForSaleOnline / Empire Flippers",
         "grade": "B",
         "url": "https://websitesforsaleonline.com/deals/2026-12-08/08606e8f-30b7-42e3-b92b-a3cbc26f934b"
+      }
+    },
+    {
+      "id": 304,
+      "boardId": 350,
+      "title": "Northbound Publishing：Threads引流卖模板与提示词包双店",
+      "what": "Gumroad卖Notion模板、Claude工作流与AI提示词等20+单品，均价约47美元；Stan卖高价捆绑包；Threads双账号每日发帖引流，Claude+Buffer半自动排期，不投广告。",
+      "moneyLogic": "买家为模板、工作流、提示词单品与高价捆绑包付费；2026年11月平台/支付/工具成本约3,100美元（税前）。",
+      "incomeEvidence": "作者自述：2023年10月首月376美元（8单）；2024年月入约1,800–3,500美元；2025年双店月入多在6,000–11,000美元；2026年11月Gumroad 12,596美元（275单）+Stan 22,460美元，双店约35,000美元，较9月–10月初高峰回落约四成；前期约15个月零收入。未经独立核实。",
+      "cost": "原文未披露启动成本；主要为电脑、网络及Notion、Claude、Buffer、Gumroad、Stan等工具订阅（估算每月几十至几百美元，非原文数据）。",
+      "timeCost": "作者自述2024年约50小时/周；现在普通周约6小时、发布周约15小时。",
+      "risks": "平台规则与手续费、Threads算法、数字产品易抄袭；自述未经审计；约15个月零收入期现金流压力；月入波动大。",
+      "firstStep": "在Gumroad上架1款Notion或AI提示词数字产品并定价，同时开Threads每日发1条有用内容带产品链接，先跑通首单。",
+      "matchScore": 86,
+      "matchReason": "中文内容站、小游戏与AI自动化与数字产品制作、Threads引流契合，但需承担平台依赖与前期无收入周期。",
+      "categoryId": 3,
+      "issueDate": "2026-12-25",
+      "featured": true,
+      "source": {
+        "name": "Medium作者Northbound Publishing自述",
+        "grade": "C",
+        "url": "https://medium.com/@northboundpublishing/how-much-do-digital-products-really-make-i-went-from-376-to-12-596-a-month-fce19abe1d9c"
+      }
+    },
+    {
+      "id": 305,
+      "boardId": 340,
+      "title": "Lockie：14个Claude SEO技能包一次性售卖",
+      "what": "卖Claude Code SEO技能包：14个技能、28个Python脚本、57个模板、72份参考笔记，构建AI SEO内容流水线；现价25欧元，2026-12-25后调至99欧元。",
+      "moneyLogic": "站长、内容站运营者与自由职业者付费，省去自摸Claude提示词、脚本与SEO模板的时间。",
+      "incomeEvidence": "Print Cash With AI的TrustMRR/Polar核验：截至2026-12-08累计843美元，近30天462美元；10月245美元、11月462美元、12月当时136美元。",
+      "cost": "原文未披露；估算仅需电脑与Claude账号，每月几十至上百元人民币（估算，非原文数据）。",
+      "timeCost": "原文未披露；估算初期数小时部署，后续每周1-3小时维护与产出。",
+      "risks": "数字文件易复制分享；免费包竞争；Claude变化致脚本失效需维护；一次性小额销售依赖持续获客。",
+      "firstStep": "查看技能包详情与定价，先用模板自建Claude SEO内容流水线原型，在已有内容站试点验证后再决定购买或自制。",
+      "matchScore": 85,
+      "matchReason": "已有中文内容站与AI自动化流水线，可直接复用SEO脚本与模板做站群内容。",
+      "categoryId": 3,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Print Cash With AI（TrustMRR核验数据）",
+        "grade": "A",
+        "url": "https://www.printcashwithai.com/stacks/seo-skills-pack-for-claude-code-lockie/"
+      }
+    },
+    {
+      "id": 306,
+      "boardId": 347,
+      "title": "《点点合数》：AI做的微信小游戏，作者自述9天流量主收入26.26元",
+      "what": "AI开发的微信小游戏，接入流量主激励视频广告；累计用户1,038人，日活跃个位数到20人左右。",
+      "moneyLogic": "广告主向微信付费投激励视频，流量主按播放向开发者分成；用户看广告换游戏资源。",
+      "incomeEvidence": "作者自述：2026年11月15-23日9天流量主累计26.26元，昨日3.24元，近7日18.31元；累计用户1,038人，11月23日活跃20人、新增5人。未经第三方核实。",
+      "cost": "原文未披露；估算个人电脑与免费/低成本AI工具可接近零，模型额度等首月数十至数百元人民币（估算）。",
+      "timeCost": "原文未披露；估算初期每天数小时至十几小时，后期每周数小时维护。",
+      "risks": "9天仅26.26元、日均不足3元；冷启动弱、日活跃仅20人；流量主结算、广告单价与审核政策波动。",
+      "firstStep": "查微信小游戏流量主接入与审核要求，在DOIN调研同类AI小游戏，用1天列MVP功能与工时。",
+      "matchScore": 82,
+      "matchReason": "有DOIN小游戏门户与AI工具经验高度契合，但收益极低、冷启动弱。",
+      "categoryId": 5,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "V2EX作者自述帖",
+        "grade": "C",
+        "url": "https://s.v2ex.com/t/1259523"
+      }
+    },
+    {
+      "id": 307,
+      "boardId": 344,
+      "title": "ContextBolt：把社交收藏与SEO数据接入AI Agent，创始人自述9月MRR约653美元",
+      "what": "把X、Reddit、LinkedIn收藏与实时SEO数据经MCP接入Claude、Cursor等Agent，用于选题、竞品研究与自动化写作；SEO版35美元/月，7天试用。",
+      "moneyLogic": "创作者、独立开发者与内容运营者订阅，省去手动复制与多工具切换，在Agent里直接调用SEO数据与收藏库。",
+      "incomeEvidence": "创始人自述：2026年5月上线MRR 47美元，6月底约250美元，7月底约500美元，9月约653美元、付费用户刚过50个。非第三方审计。",
+      "cost": "原文未披露；估算域名10-60美元/年、托管5-50美元/月、SEO数据API 0-100美元/月，首月约20-200美元（估算）。",
+      "timeCost": "原文未披露；估算前期每周10-20小时持续2-4周，上线后每周3-8小时。",
+      "risks": "自述未核实；依赖平台数据接口与政策；MCP生态早期教育成本高；35美元/月中文付费意愿未知。",
+      "firstStep": "读完整访谈记录获客与定价，查MCP文档，整理站内选题库用模型生成测试内容验证流水线。",
+      "matchScore": 80,
+      "matchReason": "中文内容站、小游戏门户与AI流水线经验与内容选题复用方向高度契合。",
+      "categoryId": 2,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "99 Helpers创始人访谈",
+        "grade": "C",
+        "url": "https://99helpers.com/makers/contextbolt"
+      }
+    },
+    {
+      "id": 308,
+      "boardId": 348,
+      "title": "Cyber Corsairs：AI生产力Newsletter靠广告与付费推荐变现",
+      "what": "2023年9月上线AI工具与生产力Newsletter，靠广告网络、私下赞助、Boosts付费推荐、高级订阅变现，后延伸第二份通讯与代运营agency；增长主要靠付费买量，4人兼职团队。",
+      "moneyLogic": "广告主为曝光付费，读者为Boosts推荐与高级订阅付费，代运营客户付服务费。",
+      "incomeEvidence": "运营者自报（beehiiv官方博客案例，平台利益相关、未独立审计）：2024年1月月入约3,500美元，6月约11,000美元，7月约16,600美元；2024年1月至8月7个月累计约65,000美元且称盈利；订阅者从约4,000增至5万以上。",
+      "cost": "原文未披露；估算beehiiv订阅、域名与邮件发送每月十几到几十美元，付费买量另计（估算）。",
+      "timeCost": "原文未披露；估算4人兼职分担选题、写作、AI生产与买量，每周数小时至数十小时。",
+      "risks": "平台案例利益相关、自报未核实；依赖付费买量；平台政策与广告网络调整；高级订阅与代运营可持续性未验证。",
+      "firstStep": "注册通讯平台选AI工具垂直主题，用现有流水线产首期中文通讯，在现有渠道试水不投买量，看订阅转化。",
+      "matchScore": 78,
+      "matchReason": "中文内容站与AI内容生产经验契合，但收入自述且依赖付费买量。",
+      "categoryId": 7,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "beehiiv官方博客案例",
+        "grade": "B",
+        "url": "https://www.beehiiv.com/blog/case-study-cyber-corsairs"
+      }
+    },
+    {
+      "id": 309,
+      "boardId": 352,
+      "title": "SuperX：X爆款帖拆解增长工具，创始人自述约650个付费客户",
+      "what": "X增长工具（Web App+Chrome扩展）：找同赛道爆款帖、拆解传播规律、生成自有版本并做数据分析。",
+      "moneyLogic": "X创作者、独立开发者与账号运营者订阅，39美元/月、7天试用，为提升内容表现与粉丝增长付费。",
+      "incomeEvidence": "创始人自述：2025年7月上线首日MRR 1,000美元，访谈时MRR约23,000美元、约650个付费客户、月增长20-25%、7天试用约30%转付费。未经第三方核实。",
+      "cost": "原文未披露启动总成本；披露X API每月最大成本约2,000-3,000美元，广告累计约5,000美元。",
+      "timeCost": "原文未披露每日投入；自述上线前重构约7个月，粉丝从900涨到40K。",
+      "risks": "自述未核实；X API月成本2,000-3,000美元且政策变动风险；95%用户来自有机内容渠道单一；易被大型社媒工具复制。",
+      "firstStep": "选3-5个同赛道账号，收集过去30天互动最高的10条帖子拆规律，用AI生成3条自有版本发布验证。",
+      "matchScore": 76,
+      "matchReason": "中文内容站、小游戏与AI流水线契合，但X API成本高、平台依赖强。",
+      "categoryId": 24,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers创始人访谈",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/hitting-23k-mrr-in-six-months-after-five-failures-4d64o9ev4AXXhX9ogHQQ"
+      }
+    },
+    {
+      "id": 310,
+      "boardId": 345,
+      "title": "提醒猫：微信陪伴式提醒记账+小红书虚拟商品自动发货，页面称单链接估算流水52万+元",
+      "what": "微信发消息描述待办或花销，系统自动记账并到点催办；同时对接小红书虚拟商品自动发货。页面为二次拆解汇总。",
+      "moneyLogic": "用户为提醒记账服务与虚拟商品付费，24.9元起，买便捷记录催办与即时自动发货。",
+      "incomeEvidence": "页面称商品24.9元起、已售2.1万+单，按最低档估算单链接流水52万+元，近30天新增3,500+好评；流水为页面估算，非平台核验。",
+      "cost": "原文未披露；需微信服务号/小程序认证、服务器域名、AI模型调用与开发人力（估算）。",
+      "timeCost": "原文未披露；需持续处理微信消息、订单售后、上架与提醒规则维护（估算）。",
+      "risks": "虚拟商品与微信接口合规、售后压力、小红书平台规则；流水为估算非核验，实际收入可能不达预期。",
+      "firstStep": "注册微信服务号或小程序，梳理记账对话与小红书发货链路，用低成本AI模型搭最小版本测试。",
+      "matchScore": 76,
+      "matchReason": "中文内容站、DOIN与AI流水线经验与微信提醒+自动发货需求匹配度较高。",
+      "categoryId": 3,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "blog.bnoai.com小红书商品盘点",
+        "grade": "C",
+        "url": "https://blog.bnoai.com/docs/get-money/commerce/xiaohongshu/xhs-virtual-product-52w-three-new-plays-30-directions"
+      }
+    },
+    {
+      "id": 311,
+      "boardId": 346,
+      "title": "闲鱼AI软件定制接单：作者自述70天成交约6万元（含订金与未付尾款），投流超1.3万元",
+      "what": "闲鱼接小程序、网页、脚本定制单，全部靠AI生成代码，本人做需求拆解、报价、沟通与验收；小单攒评价，大单撑成交额。",
+      "moneyLogic": "闲鱼买家付定金/尾款、部分微信转账，为定制小程序、网页或脚本付服务费。",
+      "incomeEvidence": "作者自述：70天总成交额约6万元（含订金与未付尾款，非净利润）；闲鱼60多笔付款约4万元+微信约2万元；投流1.3万多元，AI额度另计；AI自动接待成交率约5%，人工加微信约29%；11月18日老号文案违规全店下架评价归零，新号单咨询成本从20多元涨到约40元，十几个3,000元以上大单无一成交；灰色需求近半须拒接。非第三方核实。",
+      "cost": "原文未披露启动总成本；披露投流1.3万多元、AI额度另计，启动至少1.3万元以上（估算口径）。",
+      "timeCost": "原文未披露；估算每天数小时做需求拆解、AI生成、沟通与验收。",
+      "risks": "平台违规下架评价归零；新号获客成本上升；灰色需求近半；6万元非净利；大单流失；不会写代码靠AI交付验收风险。",
+      "firstStep": "在闲鱼搜小程序/脚本定制看同行标价与需求，选能用AI生成验收的小品类，先发1-2个小单测咨询量。",
+      "matchScore": 74,
+      "matchReason": "熟悉AI工具与流水线与AI代写代码接单相关，但净利未披露、平台与获客风险高。",
+      "categoryId": 23,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Baiya Lab整理生财有术原帖（作者rick）",
+        "grade": "C",
+        "url": "https://baiyalab.com/sidehustle/cases/xianyu-ai-custom-software-70-days/"
+      }
+    },
+    {
+      "id": 312,
+      "boardId": 341,
+      "title": "Landy AI：AI Agent生成带线索收集的落地页，核验MRR约7,400美元",
+      "what": "AI Agent调研受众、写文案、生成并发布落地页，内置线索收集、数据分析与A/B测试。",
+      "moneyLogic": "用户按月订阅27/47/97美元/月，另有一次性额度包，为省搭建与文案成本、直接获客付费。",
+      "incomeEvidence": "TrustMRR/Polar核验：2026-12-24 MRR约7,400美元，活跃订阅240个，累计约152,000美元，近12个月约132,000美元，2026-02峰值月收入约13,800美元后下滑。卖家自述近12个月净利润72,900美元、每周运营少于5小时，为非支付核验数字。",
+      "cost": "原文未披露；估算域名、服务器与AI模型额度，小规模每月几十至数百美元（估算）。",
+      "timeCost": "原文未披露具体工时；卖家自述每周少于5小时（非核验）。",
+      "risks": "收入自2026-02峰值13,800美元/月下滑至约7,400美元/月；净利润与工时自述未核验；AI内容版权与准确性；模型与渠道成本政策。",
+      "firstStep": "看完整案例与核验截图，用同类工具做一页落地页接线索收集，小规模测转化再决定复制。",
+      "matchScore": 72,
+      "matchReason": "与AI工具、自动化流水线及内容生产匹配，但收入下滑需谨慎。",
+      "categoryId": 2,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts（TrustMRR核验数据）",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/landy-ai/"
+      }
+    },
+    {
+      "id": 313,
+      "boardId": 342,
+      "title": "SiteJourney无代码AI建站，TrustMRR核验2026-12-24 MRR约7,700美元",
+      "what": "无代码AI建站，约60秒生成网站；Pro 19美元/月、Super 49美元/月。",
+      "moneyLogic": "个人建站者、小微企业与独立开发者订阅，为免代码快速上线付费。",
+      "incomeEvidence": "TrustMRR/Stripe核验：2026-12-24 MRR约7,700美元，订阅530个，累计约79,400美元；2026-08月收入峰值约12,300美元后下滑。",
+      "cost": "原文未披露；估算域名10–30美元/年、托管5–20美元/月、AI API按量，早期每月数十美元（估算）。",
+      "timeCost": "原文未披露；估算每周3–6小时内容与获客，初期搭建1–2天。",
+      "risks": "AI建站同质化；获客成本上升；收入自2026-08峰值约12,300美元/月下滑至约7,700美元；API成本波动。",
+      "firstStep": "读完整案例对比两档定价，用低成本AI建站工具搭演示站验证约60秒生成，在内容站发测评看付费意愿。",
+      "matchScore": 66,
+      "matchReason": "熟悉AI工具与流水线、模型内容生产，但收入下滑、获客成本未知。",
+      "categoryId": 9,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts（TrustMRR核验数据）",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/sitejourney/"
+      }
+    },
+    {
+      "id": 314,
+      "boardId": 339,
+      "title": "Senja客户评价收集工具：创始人自述2025年11月ARR约100万美元、MRR约83000美元（非审计口径）",
+      "what": "收集文字/视频客户评价并嵌入网站或生成Wall of Love墙页；Free、Starter 29美元/月、Pro 59美元/月，免费版限15条评价。",
+      "moneyLogic": "网站所有者、内容站、SaaS与独立开发者订阅，用真实评价提升可信度与转化；超15条或需高级功能升级付费。",
+      "incomeEvidence": "创始人公开月报与访谈自述（非支付审计）：2025年11月ARR约100万美元，MRR约83000美元，付费客户3000+；重做onboarding后激活率由低于15%升至约40%。",
+      "cost": "原文未披露；估算域名、托管与开发工具约数百美元/年起，直接用Senja付费档29美元/月起。",
+      "timeCost": "原文未披露；估算每天1–3小时基础运营，初期搭建与onboarding优化每周数至十余小时。",
+      "risks": "自述未审计；评价工具竞争强、门槛不高；免费版限15条转化依赖规模；隐私与评价内容版权合规。",
+      "firstStep": "免费注册测收集与嵌入15条评价流程，在高流量页面嵌Wall of Love看转化，并调研竞品与中文付费意愿。",
+      "matchScore": 62,
+      "matchReason": "中文内容站与AI自动化部分契合，但海外SaaS订阅迁移不确定。",
+      "categoryId": 4,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Silicon Byway",
+        "grade": "B",
+        "url": "https://siliconbyway.com/senja-bootstrap-83k-mrr-build-in-public/"
+      }
+    },
+    {
+      "id": 315,
+      "boardId": 351,
+      "title": "Empire Flippers #97415 德国移居英文信息站，挂牌口径年收入162,840美元年利润120,852美元，要价157,114美元",
+      "what": "面向德国移居者的英文信息站（保险、银行、税务、住房）；联盟佣金约59%、自有信息产品与cohort课程约37%、YouTube广告约4%；资产含8.8万YouTube订阅、1.7万邮件列表、4.2万Instagram粉丝及欧盟商标。",
+      "moneyLogic": "读者经联盟链接买保险银行服务付佣金，买信息产品与cohort课程，YouTube广告分成；买家买流量、邮件列表、粉丝与商标资产。",
+      "incomeEvidence": "经纪核验标注：年收入162,840美元，年利润120,852美元，月均利润10,071美元，利润率74.2%；要价157,114美元约1.3倍年利润，2026-12-07由195,054美元降价。",
+      "cost": "买入成本即要价157,114美元，另需尽调与交接费用（原文未披露）。",
+      "timeCost": "卖家每周约10小时（两人合计）；估算买方维护每周5-10小时。",
+      "risks": "1.3倍低于同类中位约2.5倍需核查；已停更YouTube且出售期不恢复营销；联盟佣金占约59%政策风险；30天交接短；经纪数字需自行核实。",
+      "firstStep": "看挂牌细节，列可复用的AI内容流水线与DOIN运营经验，评估迁移到德国移居英文站场景。",
+      "matchScore": 60,
+      "matchReason": "熟悉中文内容站与AI流水线可类比，但英文海外受众与停更流量风险需核实。",
+      "categoryId": 8,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Acquisiteur转录Empire Flippers挂牌",
+        "grade": "B",
+        "url": "https://acquisiteur.com/deal/13-6k-per-month-affiliate-site-in-the-information-niche-97415"
+      }
+    },
+    {
+      "id": 316,
+      "boardId": 343,
+      "title": "Stampa：iPhone照片转邮票风拼贴App，RevenueCat核验MRR 388美元",
+      "what": "iPhone上把照片转邮票风切图做手账拼贴页，支持16种语言，端侧处理、无广告；月付6.99/14.99美元、年付39.99美元、终身买断19.99–39.99美元。",
+      "moneyLogic": "用户订阅或买断解锁模板、高级滤镜与限制，为手账与社媒素材付费。",
+      "incomeEvidence": "RevenueCat核验（2026-12-22更新）：MRR 388美元，近28天收入205美元，28天MRR增长-28.7%。",
+      "cost": "原文未披露；估算iPhone与Apple开发者账号约99美元/年，端侧处理服务器成本极低，初期几百美元以内。",
+      "timeCost": "原文未披露；估算每周5–10小时更新模板、修Bug与推广。",
+      "risks": "MRR近28天下降28.7%；端侧限制复杂AI编辑、玩法易复制；仅iOS受审核与佣金影响；多语言本地化转化未知。",
+      "firstStep": "下载研究滤镜与拼贴交互及竞品定价，用AI图像工作流做iPhone原型，在内容站发试用文测付费意愿。",
+      "matchScore": 58,
+      "matchReason": "与内容站、小游戏门户及AI内容生产契合，可低成本出海尝试，但收入小且下降。",
+      "categoryId": 4,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "What's The App（RevenueCat核验数据）",
+        "grade": "A",
+        "url": "https://www.whatsthe.app/stampa"
+      }
+    },
+    {
+      "id": 317,
+      "boardId": 349,
+      "title": "垂直农业播客：不按下载量卖13周季包赞助",
+      "what": "外行创办垂直农业播客访谈专家，不按CPM卖广告，把赞助打包成13周季包卖给B2B企业；赞助多来自嘉宾转介绍，兼职运营。",
+      "moneyLogic": "B2B企业买13周季包触达垂直专业听众，视为参展替代；首单约9000美元约等于半个展位费。",
+      "incomeEvidence": "自述：3年多超110集，赞助累计8万美元以上，折算约727美元/集；单集约2000下载，按25美元CPM仅约50美元/集；首单约9000美元在首集发布前签下。非独立审计。",
+      "cost": "原文未披露；估算录音设备、托管域名与编辑软件，几百至一两千美元（估算）。",
+      "timeCost": "原文未披露；估算兼职每周数小时至十几小时联络、录制、剪辑与发布。",
+      "risks": "依赖B2B预算与展会替代需求；获客靠嘉宾转介绍单一；单集约2000下载规模有限；自述未核实、续约率未披露。",
+      "firstStep": "选中文小众垂直领域列5-10位访谈对象，先录试点并向1家B2B企业推13周季包赞助。",
+      "matchScore": 55,
+      "matchReason": "中文内容站与AI生产经验可复制小众播客+B2B季包模式，但海外案例且收入自述。",
+      "categoryId": 14,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "eBizFacts转述Side Hustle Nation访谈",
+        "grade": "C",
+        "url": "https://ebizfacts.com/harry-duran-vertical-farming-podcast-80k-revenue/"
       }
     }
   ],
@@ -7691,6 +8006,42 @@ window.FALLBACK_DATA = {
       "source": {
         "name": "Human Lantern / FTC",
         "url": "https://humanlantern.com/blog/side-income/make-money-with-ai-course-scam"
+      }
+    },
+    {
+      "id": 60,
+      "boardId": 79,
+      "title": "刷单返利秒结到账：小额返利后垫付超2万元无法提现",
+      "reason": "东莞大朗警方通报：受害人被操作简单、秒结到账广告吸引，小额刷单返利到账后加大投入超2万元，随后以任务未完成拒绝返利。警方提醒凡要求先垫资、充值做任务的基本都是骗局。",
+      "categoryId": null,
+      "issueDate": "2026-12-25",
+      "source": {
+        "name": "凤凰网广东东莞（来源：东莞市公安局）",
+        "url": "http://dongguan.ifeng.com/c/8yZiyiQMkvZ"
+      }
+    },
+    {
+      "id": 61,
+      "boardId": 78,
+      "title": "求职试岗垫付：小额退款建信任后诱导大额转账",
+      "reason": "以优质岗位和试岗考核为名，先小额垫付订酒店并快速退款建立信任，再要求垫付购票、制造账户异常，诱导向认证专用账户转账。凡入职前要求垫付的都是诈骗。",
+      "categoryId": null,
+      "issueDate": "2026-12-25",
+      "source": {
+        "name": "凤凰网大风号转厦门日报",
+        "url": "https://feng.ifeng.com/c/8z5JHv0SEjE"
+      }
+    },
+    {
+      "id": 62,
+      "boardId": 77,
+      "title": "AI短剧/漫剧副业培训：先收培训费再层层加码",
+      "reason": "以零基础、稳接单、月入数千引流，先收499-7,860元等培训费，再以授权、接单权限、合伙人等名义层层加码；多起法院判例认定宣传与实际不符或涉嫌诈骗。凡先交培训费才让接单的，一律不碰。",
+      "categoryId": 10,
+      "issueDate": "2026-12-25",
+      "source": {
+        "name": "香港01转羊城晚报",
+        "url": "https://global.hk01.com/%E7%83%AD%E7%88%86%E8%AF%9D%E9%A2%98/60419946/%E5%85%BC%E8%81%8C%E5%88%B6%E4%BD%9Cai%E7%9F%AD%E5%89%A7%E6%BC%AB%E5%89%A7%E8%BD%BB%E6%9D%BE%E6%9C%88%E5%85%A5%E6%95%B0%E5%8D%83-%E5%B0%8F%E5%BF%83%E8%AF%AF%E5%A0%95%E9%AA%97%E5%B1%80-%E5%A4%A6%E5%AD%A6%E7%94%9F%E4%B9%9F%E4%B8%AD%E6%8B%9B"
       }
     }
   ]

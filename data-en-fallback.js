@@ -1,7 +1,7 @@
 window.FALLBACK_DATA_EN = {
   "site": "Money Project Library",
   "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
-  "exportedAt": "2026-12-23T10:40:00+08:00",
+  "exportedAt": "2026-12-25T10:40:00+08:00",
   "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
   "categories": [
     {
@@ -313,6 +313,13 @@ window.FALLBACK_DATA_EN = {
       "date": "2026-12-23",
       "projectCount": 17,
       "warningCount": 2,
+      "status": "done"
+    },
+    {
+      "id": 23,
+      "date": "2026-12-25",
+      "projectCount": 14,
+      "warningCount": 3,
       "status": "done"
     }
   ],
@@ -6624,7 +6631,7 @@ window.FALLBACK_DATA_EN = {
       "matchReason": "Chinese content sites and AI pipelines reusable, lacking English SEO audience.",
       "categoryId": 2,
       "issueDate": "2026-12-23",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "Indie Hackers",
         "grade": "C",
@@ -6981,6 +6988,314 @@ window.FALLBACK_DATA_EN = {
         "name": "WebsitesForSaleOnline / Empire Flippers",
         "grade": "B",
         "url": "https://websitesforsaleonline.com/deals/2026-12-08/08606e8f-30b7-42e3-b92b-a3cbc26f934b"
+      }
+    },
+    {
+      "id": 304,
+      "boardId": 350,
+      "title": "Northbound Publishing: Threads traffic-driving, dual stores selling templates and prompt packages",
+      "what": "Gumroad sells Notion templates, Claude workflows, AI prompts and other 20+ individual products, averaging about $47 each; Stan sells high-priced bundles; Threads dual accounts post daily for traffic, Claude+Buffer semi-automated scheduling, no ads.",
+      "moneyLogic": "Buyers pay for template, workflow, and prompt individual products and high-priced bundles; November 2026 platform/payment/tool costs about $3,100 (pre-tax).",
+      "incomeEvidence": "Author claims: October 2023 first month $376 (8 orders); 2024 monthly income about $1,800–3,500; 2025 dual-store monthly income mostly $6,000–11,000; November 2026 Gumroad $12,596 (275 orders) + Stan $22,460, dual stores about $35,000, down about 40% from the September–early October peak; earlier about 15 months with zero income. Not independently verified.",
+      "cost": "Startup costs not disclosed in the original; mainly computer, internet, and Notion, Claude, Buffer, Gumroad, Stan etc. tool subscriptions (estimated tens to hundreds of dollars per month, not original data).",
+      "timeCost": "Author claims about 50 hours/week in 2024; now about 6 hours in a normal week, about 15 hours in a release week.",
+      "risks": "Platform rules and fees, Threads algorithm, digital products easily copied; claims not audited; about 15 months zero-income period cash flow pressure; large monthly income fluctuations.",
+      "firstStep": "List 1 Notion or AI prompt digital product on Gumroad and price it, while opening Threads and posting 1 useful piece of content daily with a product link, to close the first sale first.",
+      "matchScore": 86,
+      "matchReason": "Chinese content sites, mini games, AI automation and digital product creation, Threads traffic-driving fit well, but require bearing platform dependency and an early no-income period.",
+      "categoryId": 3,
+      "issueDate": "2026-12-25",
+      "featured": true,
+      "source": {
+        "name": "Medium author Northbound Publishing self-stated account",
+        "grade": "C",
+        "url": "https://medium.com/@northboundpublishing/how-much-do-digital-products-really-make-i-went-from-376-to-12-596-a-month-fce19abe1d9c"
+      }
+    },
+    {
+      "id": 305,
+      "boardId": 340,
+      "title": "Lockie: One-off sale of 14 Claude SEO skill packs",
+      "what": "Selling Claude Code SEO skill packs: 14 skills, 28 Python scripts, 57 templates, 72 reference notes; builds an AI SEO content pipeline. Now €25, rising to €99 after 2026-12-25.",
+      "moneyLogic": "Website owners, content site operators, and freelancers pay to avoid spending time figuring out Claude prompts, scripts, and SEO templates themselves.",
+      "incomeEvidence": "Print Cash With AI TrustMRR/Polar verification: as of 2026-12-08, cumulative $843; last 30 days $462; October $245, November $462, December $136 at the time.",
+      "cost": "Not disclosed in the original; estimated to require only a computer and Claude account, tens to hundreds of yuan per month (estimate, not original data).",
+      "timeCost": "Not disclosed in the original; estimated initial deployment of several hours, then 1-3 hours per week for maintenance and output.",
+      "risks": "Digital files easily copied and shared; competition from free packs; Claude changes can break scripts, requiring maintenance; one-off small sales rely on continuous customer acquisition.",
+      "firstStep": "Check skill pack details and pricing; first build a Claude SEO content pipeline prototype with templates, pilot-test on an existing content site, then decide whether to buy or build it yourself.",
+      "matchScore": 85,
+      "matchReason": "Already has a Chinese content site and AI automation pipeline; SEO scripts and templates can be directly reused for site-cluster content.",
+      "categoryId": 3,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Print Cash With AI (TrustMRR verified data)",
+        "grade": "A",
+        "url": "https://www.printcashwithai.com/stacks/seo-skills-pack-for-claude-code-lockie/"
+      }
+    },
+    {
+      "id": 306,
+      "boardId": 347,
+      "title": "《Dot Dot Number Merge》: AI-made WeChat mini-game, author claims ¥26.26 traffic owner revenue in 9 days",
+      "what": "AI-developed WeChat mini-game, integrated with traffic owner rewarded video ads; cumulative users 1,038, daily active from single digits to around 20.",
+      "moneyLogic": "Advertisers pay WeChat to place rewarded video ads; traffic owners share revenue with developers based on plays; users watch ads to exchange for game resources.",
+      "incomeEvidence": "Author claims: November 15-23, 2026, 9-day traffic owner cumulative ¥26.26, yesterday ¥3.24, past 7 days ¥18.31; cumulative users 1,038, November 23 active 20, new 5. Not verified by third party.",
+      "cost": "Not disclosed in the original; estimated personal computer plus free/low-cost AI tools can approach zero, model quotas etc. first month tens to hundreds of CNY (estimate).",
+      "timeCost": "Not disclosed; estimated early stage several hours to over ten hours per day, later stage several hours per week for maintenance.",
+      "risks": "Only ¥26.26 in 9 days, daily average under ¥3; weak cold start, only 20 daily active; traffic owner settlement, ad unit price and audit policy fluctuations.",
+      "firstStep": "Check WeChat mini-game traffic owner access and audit requirements, research similar AI mini-games on DOIN, list MVP features and man-hours in 1 day.",
+      "matchScore": 82,
+      "matchReason": "Highly fits DOIN mini-game portal and AI tool experience, but revenue extremely low, weak cold start.",
+      "categoryId": 5,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "V2EX author self-post",
+        "grade": "C",
+        "url": "https://s.v2ex.com/t/1259523"
+      }
+    },
+    {
+      "id": 307,
+      "boardId": 344,
+      "title": "ContextBolt: Integrating social bookmarks and SEO data into AI Agents; founder self-reports September MRR around $653",
+      "what": "Integrate X, Reddit, and LinkedIn bookmarks with real-time SEO data into Agents such as Claude and Cursor via MCP, for topic selection, competitor research, and automated writing; SEO edition $35/month, 7-day trial.",
+      "moneyLogic": "Subscriptions by creators, indie developers, and content operators, eliminating manual copying and switching between multiple tools; access SEO data and bookmark collections directly within Agents.",
+      "incomeEvidence": "Founder self-reported: launched May 2026 with MRR $47; about $250 at end of June, about $500 at end of July, about $653 in September, with just over 50 paying users. Not third-party audited.",
+      "cost": "Not disclosed in original; estimated domain $10-60/year, hosting $5-50/month, SEO data API $0-100/month, first month about $20-200 (estimate).",
+      "timeCost": "Not disclosed in original; estimated 10-20 hours per week for 2-4 weeks initially, then 3-8 hours per week after launch.",
+      "risks": "Self-reported, unverified; depends on platform data interfaces and policies; high early education cost for MCP ecosystem; willingness to pay $35/month among Chinese users unknown.",
+      "firstStep": "Read the full interview record for customer acquisition and pricing, check MCP documentation, organize the site's topic library, and use a model to generate test content to validate the pipeline.",
+      "matchScore": 80,
+      "matchReason": "Experience with Chinese content sites, mini-game portals, and AI pipelines aligns highly with the direction of reusing content topics.",
+      "categoryId": 2,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "99 Helpers founder interview",
+        "grade": "C",
+        "url": "https://99helpers.com/makers/contextbolt"
+      }
+    },
+    {
+      "id": 308,
+      "boardId": 348,
+      "title": "Cyber Corsairs: AI productivity Newsletter monetized through ads and paid recommendations",
+      "what": "Launched an AI tools and productivity Newsletter in September 2023, monetized through ad networks, private sponsorships, Boosts paid recommendations, and premium subscriptions; later extended to a second newsletter and agency operations; growth relies mainly on paid acquisition, with a 4-person part-time team.",
+      "moneyLogic": "Advertisers pay for exposure; readers pay for Boosts recommendations and premium subscriptions; agency clients pay service fees.",
+      "incomeEvidence": "Self-reported by the operator (beehiiv official blog case, platform stakeholder, not independently audited): January 2024 monthly income about $3,500, June about $11,000, July about $16,600; cumulative about $65,000 from January to August 2024 (7 months) and claimed profitable; subscribers grew from about 4,000 to over 50,000.",
+      "cost": "Not disclosed in the original; estimated beehiiv subscription, domain, and email sending at ten to several dozen dollars per month; paid acquisition calculated separately (estimate).",
+      "timeCost": "Not disclosed in the original; estimated 4 part-time staff sharing topic selection, writing, AI production, and acquisition, several hours to dozens of hours per week.",
+      "risks": "Platform case stakeholder, self-reported and unverified; reliance on paid acquisition; platform policy and ad network adjustments; sustainability of premium subscriptions and agency operations unverified.",
+      "firstStep": "Sign up for a newsletter platform, choose an AI tools vertical, produce the first issue of a Chinese newsletter using an existing pipeline, test on existing channels without paid acquisition, and check subscription conversion.",
+      "matchScore": 78,
+      "matchReason": "Aligns with Chinese content site and AI content production experience, but revenue is self-reported and reliant on paid acquisition.",
+      "categoryId": 7,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "beehiiv official blog case",
+        "grade": "B",
+        "url": "https://www.beehiiv.com/blog/case-study-cyber-corsairs"
+      }
+    },
+    {
+      "id": 309,
+      "boardId": 352,
+      "title": "SuperX: X viral post teardown growth tool, founder claims about 650 paying customers",
+      "what": "X growth tool (Web App + Chrome extension): find viral posts in same niche, teardown propagation patterns, generate own versions and do data analysis.",
+      "moneyLogic": "X creators, indie developers, and account operators subscribe, $39/month, 7-day trial, paying to improve content performance and follower growth.",
+      "incomeEvidence": "Founder claims: launched July 2025, first-day MRR $1,000; at interview MRR about $23,000, about 650 paying customers, monthly growth 20-25%, 7-day trial about 30% converts to paid. Not verified by third party.",
+      "cost": "Original did not disclose total startup cost; disclosed X API max monthly cost about $2,000-3,000, ads cumulative about $5,000.",
+      "timeCost": "Original did not disclose daily time invested; claims rebuilt before launch about 7 months, followers grew from 900 to 40K.",
+      "risks": "Claims unverified; X API monthly cost $2,000-3,000 and policy change risk; 95% of users from a single organic content channel; easily copied by large social media tools.",
+      "firstStep": "Select 3-5 same-niche accounts, collect the 10 posts with highest engagement in past 30 days to teardown patterns, use AI to generate 3 original versions and publish to validate.",
+      "matchScore": 76,
+      "matchReason": "Chinese content sites, mini games, and AI pipelines fit, but X API cost high and platform dependency strong.",
+      "categoryId": 24,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers founder interview",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/hitting-23k-mrr-in-six-months-after-five-failures-4d64o9ev4AXXhX9ogHQQ"
+      }
+    },
+    {
+      "id": 310,
+      "boardId": 345,
+      "title": "Reminder Cat: WeChat companion reminder bookkeeping + Xiaohongshu virtual goods auto-delivery; page claims single-link estimated revenue ¥520,000+",
+      "what": "Users send WeChat messages describing to-dos or spending; the system automatically logs them and reminds on time, and also connects to Xiaohongshu virtual goods auto-delivery. The page is a secondary recompilation summary.",
+      "moneyLogic": "Users pay for the reminder bookkeeping service and virtual goods, starting at ¥24.9, buying convenient recording and reminding plus instant auto-delivery.",
+      "incomeEvidence": "The page states goods start at ¥24.9 with 21,000+ units sold; at the lowest tier, single-link estimated revenue is ¥520,000+, with 3,500+ new positive reviews in the past 30 days. Revenue is a page estimate, not platform-verified.",
+      "cost": "Not disclosed in the original; requires WeChat service account/mini-program certification, server domain, AI model calls, and development manpower (estimated).",
+      "timeCost": "Not disclosed in the original; requires ongoing handling of WeChat messages, order after-sales, listings, and reminder rule maintenance (estimated).",
+      "risks": "Compliance of virtual goods and WeChat interfaces, after-sales pressure, and Xiaohongshu platform rules; revenue is estimated, not verified, so actual income may fall short of expectations.",
+      "firstStep": "Register a WeChat service account or mini-program, sort out the bookkeeping conversation and Xiaohongshu delivery flow, and build a minimum version with a low-cost AI model for testing.",
+      "matchScore": 76,
+      "matchReason": "High match between Chinese content sites, DOIN and AI pipeline experience, and the WeChat reminder plus auto-delivery demand.",
+      "categoryId": 3,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "blog.bnoai.com Xiaohongshu product roundup",
+        "grade": "C",
+        "url": "https://blog.bnoai.com/docs/get-money/commerce/xiaohongshu/xhs-virtual-product-52w-three-new-plays-30-directions"
+      }
+    },
+    {
+      "id": 311,
+      "boardId": 346,
+      "title": "Xianyu AI software custom orders: author reports about ¥60,000 in deals in 70 days (including deposits and unpaid balances), over ¥13,000 in ad spend",
+      "what": "Taking custom mini-program, web page and script orders on Xianyu, with all code generated by AI and the seller handling requirements breakdown, quoting, communication and acceptance; small orders build reviews, large orders carry the deal value.",
+      "moneyLogic": "Xianyu buyers pay deposits and balances, some via WeChat transfer, paying service fees for custom mini-programs, web pages or scripts.",
+      "incomeEvidence": "Author's account: about ¥60,000 in total deal value in 70 days (including deposits and unpaid balances, not net profit); 60+ Xianyu payments of about ¥40,000 plus about ¥20,000 via WeChat; over ¥13,000 in ad spend, AI credits extra; AI auto-reception conversion about 5%, human WeChat chats about 29%; on November 18 the old account was taken down store-wide for copy violations and reviews reset to zero, new-account cost per inquiry rose from over ¥20 to about ¥40, and a dozen-plus large orders over ¥3,000 closed none; nearly half of requests were grey-area and had to be refused. Not third-party verified.",
+      "cost": "Startup total not disclosed; disclosed ad spend over ¥13,000 with AI credits extra, so starting takes at least over ¥13,000 (estimate basis).",
+      "timeCost": "Not disclosed; estimated several hours a day on requirements breakdown, AI generation, communication and acceptance.",
+      "risks": "Platform violations can take the store down and zero reviews; new-account acquisition costs rise; nearly half of requests are grey-area; ¥60,000 is not net profit; large orders are lost; not knowing how to code means delivery and acceptance depend on AI.",
+      "firstStep": "Search Xianyu for mini-program and script customization to see peers' prices and demand, pick a small category you can generate and accept with AI, and post 1-2 small orders to test inquiry volume.",
+      "matchScore": 74,
+      "matchReason": "Familiarity with AI tools and pipelines is relevant to AI-written-code gigs, but net profit is undisclosed and platform and acquisition risks are high.",
+      "categoryId": 23,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Baiya Lab compilation of the Shengcai Youshu original post (author rick)",
+        "grade": "C",
+        "url": "https://baiyalab.com/sidehustle/cases/xianyu-ai-custom-software-70-days/"
+      }
+    },
+    {
+      "id": 312,
+      "boardId": 341,
+      "title": "Landy AI: AI Agent generates landing pages with lead collection, verified MRR approx $7,400",
+      "what": "AI Agent researches audiences, writes copy, generates and publishes landing pages, with built-in lead collection, data analysis, and A/B testing.",
+      "moneyLogic": "Users subscribe monthly at $27/$47/$97 per month, plus one-time credit packs; they pay to save setup and copywriting costs and acquire customers directly.",
+      "incomeEvidence": "TrustMRR/Polar verified: MRR approx $7,400 on 2026-12-24, 240 active subscriptions, cumulative approx $152,000, approx $132,000 over the last 12 months, peak monthly revenue approx $13,800 in 2026-02 followed by a decline. Seller claims net profit of approx $72,900 over the last 12 months, under 5 hours of operation per week; unverified, non-payment-verified figures.",
+      "cost": "Not disclosed in the original; estimated domain, server, and AI model quota costs, tens to hundreds of dollars per month at small scale (estimate).",
+      "timeCost": "Specific hours not disclosed in the original; seller claims under 5 hours per week (unverified).",
+      "risks": "Revenue declined from a peak of $13,800/month in 2026-02 to approx $7,400/month; claimed net profit and hours unverified; AI content copyright and accuracy; model and channel cost policies.",
+      "firstStep": "Review the full case and verification screenshots; build one lead-collection landing page with similar tools, test conversion at small scale before deciding to replicate.",
+      "matchScore": 72,
+      "matchReason": "Matches AI tools, automation pipelines, and content production, but proceed with caution due to declining revenue.",
+      "categoryId": 2,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts (TrustMRR verified data)",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/landy-ai/"
+      }
+    },
+    {
+      "id": 313,
+      "boardId": 342,
+      "title": "SiteJourney no-code AI website building, TrustMRR verified 2026-12-24 MRR about $7,700",
+      "what": "No-code AI website building, generates a website in about 60 seconds; Pro $19/month, Super $49/month.",
+      "moneyLogic": "Individual site builders, micro and small businesses, and independent developers subscribe, paying for code-free fast launch.",
+      "incomeEvidence": "TrustMRR/Stripe verified: 2026-12-24 MRR about $7,700, 530 subscriptions, cumulative about $79,400; revenue peaked at about $12,300 in August 2026 then declined.",
+      "cost": "Not disclosed in original; estimated domain $10–30/year, hosting $5–20/month, AI API pay-per-use, early stage tens of dollars per month (estimate).",
+      "timeCost": "Not disclosed in original; estimated 3–6 hours per week for content and customer acquisition, initial setup 1–2 days.",
+      "risks": "AI website builder homogenization; rising customer acquisition costs; revenue declined from the August 2026 peak of about $12,300/month to about $7,700; API cost volatility.",
+      "firstStep": "Read the full case and compare the two pricing tiers; use a low-cost AI website builder to build a demo site and verify about 60-second generation, then post a review on a content site to gauge willingness to pay.",
+      "matchScore": 66,
+      "matchReason": "Familiar with AI tools and pipelines, model content production, but revenue is declining and customer acquisition cost is unknown.",
+      "categoryId": 9,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "The AI Receipts (TrustMRR verified data)",
+        "grade": "A",
+        "url": "https://theaireceipts.com/case-studies/sitejourney/"
+      }
+    },
+    {
+      "id": 314,
+      "boardId": 339,
+      "title": "Senja Customer Review Collection Tool: Founder states November 2025 ARR approx $1 million, MRR approx $83,000 (unaudited)",
+      "what": "Collects text/video customer reviews and embeds them on websites or generates Wall of Love pages; Free, Starter $29/month, Pro $59/month; free plan limited to 15 reviews.",
+      "moneyLogic": "Website owners, content sites, SaaS and indie developers subscribe; real reviews boost credibility and conversion; upgrade to paid for more than 15 reviews or advanced features.",
+      "incomeEvidence": "Founder's public monthly reports and interviews (not payment-audited): November 2025 ARR approx $1 million, MRR approx $83,000, 3,000+ paying customers; after redoing onboarding, activation rate rose from below 15% to approx 40%.",
+      "cost": "Not disclosed in original; estimated domain, hosting and development tools at a few hundred dollars per year, starting from Senja paid plan at $29/month.",
+      "timeCost": "Not disclosed in original; estimated 1–3 hours/day for basic operations, initial setup and onboarding optimization several to over ten hours per week.",
+      "risks": "Founder claims unaudited; strong competition and low barriers for review tools; free plan's 15-review limit makes conversion scale-dependent; privacy and review content copyright compliance.",
+      "firstStep": "Register for free to test the review collection and embedding process for 15 reviews, embed Wall of Love on high-traffic pages to check conversion, and research competitors and Chinese willingness to pay.",
+      "matchScore": 62,
+      "matchReason": "Partially matches Chinese content sites and AI automation, but overseas SaaS subscription migration is uncertain.",
+      "categoryId": 4,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Silicon Byway",
+        "grade": "B",
+        "url": "https://siliconbyway.com/senja-bootstrap-83k-mrr-build-in-public/"
+      }
+    },
+    {
+      "id": 315,
+      "boardId": 351,
+      "title": "Empire Flippers #97415 English information site for Germany relocation, listed annual revenue $162,840, annual profit $120,852, asking price $157,114",
+      "what": "English information site for people relocating to Germany (insurance, banking, tax, housing); affiliate commissions about 59%, own information products and cohort courses about 37%, YouTube ads about 4%; assets include 88,000 YouTube subscribers, 17,000 email list, 42,000 Instagram followers and EU trademark.",
+      "moneyLogic": "Readers pay commissions via affiliate links for insurance and banking services, buy information products and cohort courses, YouTube ad revenue share; buyers acquire traffic, email list, followers and trademark assets.",
+      "incomeEvidence": "Broker-verified: annual revenue $162,840, annual profit $120,852, average monthly profit $10,071, profit margin 74.2%; asking price $157,114 about 1.3x annual profit, reduced from $195,054 on 2026-12-07.",
+      "cost": "Purchase cost is the asking price $157,114, plus due diligence and handover fees (undisclosed in the original).",
+      "timeCost": "Seller about 10 hours per week (two people combined); estimated buyer maintenance 5-10 hours per week.",
+      "risks": "1.3x is below the peer median of about 2.5x and needs verification; YouTube updates paused and marketing will not resume during the sale; affiliate commissions account for about 59%, policy risk; 30-day handover is short; broker figures need independent verification.",
+      "firstStep": "Review listing details, list reusable AI content pipeline and DOIN operational experience, evaluate migration to the English Germany relocation site scenario.",
+      "matchScore": 60,
+      "matchReason": "Experience with Chinese content sites and AI pipelines is analogous, but English overseas audience and risks from paused updates need verification.",
+      "categoryId": 8,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "Acquisiteur transcription of Empire Flippers listing",
+        "grade": "B",
+        "url": "https://acquisiteur.com/deal/13-6k-per-month-affiliate-site-in-the-information-niche-97415"
+      }
+    },
+    {
+      "id": 316,
+      "boardId": 343,
+      "title": "Stampa: iPhone photo-to-stamp-style collage app, RevenueCat-verified MRR $388",
+      "what": "On iPhone, turn photos into stamp-style cutouts for bullet-journal collage pages; supports 16 languages, on-device processing, no ads; monthly $6.99/$14.99, annual $39.99, lifetime buyout $19.99–$39.99.",
+      "moneyLogic": "Users subscribe or buy out to unlock templates, advanced filters, and limits, paying for bullet-journal and social-media assets.",
+      "incomeEvidence": "RevenueCat verified (updated 2026-12-22): MRR $388, revenue in past 28 days $205, 28-day MRR growth -28.7%.",
+      "cost": "Not disclosed in original; estimated iPhone and Apple Developer account about $99/year, on-device processing server costs extremely low, initial within a few hundred dollars.",
+      "timeCost": "Not disclosed in original; estimated 5–10 hours per week updating templates, fixing bugs, and promotion.",
+      "risks": "MRR down 28.7% in past 28 days; on-device limits complex AI editing, the format is easy to replicate; iOS only affected by review and commission; multilingual localization conversion unknown.",
+      "firstStep": "Download and research filters and collage interaction and competitor pricing; use AI image workflow to make iPhone prototype; post trial articles on content sites to test willingness to pay.",
+      "matchScore": 58,
+      "matchReason": "Aligns with content sites, mini-game portals, and AI content production; low-cost attempt at going global possible, but income is small and declining.",
+      "categoryId": 4,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "What's The App (RevenueCat verified data)",
+        "grade": "A",
+        "url": "https://www.whatsthe.app/stampa"
+      }
+    },
+    {
+      "id": 317,
+      "boardId": 349,
+      "title": "Vertical agriculture podcast: selling 13-week season sponsorships not by downloads",
+      "what": "A layperson starts a vertical agriculture podcast interviewing experts, selling sponsorships not by CPM but packaged into 13-week seasons sold to B2B companies; most sponsorships come from guest referrals, operated part-time.",
+      "moneyLogic": "B2B companies buy 13-week season packages to reach vertical professional audiences, viewing them as a trade-show alternative; the first deal is around $9000, roughly half a booth fee.",
+      "incomeEvidence": "Self-reported: over 110 episodes in 3+ years, cumulative sponsorships over $80000, about $727 per episode; about 2000 downloads per episode, at $25 CPM only about $50 per episode; the first deal around $9000 was signed before the first episode release. Not independently audited.",
+      "cost": "Not disclosed in the original; estimated recording equipment, hosting/domain and editing software, a few hundred to one or two thousand dollars (estimate).",
+      "timeCost": "Not disclosed in the original; estimated part-time several to ten-plus hours per week on outreach, recording, editing and publishing.",
+      "risks": "Dependent on B2B budgets and trade-show alternative demand; customer acquisition relies solely on guest referrals; about 2000 downloads per episode is limited scale; self-reported and unverified, renewal rate undisclosed.",
+      "firstStep": "Pick a Chinese niche vertical field, list 5-10 interviewees, record a pilot first, then pitch a 13-week season sponsorship to 1 B2B company.",
+      "matchScore": 55,
+      "matchReason": "The Chinese content site and AI production experience can replicate the niche podcast + B2B season package model, but this is an overseas case and the income is self-reported.",
+      "categoryId": 14,
+      "issueDate": "2026-12-25",
+      "featured": false,
+      "source": {
+        "name": "eBizFacts retelling of Side Hustle Nation interview",
+        "grade": "C",
+        "url": "https://ebizfacts.com/harry-duran-vertical-farming-podcast-80k-revenue/"
       }
     }
   ],
@@ -7691,6 +8006,42 @@ window.FALLBACK_DATA_EN = {
       "source": {
         "name": "Human Lantern / FTC",
         "url": "https://humanlantern.com/blog/side-income/make-money-with-ai-course-scam"
+      }
+    },
+    {
+      "id": 60,
+      "boardId": 79,
+      "title": "Fake-order rebate, instant settlement: after small rebate, over ¥20,000 advanced but unable to withdraw",
+      "reason": "Dongguan Dalang police bulletin: The victim was attracted by ads promising simple operation and instant settlement; after small fake-order rebates were credited, they increased investment to over ¥20,000, and rebates were subsequently refused on the grounds that the task was incomplete. Police warn that any scheme requiring upfront payment or recharge to do tasks is basically a scam.",
+      "categoryId": null,
+      "issueDate": "2026-12-25",
+      "source": {
+        "name": "Phoenix Net Guangdong Dongguan (Source: Dongguan Public Security Bureau)",
+        "url": "http://dongguan.ifeng.com/c/8yZiyiQMkvZ"
+      }
+    },
+    {
+      "id": 61,
+      "boardId": 78,
+      "title": "Job trial advance: small refunds to build trust, then inducing large transfers",
+      "reason": "Under the pretense of quality jobs and trial assessments, they first make a small advance to book hotels and quickly refund to build trust, then require advances for ticket purchases, fabricate account abnormalities, and induce transfers to certification-dedicated accounts. Any advance payment required before starting work is fraud.",
+      "categoryId": null,
+      "issueDate": "2026-12-25",
+      "source": {
+        "name": "Phoenix Net Da Feng Hao reposted from Xiamen Daily",
+        "url": "https://feng.ifeng.com/c/8z5JHv0SEjE"
+      }
+    },
+    {
+      "id": 62,
+      "boardId": 77,
+      "title": "AI short drama/comic side hustle training: collect training fees first, then layer upon layer upsells",
+      "reason": "Zero experience, steady orders, thousands in monthly income as the hook; first charge ¥499-7,860 etc. in training fees, then escalate in layers in the name of authorization, order-taking rights, partnerships, etc.; multiple court rulings found promotion inconsistent with reality or suspected fraud. Avoid anything that takes training fees before allowing order-taking.",
+      "categoryId": 10,
+      "issueDate": "2026-12-25",
+      "source": {
+        "name": "Hong Kong 01 via Yangcheng Evening News",
+        "url": "https://global.hk01.com/%E7%83%AD%E7%88%86%E8%AF%9D%E9%A2%98/60419946/%E5%85%BC%E8%81%8C%E5%88%B6%E4%BD%9Cai%E7%9F%AD%E5%89%A7%E6%BC%AB%E5%89%A7%E8%BD%BB%E6%9D%BE%E6%9C%88%E5%85%A5%E6%95%B0%E5%8D%83-%E5%B0%8F%E5%BF%83%E8%AF%AF%E5%A0%95%E9%AA%97%E5%B1%80-%E5%A4%A6%E5%AD%A6%E7%94%9F%E4%B9%9F%E4%B8%AD%E6%8B%9B"
       }
     }
   ]
