@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-12-25T10:40:00+08:00",
+ "exportedAt": "2026-12-27T10:40:00+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -320,6 +320,13 @@
    "date": "2026-12-25",
    "projectCount": 14,
    "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 24,
+   "date": "2026-12-27",
+   "projectCount": 15,
+   "warningCount": 4,
    "status": "done"
   }
  ],
@@ -7005,7 +7012,7 @@
    "matchReason": "Chinese content sites, mini games, AI automation and digital product creation, Threads traffic-driving fit well, but require bearing platform dependency and an early no-income period.",
    "categoryId": 3,
    "issueDate": "2026-12-25",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "Medium author Northbound Publishing self-stated account",
     "grade": "C",
@@ -7296,6 +7303,336 @@
     "name": "eBizFacts retelling of Side Hustle Nation interview",
     "grade": "C",
     "url": "https://ebizfacts.com/harry-duran-vertical-farming-podcast-80k-revenue/"
+   }
+  },
+  {
+   "id": 318,
+   "boardId": 360,
+   "title": "Mirr: AI Content Marketing Auto Topic Selection and Scheduling",
+   "what": "AI automatically selects topics to generate short videos, image-text posts, and blogs, schedules publishing, and aggregates comments.",
+   "moneyLogic": "Users subscribe at $19/$49/$99/$199 per month (20% off annual payment), paying to save labor on content production and scheduling.",
+   "incomeEvidence": "Verified via Stripe+Polar on Indie Hackers: November 2026 collections approximately $59400 (not MRR), September $23100, October $41100; Polar metric MRR $1550 / 61 subscriptions.",
+   "cost": "Not disclosed in the original; estimated scale: model API, servers, and a small development team require several thousand to tens of thousands of dollars.",
+   "timeCost": "Not disclosed in the original; requires ongoing maintenance of the generation and scheduling pipeline.",
+   "risks": "Annual collections don't equal MRR; social media automation compliance account bans; AI content quality and copyright.",
+   "firstStep": "Run an automated pipeline from topic selection to scheduling using existing content site materials and record costs.",
+   "matchScore": 85,
+   "matchReason": "AI content pipelines and content site experience are highly reusable.",
+   "categoryId": 24,
+   "issueDate": "2026-12-27",
+   "featured": true,
+   "source": {
+    "name": "Clownfish",
+    "grade": "A",
+    "url": "https://clownfish101.com/en/chart/articles/mirr-faceless-solo-founder-korea"
+   }
+  },
+  {
+   "id": 319,
+   "boardId": 355,
+   "title": "UI Arc: UI Component Library for AI Programming Agents",
+   "what": "UI component library for AI programming agents built by a 21-year-old Swiss solo founder; free MCP with about half open source, paid version annual or lifetime license.",
+   "moneyLogic": "AI programming developers pay $150/year or $250 lifetime, paying for AI-agent-callable UI components and MCP integration; 80-90% choose lifetime.",
+   "incomeEvidence": "Founder's own account: first 1.5 months gross revenue about $95000, nearly $6500 on launch day, daily sales $500-1500; X preview accumulated 600 emails in 1-2 weeks; not third-party verified.",
+   "cost": "Not disclosed in original; estimated basis: main cost for personal indie development is time, supplemented by domain hosting, estimated below $1000.",
+   "timeCost": "Specific work hours not disclosed in original; founder says monetization began in first 1.5 months.",
+   "risks": "Lifetime pricing overdrafts future income, solo maintenance sustainability, income self-report unverified.",
+   "firstStep": "Take inventory of your existing component/template assets, post 5 preview posts with waitlist link to test email numbers.",
+   "matchScore": 82,
+   "matchReason": "Content customer acquisition and digital product delivery are reusable; UI component library accumulation is the gap.",
+   "categoryId": 3,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "C",
+    "url": "https://opcreport.cn/opc-report-2026-12-22-1200/"
+   }
+  },
+  {
+   "id": 320,
+   "boardId": 364,
+   "title": "Empire Flippers #98251 lifestyle parenting content site listing",
+   "what": "Lifestyle parenting content site plus Newsletter targeting US women over 60, WordPress monthly page views around 1 million.",
+   "moneyLogic": "Mediavine Journey display ads account for about 55%, the rest Beehiiv ads, affiliate marketing and direct sponsorship.",
+   "incomeEvidence": "Empire Flippers listing verified basis: annual revenue $118483, annual net profit $81610, profit margin 69%, asking price $140000 at 1.7x; Newsletter 30000+ subscribers, open rate about 45%.",
+   "cost": "Listing asking price $140000 (includes website and Newsletter assets), status Pending Sold.",
+   "timeCost": "Seller 10-14 hours per week.",
+   "risks": "Site age about 1 year 7 months, pending sale not actively listed, ad network qualifications and traffic volatility.",
+   "firstStep": "Open the listing page to verify traffic and revenue structure, benchmark your own site's valuation against the Newsletter plus ad network basis.",
+   "matchScore": 80,
+   "matchReason": "Content site and Newsletter operations are analogous and reusable; English senior vertical and ad network qualifications are the gaps.",
+   "categoryId": 8,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers",
+    "grade": "A",
+    "url": "https://empireflippers.com/listing/98251/"
+   }
+  },
+  {
+   "id": 321,
+   "boardId": 361,
+   "title": "Void Miner: Solo Incremental Asteroid Roguelite",
+   "what": "Solo incremental asteroid roguelite; Steam page launched 6 months early, demo released for Next Fest.",
+   "moneyLogic": "Players purchase the game on Steam.",
+   "incomeEvidence": "Media post-mortem: 8449 wishlists at launch, 10000 units sold in the first 12 days, ~22% conversion, Next Fest ~+1400 wishlists; ~$100,000 is a qualitative framework figure, not exact revenue.",
+   "cost": "Exact cost not disclosed in the original; free pixel assets, only music and capsule art outsourced.",
+   "timeCost": "Development about 7 months, including 6 months of concurrent marketing.",
+   "risks": "Category homogenization, Reddit promotion post deletions, uncertain wishlist conversion.",
+   "firstStep": "Make a post-mortem table of DOIN's game demo and wishlist data, comparing against its Next Fest playbook.",
+   "matchScore": 80,
+   "matchReason": "DOIN's small-game experience matches quick-turnaround project launches closely; Steam global release is a new channel.",
+   "categoryId": 5,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "How To Market A Game",
+    "grade": "B",
+    "url": "https://howtomarketagame.com/2026/04/28/void-miner/?utm_medium=web&utm_campaign=gamedev&utm_content=2026-04-28&utm_source=gameloop.tech"
+   }
+  },
+  {
+   "id": 322,
+   "boardId": 363,
+   "title": "Travel Custom Hotel Price Comparison and Price Tracking Agent Monthly Subscription Service",
+   "what": "Provides hotel price comparison and price tracking AI Agent for travel custom studios, averaging about 300 queries per day and tracking about 60 hotels.",
+   "moneyLogic": "Travel custom studios pay monthly for hotel price comparison and tracking data services for their clients.",
+   "incomeEvidence": "Author claims first-month income ¥4370 (three clients: ¥1500/¥1200/¥670 per day), net income over ¥4000, no payment receipts.",
+   "cost": "Claude subscription about ¥140/month, remaining API server costs undisclosed in original text.",
+   "timeCost": "Research two weeks, development three weekends plus several evenings.",
+   "risks": "Self-reported without receipts, third-party interface compliance and quotas, B-end payment willingness unverified.",
+   "firstStep": "Find one travel custom studio, manually provide one week of price comparison and tracking to verify payment willingness.",
+   "matchScore": 78,
+   "matchReason": "AI Agent pipeline reusable, travel industry customer acquisition is the gap.",
+   "categoryId": 1,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "CSDN blog author's self-report",
+    "grade": "C",
+    "url": "https://blog.csdn.net/chujingyachujing/article/details/166005483"
+   }
+  },
+  {
+   "id": 323,
+   "boardId": 354,
+   "title": "OrionEdits: Local video editing for AI Agents",
+   "what": "Local video editing plugin connecting Claude Code/Codex and other AI Agents; local processing, no server required.",
+   "moneyLogic": "Users pay $29 early bird or $99 lifetime fee for local AI video editing convenience.",
+   "incomeEvidence": "TrustMRR verified via Dodo/Razorpay: cumulative $30116 as of 2026-12-13, 800+ customers, MRR $174/11 subscriptions.",
+   "cost": "Not disclosed in original; estimated scope: $0-500 (including FFmpeg localization development, domain, and payment channels).",
+   "timeCost": "Solo development, starting 2026-11-19; specific man-hours not disclosed in original.",
+   "risks": "One-time income may drop to zero, MCP platform rule changes, FFmpeg solution easily copied.",
+   "firstStep": "List one local task in your pipeline that an Agent cannot do, then build a minimal MCP plugin prototype first.",
+   "matchScore": 78,
+   "matchReason": "Familiar with AI tool automation pipelines; local processing plugins can be directly reused for content production.",
+   "categoryId": 2,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-15-0010/"
+   }
+  },
+  {
+   "id": 324,
+   "boardId": 367,
+   "title": "Rejected Draft: 100-hour free Demo idle game",
+   "what": "Single-player idle Steam game; free approx. 100-hour Demo downloaded 25000 times, accumulating 13000 wishlists.",
+   "moneyLogic": "Players pay to purchase Steam games; the platform takes a cut.",
+   "incomeEvidence": "The developer announced 4000 copies on day one and 10000 copies in the first two weeks; priced at 12.99 USD with a launch price of 9.87 USD; approx. 85000 USD gross revenue is an unofficial estimate based on review count.",
+   "cost": "The original text only cites $100 for the trailer; remaining costs were not disclosed, excluding labor and opportunity costs.",
+   "timeCost": "Development took over 1 year, with full-time work in parallel.",
+   "risks": "Development over 1 year, negative localization reviews, refunds and Steam revenue share.",
+   "firstStep": "Create a long Demo for a DOIN game with save-file inheritance embedded, and test wishlist conversion.",
+   "matchScore": 75,
+   "matchReason": "Experience with small games and free Demo customer acquisition is reusable; Steam's long cycle is a gap.",
+   "categoryId": 5,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "Indie Game Bulletin",
+    "grade": "B",
+    "url": "https://cmlonder.com/radar/indie-postmortem/2026-12-03/"
+   }
+  },
+  {
+   "id": 325,
+   "boardId": 356,
+   "title": "Xquik: API for selling X data to AI Agents",
+   "what": "Package X data into REST APIs, MCP, webhooks, and SDKs; sell to developers and AI Agents.",
+   "moneyLogic": "Developers and AI Agents pay for non-expiring credit packs or $20/99/199 monthly subscriptions to access X data interfaces.",
+   "incomeEvidence": "TrustMRR Stripe-verified (2026-12-14): MRR $3086/91 subscriptions, $6842 in the last 30 days, $50864 cumulative; ~3900 B2B users disclosed non-payment verification to OPC.",
+   "cost": "Not disclosed in original; estimated scope: servers, data interfaces, and scraping infrastructure cost a few hundred to a few thousand dollars per month.",
+   "timeCost": "Not disclosed in original; requires ongoing interface operations and monitoring of platform terms.",
+   "risks": "X platform terms, rate limits, and scraping compliance risks; official tightening could cause service interruptions.",
+   "firstStep": "Check X developer terms and compliance boundaries; list a vertical data API that can be legally packaged.",
+   "matchScore": 75,
+   "matchReason": "AI automation and X content experience are reusable; B2B API operations and compliance are the gap.",
+   "categoryId": 25,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-23-1025/"
+   }
+  },
+  {
+   "id": 326,
+   "boardId": 362,
+   "title": "TranscriptExporter: Meeting Minutes Batch Export Extension",
+   "what": "A Chrome extension that adds the batch export function for meeting records missing from Fathom.",
+   "moneyLogic": "Users pay $29 for a lifetime purchase or $6.99/month for Pro to pay for batch exporting meeting records.",
+   "incomeEvidence": "Developer claims: about $20000 in 5 months, 822 lifetime purchases at $29 plus 39 Pro users at $6.99/month, about $273 MRR, about 80 monthly visitors, about 23% conversion, unverified by payment.",
+   "cost": "Startup cost undisclosed; developer claims operating cost $2/month.",
+   "timeCost": "The original text claims about 5 months to reach this income.",
+   "risks": "Relies on Fathom API terms; if the platform adds the feature, it gets replaced; low traffic ceiling.",
+   "firstStep": "Find a popular SaaS's missing export button, check its API docs to confirm a lightweight extension can be made.",
+   "matchScore": 72,
+   "matchReason": "Automation and long-tail SEO are reusable; extension development and overseas distribution need to be added.",
+   "categoryId": 4,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "IndieHacker.news",
+    "grade": "C",
+    "url": "https://indiehacker.news/post/chrome-extension-20k-2-month-genie-3-worlds-human-effort/"
+   }
+  },
+  {
+   "id": 327,
+   "boardId": 365,
+   "title": "Shannon Davis's Etsy PNG Design Shop Small-Batch Test",
+   "what": "Selling AI-generated PNG designs on Etsy for buyers to print themselves; small-batch testing of niches before scaling.",
+   "moneyLogic": "Etsy buyers pay for instant, print-ready digital assets.",
+   "incomeEvidence": "Shop owner self-reported $14000 income in the three months before September 2026 (gross, fees not deducted), cumulative 15000+ orders and around 750 listings, not third-party verified.",
+   "cost": "$0.20/listing listing fee, 6.5% transaction fee, plus AI tools and manual finishing labor.",
+   "timeCost": "Ongoing new listings and manual finishing; test 2-5 designs per niche first, observe for 2-3 days.",
+   "risks": "Homogenization, copyright and trademark issues, AI disclosure rules, manual finishing costs.",
+   "firstStep": "Pick one niche and list 2-5 PNG designs first; expand only if they sell multiple times within 2-3 days.",
+   "matchScore": 70,
+   "matchReason": "The AI image-generation pipeline is reusable; English-language Etsy operations and copyright compliance still need to be built up.",
+   "categoryId": 3,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "Clownfish",
+    "grade": "C",
+    "url": "https://clownfish101.com/en/chart/articles/etsy-png-small-batch-testing"
+   }
+  },
+  {
+   "id": 328,
+   "boardId": 366,
+   "title": "Emily's Etsy print-on-demand personalized gift shop",
+   "what": "Etsy print-on-demand personalized gifts, no inventory; uses Claude + EverBee for product selection, one template turned into 150 variants.",
+   "moneyLogic": "Consumers pay for personalized holiday gifts; print partners produce and ship per order, earning the margin.",
+   "incomeEvidence": "Shop owner claims via podcast: revenue over $120000 from 2026-11-01 to mid-December, 4000+ orders, record day 190+ orders; holiday revenue not profit, not third-party verified.",
+   "cost": "Etsy listing fees, AI product research tools, and sample costs; estimated at tens to hundreds of USD upfront, no inventory stocking.",
+   "timeCost": "Original did not disclose work hours; estimated initial listing takes several days to several weeks, daily bulk drafting and customer service.",
+   "risks": "Holiday seasonality, trademark infringement, Etsy AI and production partner disclosure compliance.",
+   "firstStep": "Pick one gift category, create one strong template, generate 10 variant drafts, manually review then list.",
+   "matchScore": 68,
+   "matchReason": "AI bulk listing pipeline is reusable; cross-border fulfillment and Etsy operations are the gap.",
+   "categoryId": 21,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "AI Paid Me",
+    "grade": "C",
+    "url": "https://aipaidme.com/stories/etsy-print-on-demand-emily-odio-sutton-120k-holiday-claude/"
+   }
+  },
+  {
+   "id": 329,
+   "boardId": 357,
+   "title": "ReelDrop: Instagram Comment-to-DM Automation",
+   "what": "Instagram comment-to-DM automation tool, built in 134 days alongside a full-time job, 0 ad-spend customer acquisition.",
+   "moneyLogic": "Automated customer-acquisition capability for Instagram operators: paid subscriptions that trigger DMs from comments.",
+   "incomeEvidence": "Founder's Reddit account: 94 paying customers, MRR $1149, 0 ad spend, unverified; customer sources: search 40, direct 43, posts 5, ChatGPT recommendations 3.",
+   "cost": "Not disclosed in the original; estimated basis: domain, server, and API subscriptions around tens to hundreds of dollars.",
+   "timeCost": "134 days alongside a full-time job (founder's account).",
+   "risks": "Instagram API limits and account risk control; income is a one-sided self-report; customer acquisition relies on search and direct access.",
+   "firstStep": "First build a customer-source table, manually run one comment-to-DM flow before deciding whether to build the tool.",
+   "matchScore": 68,
+   "matchReason": "Automated pipelines are reusable; Instagram account assets and overseas social-media operations are gaps.",
+   "categoryId": 2,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "C",
+    "url": "https://opcreport.cn/opc-report-2026-12-21-2040/"
+   }
+  },
+  {
+   "id": 330,
+   "boardId": 353,
+   "title": "StoreRadar: Dropped SaaS, Now Selling Shopify Store CSVs",
+   "what": "A French indie developer sells a one-time CSV of about 4.1 million Shopify stores ($149), and offers a Daily Feed daily new-store subscription ($29/month or $249/year).",
+   "moneyLogic": "Shopify sellers and service providers pay for store lists for customer acquisition, product selection, or competitor analysis; subscribers pay for daily updated data.",
+   "incomeEvidence": "TrustMRR Stripe verification (2026-12-25): $5605 in the last 30 days, $17831 cumulative, MRR $886/31 subscribers, 87% profit margin (verification scope); CSV $149 one-time, Daily Feed $29/month or $249/year.",
+   "cost": "Startup costs not disclosed in the original; estimated scope: domain, server, and data scraping/email verification tools, roughly tens to hundreds of dollars.",
+   "timeCost": "Founder says about 2 hours per week.",
+   "risks": "Same-name competitors siphon traffic; declining data freshness and rising email verification costs; volatile one-time revenue.",
+   "firstStep": "Open the original teardown, verify StoreRadar's pricing page against TrustMRR verification data, then list a sellable vertical data catalog.",
+   "matchScore": 62,
+   "matchReason": "AI automation pipeline is reusable for data scraping and organization; overseas Shopify data customer acquisition is a gap.",
+   "categoryId": 3,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "AlphaPengWang TrustMRR Teardown",
+    "grade": "A",
+    "url": "https://alphapengwang.com/blog/storeradar-trustmrr"
+   }
+  },
+  {
+   "id": 331,
+   "boardId": 359,
+   "title": "Tangible: AI-layout physical photo album shipping",
+   "what": "Spanish solo project; AI lays out phone photos into printed physical photo albums and ships them.",
+   "moneyLogic": "Consumers pay for custom printed photo albums (including shipping), paying for convenient physical keepsakes.",
+   "incomeEvidence": "TrustMRR Stripe sync verified 2026-12-15: $12739 sales in past 30 days (including printing/shipping), $15310 cumulative, no subscriptions; priced €14.99-39.99 per 30 pages.",
+   "cost": "Not mentioned in original; estimate scale: website, AI layout interface and printing samples several hundred to several thousand dollars.",
+   "timeCost": "Not mentioned in original; estimated several weeks to several months for a solo project to set up layout and printing integration.",
+   "risks": "Christmas seasonality; printing/logistics costs make profit unknown; complex after-sales.",
+   "firstStep": "Contact a printing factory to get sample albums and shipping quotes, calculate per-unit gross margin and delivery cycle.",
+   "matchScore": 58,
+   "matchReason": "AI layout automation is reusable; printing logistics and cross-border fulfillment are the gap.",
+   "categoryId": 9,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "DLY AI",
+    "grade": "A",
+    "url": "https://dly.ai/stories/tangible-ai-photo-books-christmas/"
+   }
+  },
+  {
+   "id": 332,
+   "boardId": 358,
+   "title": "AbMaxx: AI Abs Scoring Subscription App",
+   "what": "An iPhone app offering AI abs scoring, body fat estimation, and training plan subscriptions.",
+   "moneyLogic": "Users subscribe weekly $6.99-9.99, monthly $11.99, yearly $19.99-49.99, paying for body scoring and training plans, acquiring customers via social media and Meta ads.",
+   "incomeEvidence": "TrustMRR verified by RevenueCat (2026-12-23): MRR about $29300 / 8300 subscriptions, $63700 collected in the past 30 days, cumulative $283000 (since 2026-02).",
+   "cost": "Not disclosed in the original; estimated basis: Apple Developer annual fee, AI image API, and ad testing ranging from hundreds to thousands of dollars.",
+   "timeCost": "Not disclosed in the original; estimated development and launch taking several weeks to several months, followed by ad optimization and iteration.",
+   "risks": "Uncertain annual renewal, rising ad costs, health claim review and compliance risks.",
+   "firstStep": "Analyze its subscription page and ad creatives; calculate annual renewal and customer acquisition cost before deciding.",
+   "matchScore": 45,
+   "matchReason": "Only reuses familiarity with AI tools; large gaps in iOS development, overseas ad placement, and health-tracking experience.",
+   "categoryId": 2,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-abmaxx-make/"
    }
   }
  ],
@@ -8042,6 +8379,54 @@
    "source": {
     "name": "Hong Kong 01 via Yangcheng Evening News",
     "url": "https://global.hk01.com/%E7%83%AD%E7%88%86%E8%AF%9D%E9%A2%98/60419946/%E5%85%BC%E8%81%8C%E5%88%B6%E4%BD%9Cai%E7%9F%AD%E5%89%A7%E6%BC%AB%E5%89%A7%E8%BD%BB%E6%9D%BE%E6%9C%88%E5%85%A5%E6%95%B0%E5%8D%83-%E5%B0%8F%E5%BF%83%E8%AF%AF%E5%A0%95%E9%AA%97%E5%B1%80-%E5%A4%A6%E5%AD%A6%E7%94%9F%E4%B9%9F%E4%B8%AD%E6%8B%9B"
+   }
+  },
+  {
+   "id": 63,
+   "boardId": 83,
+   "title": "AI order-taking with upfront membership fee, toolkit fee and commission for recruiting heads",
+   "reason": "Baiting with \"7 days to get started with AI order-taking\" and guaranteed orders, it charges platform membership fees, toolkit fees or deposits upfront; after paying, only a few dozen yuan in odd jobs and no guaranteed orders; then it relies on friend referral cashback and tiered commissions as main income — an upfront-fee-plus-head-recruiting structure.",
+   "categoryId": 1,
+   "issueDate": "2026-12-27",
+   "source": {
+    "name": "Tencent Cloud Developer Community",
+    "url": "https://developer.cloud.tencent.com.cn/article/2818664"
+   }
+  },
+  {
+   "id": 64,
+   "boardId": 82,
+   "title": "Idle Fish Pinduoduo Reselling Monthly Income 60,000 Passive Earning Post",
+   "reason": "Rumored that low-priced Pinduoduo items are resold on Idle Fish with marked-up dropshipping—under 1 hour daily, monthly income 60,000—with no real cases or income proof; Idle Fish customer service advises caution, refuse tuition fees, and resold reviews carry intellectual property risks. Those who truly make money are often high-priced tutorial sellers: unsupported get-rich-quick promotion plus suspected course selling.",
+   "categoryId": 21,
+   "issueDate": "2026-12-27",
+   "source": {
+    "name": "Phoenix Net Dafenghao",
+    "url": "http://feng.ifeng.com/c/8yo5KY5OxlT"
+   }
+  },
+  {
+   "id": 65,
+   "boardId": 81,
+   "title": "Order-brushing rebate; deposit to upgrade to advanced user",
+   "reason": "Hangzhou police case: small order brushing first returns tens to over one hundred yuan to gain trust, then lures large order brushing claiming orders are stuck and credit is insufficient, requiring a deposit to authenticate as advanced user. The victim gathered ¥39200 cash, put it in a shoebox, called a ride-hailing car to send it out, and was intercepted by police. Any order-brushing rebate requiring recharge, advance payment, or deposit is fraud.",
+   "categoryId": 17,
+   "issueDate": "2026-12-27",
+   "source": {
+    "name": "Global Times (Hangzhou Police Case)",
+    "url": "https://hqtime.huanqiu.com/article/4UY3i5AGGb6"
+   }
+  },
+  {
+   "id": 66,
+   "boardId": 80,
+   "title": "Free AI training camp: ¥998 to unlock official access",
+   "reason": "Beijing Daily reporter undercover: the free camp first posts revenue screenshots, then on day three charges ¥998 to unlock so-called official creator permissions — fivefold traffic, triple subsidy fees. Toutiao customer service explicitly denies paid traffic boosting and authorization. After the entry fee come serial charges: advanced classes, managed operations, cloud promotion memberships; one family paid ¥14916 in five installments over one and a half months. Pay first to monetize, platform already debunked — do not join.",
+   "categoryId": 12,
+   "issueDate": "2026-12-27",
+   "source": {
+    "name": "Beijing Daily (reprinted via Sina)",
+    "url": "https://k.sina.com.cn/article_5426766895_14375e42f0010325dr.html"
    }
   }
  ]

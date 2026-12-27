@@ -1,7 +1,7 @@
 {
  "site": "搞钱项目库",
  "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
- "exportedAt": "2026-12-25T10:40:00+08:00",
+ "exportedAt": "2026-12-27T10:40:00+08:00",
  "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
  "categories": [
   {
@@ -320,6 +320,13 @@
    "date": "2026-12-25",
    "projectCount": 14,
    "warningCount": 3,
+   "status": "done"
+  },
+  {
+   "id": 24,
+   "date": "2026-12-27",
+   "projectCount": 15,
+   "warningCount": 4,
    "status": "done"
   }
  ],
@@ -7005,7 +7012,7 @@
    "matchReason": "中文内容站、小游戏与AI自动化与数字产品制作、Threads引流契合，但需承担平台依赖与前期无收入周期。",
    "categoryId": 3,
    "issueDate": "2026-12-25",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "Medium作者Northbound Publishing自述",
     "grade": "C",
@@ -7296,6 +7303,336 @@
     "name": "eBizFacts转述Side Hustle Nation访谈",
     "grade": "C",
     "url": "https://ebizfacts.com/harry-duran-vertical-farming-podcast-80k-revenue/"
+   }
+  },
+  {
+   "id": 318,
+   "boardId": 360,
+   "title": "Mirr：AI内容营销自动选题与排期",
+   "what": "AI自动选题生成短视频、图文和博客，排期发布并汇总评论。",
+   "moneyLogic": "用户按19/49/99/199美元月订阅（年付8折），为省内容制作与排期人力付费。",
+   "incomeEvidence": "Stripe+Polar经Indie Hackers核验：2026年11月收款约59400美元（非MRR），9月23100、10月41100美元；Polar口径MRR1550美元/61订阅。",
+   "cost": "原文未披露；估算口径：模型API、服务器与开发小团队需几千至数万美元。",
+   "timeCost": "原文未披露；需持续维护生成与排期流水线。",
+   "risks": "年付收款不等于MRR、社媒自动化合规封号、AI内容质量与版权。",
+   "firstStep": "用现有内容站素材跑一条选题到排期的自动化流水线并记录成本。",
+   "matchScore": 85,
+   "matchReason": "AI内容流水线与内容站经验高度可复用。",
+   "categoryId": 24,
+   "issueDate": "2026-12-27",
+   "featured": true,
+   "source": {
+    "name": "Clownfish",
+    "grade": "A",
+    "url": "https://clownfish101.com/en/chart/articles/mirr-faceless-solo-founder-korea"
+   }
+  },
+  {
+   "id": 319,
+   "boardId": 355,
+   "title": "UI Arc：给AI编程Agent用的UI组件库",
+   "what": "21岁瑞士单人做的面向AI编程Agent的UI组件库，免费MCP与半数开源，收费版年付或终身授权。",
+   "moneyLogic": "AI编程开发者付150美元/年或250美元终身，为Agent可调用的UI组件与MCP集成付费，80-90%选终身。",
+   "incomeEvidence": "创始人自述：首1.5月毛收入约95000美元，发布日近6500美元，日销500-1500美元，X预览1-2周攒600邮箱；未经第三方核验。",
+   "cost": "原文未披露；估算口径：个人独立开发主成本为时间，辅以域名托管，预计低于1000美元。",
+   "timeCost": "原文未披露具体工时；创始人自述首1.5个月开始变现。",
+   "risks": "终身定价透支未来收入、单人维护可持续性、收入自述未核验。",
+   "firstStep": "盘点自己已有的组件/模板资产，发5条预览帖带等候名单链接测邮箱数。",
+   "matchScore": 82,
+   "matchReason": "内容获客与数字产品交付可复用，UI组件库积累是缺口。",
+   "categoryId": 3,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "C",
+    "url": "https://opcreport.cn/opc-report-2026-12-22-1200/"
+   }
+  },
+  {
+   "id": 320,
+   "boardId": 364,
+   "title": "Empire Flippers #98251 生活育儿内容站挂牌",
+   "what": "面向美国60岁以上女性的生活育儿内容站加Newsletter，WordPress月浏览约100万。",
+   "moneyLogic": "Mediavine Journey展示广告约占55%，其余Beehiiv广告、联盟与直客赞助。",
+   "incomeEvidence": "Empire Flippers挂牌核验口径：年收入118483美元、年净利81610美元、利润率69%、要价140000美元1.7倍；Newsletter 3万+订阅打开率约45%。",
+   "cost": "挂牌要价140000美元（含网站与Newsletter资产），状态Pending Sold。",
+   "timeCost": "卖家每周10-14小时。",
+   "risks": "站龄约1年7个月、待成交非在售、广告网络资质与流量波动。",
+   "firstStep": "打开挂牌页核对流量与收入结构，把自有站按Newsletter加广告联盟口径估值对照。",
+   "matchScore": 80,
+   "matchReason": "内容站与Newsletter运营同构可复用，英文老年垂类与广告网络资质是缺口。",
+   "categoryId": 8,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers",
+    "grade": "A",
+    "url": "https://empireflippers.com/listing/98251/"
+   }
+  },
+  {
+   "id": 321,
+   "boardId": 361,
+   "title": "Void Miner：单人增量小行星Roguelite",
+   "what": "单人增量小行星Roguelite，提前6个月开Steam页、发Demo参加Next Fest。",
+   "moneyLogic": "玩家在Steam付费购买游戏。",
+   "incomeEvidence": "媒体复盘：上线8449愿望单，首12天卖10000份，转化约22%，Next Fest约+1400愿望单；约10万美元为定性框架非确切收入。",
+   "cost": "原文未披露确切成本；免费像素素材，仅外包音乐与胶囊图。",
+   "timeCost": "开发约7个月，含6个月同步营销。",
+   "risks": "品类同质化、Reddit推广删帖、愿望单转化不确定。",
+   "firstStep": "把DOIN一款游戏的Demo与愿望单数据做成复盘表，对照其Next Fest打法。",
+   "matchScore": 80,
+   "matchReason": "DOIN小游戏经验与短平快立项高度匹配，Steam全球发行是新渠道。",
+   "categoryId": 5,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "How To Market A Game",
+    "grade": "B",
+    "url": "https://howtomarketagame.com/2026/04/28/void-miner/?utm_medium=web&utm_campaign=gamedev&utm_content=2026-04-28&utm_source=gameloop.tech"
+   }
+  },
+  {
+   "id": 322,
+   "boardId": 363,
+   "title": "旅行定制酒店比价盯价Agent月费服务",
+   "what": "为旅行定制工作室提供酒店比价与盯价AI Agent，日均查询约300次、盯价约60家酒店。",
+   "moneyLogic": "旅行定制工作室按月付费，换酒店比价盯价数据服务其客户。",
+   "incomeEvidence": "作者自述首月收入4370元（三家1500/1200/按天670），净收入4000出头，无收款凭证。",
+   "cost": "Claude订阅约140元/月，其余API服务器成本原文未披露。",
+   "timeCost": "调研两周，开发三个周末加若干晚上。",
+   "risks": "自述无凭证、第三方接口合规与限额、B端付费意愿未验证。",
+   "firstStep": "找一家旅行定制工作室，手动提供一周比价盯价验证付费意愿。",
+   "matchScore": 78,
+   "matchReason": "AI Agent流水线可复用，旅行行业客户获取是缺口。",
+   "categoryId": 1,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "CSDN博客作者自述",
+    "grade": "C",
+    "url": "https://blog.csdn.net/chujingyachujing/article/details/166005483"
+   }
+  },
+  {
+   "id": 323,
+   "boardId": 354,
+   "title": "OrionEdits：给AI Agent接本地视频剪辑",
+   "what": "连接Claude Code/Codex等AI Agent的本地视频剪辑插件，本地处理无需服务器。",
+   "moneyLogic": "用户付29美元早鸟或99美元终身费，为本地AI视频编辑便利付费。",
+   "incomeEvidence": "TrustMRR经Dodo/Razorpay核验：2026-12-13累计30116美元，800+客户，MRR174美元/11订阅。",
+   "cost": "原文未披露，估算口径：0-500美元（含FFmpeg本地化开发、域名与支付渠道）。",
+   "timeCost": "单人开发，2026-11-19起，原文未披露具体工时。",
+   "risks": "一次性收入易归零、MCP平台规则变动、FFmpeg方案易被复制。",
+   "firstStep": "列出自己流水线里一个Agent做不到的本地活，先做最小MCP插件原型。",
+   "matchScore": 78,
+   "matchReason": "熟悉AI工具自动化流水线，本地处理插件可直接复用到内容生产。",
+   "categoryId": 2,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-15-0010/"
+   }
+  },
+  {
+   "id": 324,
+   "boardId": 367,
+   "title": "Rejected Draft：百小时免费Demo的放置游戏",
+   "what": "单人放置类Steam游戏，免费约100小时Demo下载25000次积累13000愿望单。",
+   "moneyLogic": "玩家付费购买Steam游戏，平台抽成。",
+   "incomeEvidence": "开发者宣布首日4000份、首两周10000份，定价12.99美元首发9.87美元；约85000美元毛收入为评论数估算非官方。",
+   "cost": "原文仅预告片100美元，未披露其余成本，不含人力机会成本。",
+   "timeCost": "开发超过1年，全职工作并行。",
+   "risks": "开发超1年、本地化差评、退款与Steam分成。",
+   "firstStep": "给DOIN一款游戏做长Demo并埋存档继承，测愿望单转化。",
+   "matchScore": 75,
+   "matchReason": "小游戏与免费Demo获客经验可复用，Steam长周期是缺口。",
+   "categoryId": 5,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "Indie Game Bulletin",
+    "grade": "B",
+    "url": "https://cmlonder.com/radar/indie-postmortem/2026-12-03/"
+   }
+  },
+  {
+   "id": 325,
+   "boardId": 356,
+   "title": "Xquik：把X数据卖给AI Agent的API",
+   "what": "将X数据封装成REST API、MCP、webhook和SDK，卖给开发者与AI Agent。",
+   "moneyLogic": "开发者与AI Agent付费购买不过期额度包或20/99/199美元月订阅，获取X数据接口。",
+   "incomeEvidence": "TrustMRR Stripe核验（2026-12-14）：MRR3086美元/91订阅，近30天6842美元，累计50864美元；约3900 B2B用户为OPC披露非支付核验。",
+   "cost": "原文未披露；估算口径：服务器、数据接口与抓取基础设施每月几百至几千美元。",
+   "timeCost": "原文未披露；需持续运维接口并监控平台条款。",
+   "risks": "X平台条款、限额与抓取合规风险，官方收紧可致服务中断。",
+   "firstStep": "查X开发者条款与合规边界，列一个可合法打包的垂类数据API。",
+   "matchScore": 75,
+   "matchReason": "AI自动化与X内容经验可复用，B2B API运营与合规是缺口。",
+   "categoryId": 25,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-23-1025/"
+   }
+  },
+  {
+   "id": 326,
+   "boardId": 362,
+   "title": "TranscriptExporter：会议记录批量导出扩展",
+   "what": "补Fathom缺失的会议记录批量导出功能的Chrome扩展。",
+   "moneyLogic": "用户付29美元买断或6.99美元/月Pro，为批量导出会议记录付费。",
+   "incomeEvidence": "开发者自述：5个月约20000美元，822份29美元买断加39名6.99美元/月Pro约273美元MRR，月访客约80转化约23%，未支付核验。",
+   "cost": "启动成本未披露；开发者自述运营成本2美元/月。",
+   "timeCost": "原文自述约5个月做到该收入。",
+   "risks": "依赖Fathom API条款，平台补齐功能即被替代，流量天花板低。",
+   "firstStep": "找一个热门SaaS缺失的导出按钮，查其API文档确认可做薄扩展。",
+   "matchScore": 72,
+   "matchReason": "自动化与长尾SEO可复用，扩展开发与海外分发需补。",
+   "categoryId": 4,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "IndieHacker.news",
+    "grade": "C",
+    "url": "https://indiehacker.news/post/chrome-extension-20k-2-month-genie-3-worlds-human-effort/"
+   }
+  },
+  {
+   "id": 327,
+   "boardId": 365,
+   "title": "Shannon Davis的Etsy PNG设计店小批量测试",
+   "what": "Etsy卖AI生成PNG设计供买家自印，小批量测试垂类再扩量。",
+   "moneyLogic": "Etsy买家为即时可用的可打印数字素材付费。",
+   "incomeEvidence": "店主自述2026年9月前三月收入14000美元（流水未扣费），累计15000+单约750 listing，未第三方核验。",
+   "cost": "0.20美元/listing上架费、6.5%交易费，另AI工具与修边人力。",
+   "timeCost": "持续上新与手工修边，每垂类先测2-5款观察2-3天。",
+   "risks": "同质化、版权商标、AI披露规则、手工修边成本。",
+   "firstStep": "选一个垂类先上2-5个PNG设计，2-3天看是否多次售出再扩。",
+   "matchScore": 70,
+   "matchReason": "AI出图流水线可复用，英文Etsy运营与版权合规需补。",
+   "categoryId": 3,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "Clownfish",
+    "grade": "C",
+    "url": "https://clownfish101.com/en/chart/articles/etsy-png-small-batch-testing"
+   }
+  },
+  {
+   "id": 328,
+   "boardId": 366,
+   "title": "Emily的Etsy按需印刷个性化礼品店",
+   "what": "Etsy按需印刷个性化礼品无库存，用Claude加EverBee选品、单模板变150个变体。",
+   "moneyLogic": "消费者为个性化节日礼品付款，印刷伙伴按单生产发货赚差价。",
+   "incomeEvidence": "店主播客自述2026-11-01至12月中收入超120000美元、4000+订单、纪录日190+单；为节日流水非利润，未第三方核验。",
+   "cost": "Etsy上架费与AI选品工具、样品费，估算几十至几百美元起，无囤货。",
+   "timeCost": "原文未披露工时；估算首批上架数日至数周，日常批量草稿与客服。",
+   "risks": "节日季节性、商标侵权、Etsy AI与生产伙伴披露合规。",
+   "firstStep": "选一个礼品品类做一个强模板，生成10个变体草稿人工审核后上架。",
+   "matchScore": 68,
+   "matchReason": "AI批量上架流水线可复用，跨境履约与Etsy运营是缺口。",
+   "categoryId": 21,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "AI Paid Me",
+    "grade": "C",
+    "url": "https://aipaidme.com/stories/etsy-print-on-demand-emily-odio-sutton-120k-holiday-claude/"
+   }
+  },
+  {
+   "id": 329,
+   "boardId": 357,
+   "title": "ReelDrop：Instagram评论转私信自动化",
+   "what": "Instagram评论转私信自动化工具，全职工作之余134天建成，0广告获客。",
+   "moneyLogic": "Instagram运营者付费订阅评论触发私信的自动化获客能力。",
+   "incomeEvidence": "创始人Reddit自述：94付费客户、MRR1149美元，0广告，未支付核验；客户来源搜索40、直接43、发帖5、ChatGPT推荐3。",
+   "cost": "原文未披露；估算口径：域名、服务器与API订阅约几十至几百美元。",
+   "timeCost": "全职工作之余134天（创始人自述）。",
+   "risks": "Instagram API限制与账号风控；收入单方自述；获客依赖搜索与直达。",
+   "firstStep": "先建客户来源表，手动跑通一个评论转私信流程再决定是否做工具。",
+   "matchScore": 68,
+   "matchReason": "自动化流水线可复用，Instagram账号资产与海外社媒运营是缺口。",
+   "categoryId": 2,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "C",
+    "url": "https://opcreport.cn/opc-report-2026-12-21-2040/"
+   }
+  },
+  {
+   "id": 330,
+   "boardId": 353,
+   "title": "StoreRadar：砍掉SaaS改卖Shopify店铺CSV",
+   "what": "法国单人开发者出售约410万家Shopify店铺的一次性CSV（149美元），并提供Daily Feed每日新店订阅（29美元/月或249美元/年）。",
+   "moneyLogic": "Shopify卖家及服务商付费购买店铺名单用于获客、选品或竞品分析；订阅用户付费获取每日更新数据。",
+   "incomeEvidence": "TrustMRR Stripe核验（2026-12-25）：近30天5605美元，累计17831美元，MRR886美元/31订阅，利润率87%（核验口径）；CSV 149美元一次性，Daily Feed 29美元/月或249美元/年。",
+   "cost": "原文未披露启动成本；估算口径：域名、服务器与数据抓取/邮箱验证工具，约几十至几百美元。",
+   "timeCost": "创始人自述每周约2小时。",
+   "risks": "同名竞品抢流量；数据新鲜度下降及邮箱验证成本上升；一次性收入波动大。",
+   "firstStep": "打开原文拆解，核对StoreRadar定价页与TrustMRR核验数据是否一致，再列一个可卖的垂类数据清单。",
+   "matchScore": 62,
+   "matchReason": "AI自动化流水线可复用于数据抓取整理，海外Shopify数据获客是缺口。",
+   "categoryId": 3,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "AlphaPengWang TrustMRR拆解",
+    "grade": "A",
+    "url": "https://alphapengwang.com/blog/storeradar-trustmrr"
+   }
+  },
+  {
+   "id": 331,
+   "boardId": 359,
+   "title": "Tangible：AI排版实体相册邮寄",
+   "what": "西班牙一人项目，AI对手机照片排版制作实体印刷相册并邮寄。",
+   "moneyLogic": "消费者付费购买定制印刷相册（含运费），为便捷实体纪念品付费。",
+   "incomeEvidence": "TrustMRR Stripe同步2026-12-15核验：近30天12739美元销售额（含印刷运费），累计15310美元，无订阅；售价14.99-39.99欧元/30页。",
+   "cost": "原文未提及；估算口径：网站、AI排版接口与印刷样单数百至数千美元。",
+   "timeCost": "原文未提及；一人项目搭建排版与印刷对接估算数周至数月。",
+   "risks": "圣诞季节性、印刷物流成本使利润未知、售后复杂。",
+   "firstStep": "联系一家印刷厂拿样册与运费报价，算单本毛利与交付周期。",
+   "matchScore": 58,
+   "matchReason": "AI排版自动化可复用，印刷物流与跨境履约是缺口。",
+   "categoryId": 9,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "DLY AI",
+    "grade": "A",
+    "url": "https://dly.ai/stories/tangible-ai-photo-books-christmas/"
+   }
+  },
+  {
+   "id": 332,
+   "boardId": 358,
+   "title": "AbMaxx：AI腹肌评分订阅App",
+   "what": "iPhone端AI腹肌评分、体脂测算与训练计划订阅App。",
+   "moneyLogic": "用户按周6.99-9.99/月11.99/年19.99-49.99美元订阅，为身体评分与训练计划付费，靠社媒与Meta广告获客。",
+   "incomeEvidence": "TrustMRR经RevenueCat核验（2026-12-23）：MRR约29300美元/8300订阅，近30天收款63700美元，累计283000美元（2026-02起）。",
+   "cost": "原文未披露；估算口径：Apple开发者年费、AI图像API与广告测试数百至数千美元。",
+   "timeCost": "原文未披露；估算开发上架数周至数月，后续广告优化迭代。",
+   "risks": "年付续费不确定、广告成本上升、健康宣称审核与合规风险。",
+   "firstStep": "拆解其订阅页与广告素材，先算清年付续费与广告获客成本再决定。",
+   "matchScore": 45,
+   "matchReason": "仅复用AI工具熟悉度，iOS开发与海外投流、健康赛道经验缺口大。",
+   "categoryId": 2,
+   "issueDate": "2026-12-27",
+   "featured": false,
+   "source": {
+    "name": "The AI Receipts",
+    "grade": "A",
+    "url": "https://theaireceipts.com/blog/how-much-does-abmaxx-make/"
    }
   }
  ],
@@ -8042,6 +8379,54 @@
    "source": {
     "name": "香港01转羊城晚报",
     "url": "https://global.hk01.com/%E7%83%AD%E7%88%86%E8%AF%9D%E9%A2%98/60419946/%E5%85%BC%E8%81%8C%E5%88%B6%E4%BD%9Cai%E7%9F%AD%E5%89%A7%E6%BC%AB%E5%89%A7%E8%BD%BB%E6%9D%BE%E6%9C%88%E5%85%A5%E6%95%B0%E5%8D%83-%E5%B0%8F%E5%BF%83%E8%AF%AF%E5%A0%95%E9%AA%97%E5%B1%80-%E5%A4%A6%E5%AD%A6%E7%94%9F%E4%B9%9F%E4%B8%AD%E6%8B%9B"
+   }
+  },
+  {
+   "id": 63,
+   "boardId": 83,
+   "title": "AI接单先交会员费工具包费加拉人头返佣",
+   "reason": "以AI接单7天上手、保底订单为饵，先收接单平台会员费、工具包费或押金，交钱后只有几十元零碎活、保底不兑现；再以推荐朋友返现、层级分佣为主要收入，属先收费加拉人头结构。",
+   "categoryId": 1,
+   "issueDate": "2026-12-27",
+   "source": {
+    "name": "腾讯云开发者社区",
+    "url": "https://developer.cloud.tencent.com.cn/article/2818664"
+   }
+  },
+  {
+   "id": 64,
+   "boardId": 82,
+   "title": "闲鱼拼多多搬运月入六万躺赚帖",
+   "reason": "网传拼多多低价品搬运闲鱼加价代发、每天不到1小时月入六万，无真实案例与收入凭证；闲鱼客服提示甄别、收学费建议拒绝，搬运评价有产权风险。真正赚钱的往往是卖高价教程者，属无证据暴富宣传加卖课嫌疑。",
+   "categoryId": 21,
+   "issueDate": "2026-12-27",
+   "source": {
+    "name": "凤凰网大风号",
+    "url": "http://feng.ifeng.com/c/8yo5KY5OxlT"
+   }
+  },
+  {
+   "id": 65,
+   "boardId": 81,
+   "title": "刷单返现交保证金升级高级用户",
+   "reason": "杭州警方案例：小额刷单先返几十至一百多元取信，再诱导大额刷单称订单卡住、信用不够，要交保证金认证高级用户，受害人凑39200元现金装鞋盒叫网约车送出被警方截回。凡刷单返利要求充值、垫付、交保证金均为诈骗。",
+   "categoryId": 17,
+   "issueDate": "2026-12-27",
+   "source": {
+    "name": "环球时报（杭州警方案例）",
+    "url": "https://hqtime.huanqiu.com/article/4UY3i5AGGb6"
+   }
+  },
+  {
+   "id": 66,
+   "boardId": 80,
+   "title": "免费AI训练营998元开通官方权限",
+   "reason": "北京日报记者卧底：免费训练营先晒收益截图，第三天以998元开通所谓官方创作者权限、五倍流量三倍补贴收费；今日头条客服明确否认付费投流与授权。入门费后还有高级班、代运营、云推会员等连环收费，有家庭一个半月分五笔付14916元。先交钱才变现且平台已辟谣，不要参加。",
+   "categoryId": 12,
+   "issueDate": "2026-12-27",
+   "source": {
+    "name": "北京日报（新浪转载）",
+    "url": "https://k.sina.com.cn/article_5426766895_14375e42f0010325dr.html"
    }
   }
  ]
