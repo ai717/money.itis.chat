@@ -1,7 +1,7 @@
 window.FALLBACK_DATA = {
   "site": "搞钱项目库",
   "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
-  "exportedAt": "2026-12-27T10:40:00+08:00",
+  "exportedAt": "2026-12-30T10:40:00+08:00",
   "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
   "categories": [
     {
@@ -326,6 +326,13 @@ window.FALLBACK_DATA = {
       "id": 24,
       "date": "2026-12-27",
       "projectCount": 15,
+      "warningCount": 4,
+      "status": "done"
+    },
+    {
+      "id": 25,
+      "date": "2026-12-30",
+      "projectCount": 16,
       "warningCount": 4,
       "status": "done"
     }
@@ -7320,7 +7327,7 @@ window.FALLBACK_DATA = {
       "matchReason": "AI内容流水线与内容站经验高度可复用。",
       "categoryId": 24,
       "issueDate": "2026-12-27",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "Clownfish",
         "grade": "A",
@@ -7633,6 +7640,358 @@ window.FALLBACK_DATA = {
         "name": "The AI Receipts",
         "grade": "A",
         "url": "https://theaireceipts.com/blog/how-much-does-abmaxx-make/"
+      }
+    },
+    {
+      "id": 333,
+      "boardId": 383,
+      "title": "《小喵钓鱼》：91万用户只换来49元广告分成",
+      "what": "无编程背景前会计用AI编程工具开发9款小游戏/小工具，累计91万用户、最高单款43万玩家、打开量200万+",
+      "moneyLogic": "靠平台广告分成变现：用户游玩时看广告，平台把广告收入分给开发者；未开启买断等其他变现。",
+      "incomeEvidence": "作者自述：一平台广告分成¥38.03、另一平台当月¥11.19，合计¥49.22；非产品收入后获AI Builder岗位月薪¥10k-15k",
+      "cost": "约¥410（¥380 token充值加¥30微信小程序认证费），另消耗19亿token；转平台的迁移、软著与广告门槛成本另计。",
+      "timeCost": "业余时间开发，原文未给具体小时数，属兼职探索期投入",
+      "risks": "平台广告规则收紧/分成比例变动；引擎迁移（如转微信小游戏/TapTap/海外）技术成本高、同名被占用；Token费用随量增大；未成年用户/防沉迷合规；IP权属与共创分成未明确；无买断变现通道",
+      "firstStep": "今日复盘《小喵钓鱼》等9款产品的留存/广告填充率数据，并在微信小游戏/快应用/抖音小游戏三端对比开户门槛与分成规则",
+      "matchScore": 85,
+      "matchReason": "用户具备小游戏开发经验与AI自动化流水线能力，可直接复用技术栈与分发渠道",
+      "categoryId": 5,
+      "issueDate": "2026-12-30",
+      "featured": true,
+      "source": {
+        "name": "AI Radar（转硅星人Pro/AI故事计划）",
+        "grade": "B",
+        "url": "https://news.aiplanet.live/items/vi4kqlaqwynuwnj7ix8ee78b0"
+      }
+    },
+    {
+      "id": 334,
+      "boardId": 380,
+      "title": "闲鱼AI代做PPT：卖交付成果不卖工具操作",
+      "what": "在闲鱼出售AI生成的可交付成果（PPT、代码、漫剧分镜等），核心卖点是判断力与成品质量，而非单纯工具操作。",
+      "moneyLogic": "买家为节省时间、缺乏专业技能或追求更高完成度付费；单价¥800-1500/单（PPT案例），壁纸类低价单品仅¥6.6/单。",
+      "incomeEvidence": "闲鱼官方2026年上半年数据（文章转引）：AI服务订单981.6万单、同比+157%，卖家月均成交额897元；案例为杭州行政人员AI代做PPT ¥800-1500/单、周末两单、每单不超过3小时。",
+      "cost": "近零成本：已有电脑/网络、AI工具订阅（可用免费额度）、闲鱼开店无保证金。谨慎估算：首月含工具会员约¥100-300。",
+      "timeCost": "案例显示单单≤3小时，周末可接2单；日常含沟通改稿约1-2小时/单，弹性可控。",
+      "risks": "平台规则收紧虚拟服务类目、低价竞争挤压单价、改稿与客服沟通隐性工时大、账号被限流/封号风险。",
+      "firstStep": "今天注册/激活闲鱼号，发布「AI代做专业PPT/方案/汇报」服务，定价¥299起，挂3-5个用免费模型跑的高质量样片。",
+      "matchScore": 85,
+      "matchReason": "你熟悉AI工具与自动化流水线、擅长内容生产，可直接复用技能做高单价交付，避开低价壁纸红海。",
+      "categoryId": 1,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "掘金（引闲鱼官方数据）",
+        "grade": "B",
+        "url": "https://juejin.cn/post/7719780758466347071"
+      }
+    },
+    {
+      "id": 335,
+      "boardId": 374,
+      "title": "Actorle：每日猜演员浏览器小游戏",
+      "what": "根据演员影视作品列表猜演员名，类Wordle每日一题玩法的浏览器小游戏",
+      "moneyLogic": "免费游玩，通过展示广告变现；早期曾接受捐赠约$1,000/3个月",
+      "incomeEvidence": "文章转述创始人数字：广告收入$4,000/月、日活10,000、D30留存45%、换广告服务商后收入翻倍；早期3个月捐赠约$1,000。",
+      "cost": "估算极低：域名与托管约$10-50/月，开发为3天个人时间，维护极少。",
+      "timeCost": "维护极少，约每周1-2小时处理广告配置、数据更新、Bug修复",
+      "risks": "2022年病毒式发现窗口已关、克隆竞品易复制、高度依赖单一广告商收入、影视数据/IP版权潜在风险",
+      "firstStep": "今天搭建原型：用现有技术栈复刻核心玩法（每日一题+影视作品提示），接入TMDB API获取演员/作品数据，部署到静态托管并挂测试广告位",
+      "matchScore": 85,
+      "matchReason": "用户拥有小游戏门户运营经验与开发技能，AI自动化流水线可复用内容生产与推广，契合度极高",
+      "categoryId": 5,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Case Distillery",
+        "grade": "C",
+        "url": "https://www.casedistillery.com/issue-059"
+      }
+    },
+    {
+      "id": 336,
+      "boardId": 378,
+      "title": "Dense Discovery：单人精选周刊靠赞助变现",
+      "what": "Kai Brach 单人运营的每周精选通讯，涵盖设计、科技、文化、艺术、城市、可持续等主题，已出 403 期，3.6 万+ 订阅，打开率 63%。",
+      "moneyLogic": "品牌方买主赞助位（$649/期）与分类广告位（$89/期/个）获曝光；读者付费订阅 Friends 会员（$22/44/88/年，权益相同）支持创作。",
+      "incomeEvidence": "公开定价：主赞助位起价$649/期、分类广告位起价$89/个、Friends会员$22/$44/$88每年；创始人从未披露收入，文章年收入$70k-$90k为估算，不作核实收入。",
+      "cost": "谨慎估算：域名/邮件服务/工具订阅约 $200-500/年；无团队成本，主要投入为时间。",
+      "timeCost": "原文未给精确工时；单人每周策选、撰写、发送并对接赞助，属持续周更投入。",
+      "risks": "品味护城河需多年积累；赞助需求随预算波动；邮件列表需定期清洗维持送达；单人瓶颈难扩展，关键人风险高。",
+      "firstStep": "今天：注册一个 Substack/Beehiiv 账号，导入 50 个种子读者，定下栏目模版，发布第 0 期测试版。",
+      "matchScore": 80,
+      "matchReason": "你有中文内容站/资讯站经验（摸鱼杂货店、吃瓜站），擅长 AI 工具与自动化流水线做内容生产，可直接复用到选题、排版、分发环节。",
+      "categoryId": 7,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "QuidProQuo案例",
+        "grade": "B",
+        "url": "https://quidproquo.cc/posts/career/2026-08-26-dense-discovery-deliberate-small-en/"
+      }
+    },
+    {
+      "id": 337,
+      "boardId": 382,
+      "title": "iZBOT：单人兼职平台游戏的收入基线",
+      "what": "单人兼职开发者 Daniel Spruce 耗时约 1.5 年断续开发的快节奏平台游戏，通常每晚投入 2-3 小时，上架 Steam/Humble/itch.io。",
+      "moneyLogic": "玩家以$9.99买断付费（常打八九折），开发者经Steam、Humble、itch.io等商店分成获得收入。",
+      "incomeEvidence": "Steam/Humble/itch.io 毛收入略低于 $4,000（扣商店费与退款前），绝大部分来自 Steam，itch.io 仅 1 单（作者自述）。",
+      "cost": "约 $1,000（含美术刷新、广告投放、许可证、平台费用，不含自身劳动），原文给出具体数字。",
+      "timeCost": "约 1.5 年断续开发，通常每晚 2-3 小时，周末不定。",
+      "risks": "差异化不足导致同质化竞争；付费广告获客成本高；深度折扣训练用户等待打折；Steam 发现机制导致曝光难。",
+      "firstStep": "今天打开 Steamworks 后台研究 IZBOT 同类平台游戏的定价折扣曲线与标签组合，记录前 10 名竞品的发售价、最低折扣、评价数。",
+      "matchScore": 75,
+      "matchReason": "用户拥有 DOIN 小游戏门户与小游戏开发经验，且熟悉 AI 工具与自动化流水线，可直接复用开发与分发经验。",
+      "categoryId": 5,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "开发者复盘（2017年原文，2026年复核数据）",
+        "grade": "C",
+        "url": "https://ruxar.com/blog/posts/izbot-indie-game-postmortem.html"
+      }
+    },
+    {
+      "id": 338,
+      "boardId": 381,
+      "title": "教师数字计划表：内容引流加品牌合作",
+      "what": "六年级教师把自己需要的数字计划表做成$27产品，靠持续发内容积累粉丝，通过卖计划表、付费通讯与品牌合作变现。",
+      "moneyLogic": "粉丝付费购买$27数字计划表解决规划痛点，品牌方付费合作推广触达教师/家长人群",
+      "incomeEvidence": "作者自述12月总收入$6,385.40：店铺$3,426.22、3个Substack $384.18、品牌合作$1,575、包月品牌伙伴$1,000；粉丝12/3 208→12/29 3,576，计划表卖出160+份",
+      "cost": "谨慎估算 $0-100（含Canva/Notion订阅、域名、支付手续费，原文未给成本）",
+      "timeCost": "每天碎片时间（教师本职外），33天发约250帖，含内容创作、产品打磨、互动运营",
+      "risks": "平台算法依赖（X/Substack流量不可控）、病毒式传播不可复制、品牌合作占比40%且单一客户$1,000/月风险高、教师本职时间有限、此前数字产品失败过",
+      "firstStep": "今天用现成设计工具做一款面向教师/家长的数字计划表原型，定价参考$27，在社媒与通讯里发预售帖测试需求。",
+      "matchScore": 75,
+      "matchReason": "用户擅长内容站运营与AI内容生产流水线，可直接复用至数字产品推广与批量内容创作",
+      "categoryId": 3,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "作者Substack自述",
+        "grade": "C",
+        "url": "https://whatitactuallytakes.substack.com/p/i-made-6385-in-december-heres-the"
+      }
+    },
+    {
+      "id": 339,
+      "boardId": 377,
+      "title": "Revenue Rulebreaker：独立创始人付费通讯",
+      "what": "Lex Roman 运营的 Ghost 付费通讯+播客，深度拆解独立创始人商业模式，年费 $99，2024 年底 75 人起步，2026 年底达 505 活跃付费会员。",
+      "moneyLogic": "读者付年费订阅获取深度案例拆解；辅助收入来自赞助商、付费活动、客座作者分成、线下聚会门票。",
+      "incomeEvidence": "作者自述：2026-12-13 年终报告 505 活跃付费会员，年费 $99，按此粗估毛收入约 $4,166/月（含折扣/捆绑实际净额不同）；作者自述 MRR 尚不足以覆盖全职工资+业务成本；付费订阅为最大收入源。",
+      "cost": "原文未披露成本；无融资、无全职员工、无自有基础设施，估算主要为通讯平台、域名与邮件服务费用。",
+      "timeCost": "创始人全职投入，内容产出为周更通讯+不定期播客+运营社群，劳动强度高。",
+      "risks": "信任积累周期长、年付制导致流失隐性化、内容产出劳动强度大难外包、单一创始人关键人风险、细分受众天花板低。",
+      "firstStep": "今天用 Ghost(或 Substack) 搭建最小可行性通讯，选 3 个你熟悉的国内独立开发者案例写首期深度拆解，发到现有读者群测试付费意愿。",
+      "matchScore": 75,
+      "matchReason": "你有中文内容站运营经验与 AI 内容生产流水线，可直接复用选题/生产/分发能力，但语言受众与变现模式差异需本地化适配。",
+      "categoryId": 7,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Solo Founder Bulletin（引其年终报告）",
+        "grade": "B",
+        "url": "https://cmlonder.com/radar/solo-founder/2026-12-24/"
+      }
+    },
+    {
+      "id": 340,
+      "boardId": 370,
+      "title": "Podcasts To Text：播客链接转转录稿工具",
+      "what": "粘贴播客链接自动生成带说话人标注的转录稿、章节摘要、节目笔记及社媒推广文案",
+      "moneyLogic": "播客创作者和内容团队按月付费订阅，以节省人工转录时间并获取二次创作素材",
+      "incomeEvidence": "TrustMRR经Stripe核验（2026-12-25）：MRR $1,460、95个活跃订阅、近30天实收$1,392、累计$11,619；挂牌出售要价$55,000（2026-12-21起）",
+      "cost": "原文未披露成本；单人运营，估算主要为服务器与模型API费用，月均约$100-300。",
+      "timeCost": "创始人单人全职运营，日常主要投入产品迭代与SEO内容维护",
+      "risks": "转录赛道竞争极其拥挤（Otter/Descript/平台原生转录）、第三方播客版权合规风险、规模极小（MRR<$1.5k）、创始人已挂牌出售意愿强、营销口径与隐私条款存在不一致（声称零广告但引用Google Ads cookie）",
+      "firstStep": "今日注册试用免费额度（30分钟/月），实测转录质量与说话人分离效果，并分析其SEO关键词来源",
+      "matchScore": 75,
+      "matchReason": "AI工具赛道契合度高、单人SEO获客可复用内容站经验、免费模型可压低推理成本",
+      "categoryId": 2,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Aiolum（引TrustMRR/Stripe核验）",
+        "grade": "A",
+        "url": "https://aiolum.com/story/podcasts-to-text/"
+      }
+    },
+    {
+      "id": 341,
+      "boardId": 379,
+      "title": "小红书AI颜值测试：低价报告单链接冲量",
+      "what": "在小红书开店售卖「上传自拍→固定规则打分→出报告」的数字商品，号称无需 AI API、自动发货，单价 ¥0.98，82 天累计售出 17.4 万份。",
+      "moneyLogic": "买家（主要为年轻女性）支付 ¥0.98/份购买颜值测评报告，满足好奇心/社交分享需求；平台抽佣后店主得差价。",
+      "incomeEvidence": "文章拆解：账号663粉、开店82天、全店售出17.4万份、当前单链接10.4万份（¥0.98/份）；流水约17万元为文章按¥0.98估算，非审计利润。",
+      "cost": "谨慎估算 ¥0–500（含店铺保证金、素材制作、自动化发货脚本维护），原文未披露成本。",
+      "timeCost": "原文未给工时；前期靠335篇笔记测题引流，估算后期每日1-2小时维护选品与评论区。",
+      "risks": "1) 容貌焦虑类内容易触发平台治理限流/封号；2) 收集用户自拍涉及生物识别信息隐私合规风险；3) 头部位置已被占据，27 个同类链接合计仅 1.4 万份、多数销量<100，长尾极难跑量；4) 宣称心理/医疗功效面临合规处罚。",
+      "firstStep": "今天用 1 小时在小红书搜「颜值打分/测颜值」前 20 个商品链接，记录价格、销量、评论关键词，判断是否仍有切入缝隙。",
+      "matchScore": 72,
+      "matchReason": "你擅长内容站运营与 AI 自动化流水线，可复用选题测试→批量产出→自动发货模型，但赛道已红海且合规风险高。",
+      "categoryId": 3,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "AI拍档",
+        "grade": "C",
+        "url": "https://ipd.me/articles/655"
+      }
+    },
+    {
+      "id": 342,
+      "boardId": 373,
+      "title": "Tangy TD：单人四年像素塔防游戏",
+      "what": "单人开发者Cakez历时约4年开发像素风塔防游戏，边直播边记录进度，2026年3月9日上架Steam售价$9.99",
+      "moneyLogic": "玩家付费$9.99买断游戏，开发者经Steam等平台分成获得收入；首周靠直播积累的社区与传播带来2.8万份销量。",
+      "incomeEvidence": "首周销量28,078份、毛收入$245,123、净$197,847（媒体转述PC Gamer等，页面未独立核实）；直播自述一个月净利破$600,000（作者自述，需谨慎）",
+      "cost": "原文未披露现金成本；主要成本是约4年开发时间，另有美术、音频、引擎与上架等支出（估算）。",
+      "timeCost": "约4年开发，边直播边记录进度；原文未给每日工时，属长期全职量级投入。",
+      "risks": "4年开发周期沉没成本高；Steam发现机制依赖病毒式传播不稳定；塔防品类竞争激烈；单人全栈开发精力上限；后续长尾销量不确定",
+      "firstStep": "今天在Steam搜索《Tangy TD》研究其店面页、标签、评价与更新日志，拆解其病毒传播节点与社区运营手法",
+      "matchScore": 70,
+      "matchReason": "用户有小游戏开发经验与门户运营经验，AI自动化流水线可复用于游戏素材生成与内容营销，核心技能高度迁移",
+      "categoryId": 5,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Sean & Von（引PC Gamer等媒体）",
+        "grade": "B",
+        "url": "https://seanandvon.com/stories/tangy-td-a-solo-developer-s-four-year-tower-defense-game-earns-245-123-in-its-fi"
+      }
+    },
+    {
+      "id": 343,
+      "boardId": 372,
+      "title": "LaunchShots：免费应用截图制作工具",
+      "what": "浏览器端免费生成App Store/Google Play截图，提供17种设备框、文案编辑、25语言自动翻译、ZIP打包导出，无水印免注册，截图本地处理不上传，另附免费MCP服务器供Claude/ChatGPT/Cursor调用。",
+      "moneyLogic": "无付费订阅，仅靠用户自愿的Support付款（Dodo Payments收单）。",
+      "incomeEvidence": "ProofEarn经Dodo Payments核验：2026-11-29至12-29单月$250（来自1笔付款/1客户）；2026-06-18至12-29累计$302。页面挂牌出售要价$2,500。",
+      "cost": "开发维护成本极低（纯前端静态站+MCP服务器），谨慎估算域名与服务器约$10-20/月。",
+      "timeCost": "原文未给工时；已上线运行，估算维护投入较低，每周约1-2小时处理反馈与迭代。",
+      "risks": "免费产品无稳定现金流；支持付款模式极不可靠（单月仅1笔订单）；单客户贡献100%收入；项目已挂牌出售$2,500，卖家可能停止维护或转手后变现困难。",
+      "firstStep": "今天打开原文链接实测全流程（上传截图、选设备框、编辑文案、一键翻译、导出ZIP），并在Cursor中配置其MCP服务器验证可用性。",
+      "matchScore": 70,
+      "matchReason": "用户擅长AI工具链与自动化流水线，该项目自带MCP服务器可直接接入现有工作流，且为轻量级浏览器工具站，运维成本极低可复用现有运营经验。",
+      "categoryId": 2,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "ProofEarn（Dodo Payments核验）",
+        "grade": "A",
+        "url": "https://proofearn.com/launchshots"
+      }
+    },
+    {
+      "id": 344,
+      "boardId": 368,
+      "title": "Adspirer：让AI助手操作广告账户的MCP工具",
+      "what": "通过MCP协议让ChatGPT/Claude等AI助手直接操作Google/Meta/LinkedIn/TikTok/Amazon等广告平台账户，实现关键词研究、建广告活动、调整预算、排查浪费支出等自动化运营。",
+      "moneyLogic": "广告主/投手按月付费订阅，购买工具调用额度，用AI替代人工操作广告后台，节省时间并优化ROI。",
+      "incomeEvidence": "TrustMRR经Stripe核验：2026年2月$1,073、3月$21,553、4月$36,411、5月$56,108、6月至29日$68,747；最后同步2026-06-29，MRR $54,684、742个活跃订阅、此前30天实收$70,229、累计$183,917；2026-06-29后Stripe密钥过期，无核验数据。",
+      "cost": "原文未披露启动成本；估算主要为域名、服务器与模型/API调用费，另加对接各广告平台API的开发时间。",
+      "timeCost": "全职1-2人维护，需持续适配多平台API变更、处理审批合规、客户支持。",
+      "risks": "广告平台自推自动化功能替代、API权限收紧/审批不通过、广告主不敢把真实预算交给AI、收入数据已过期半年无法核实现状、团队极小抗风险弱。",
+      "firstStep": "今日注册Google/Meta/TikTok/Amazon广告开发者账号，申请API权限并阅读各平台MCP/Function Calling对接文档，评估技术可行性与审批周期。",
+      "matchScore": 70,
+      "matchReason": "用户精通AI工具链与自动化流水线，MCP协议开发可直接复用现有技能树，唯广告平台API对接与合规为新增挑战。",
+      "categoryId": 2,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Aiolum（引TrustMRR/Stripe核验）",
+        "grade": "A",
+        "url": "https://aiolum.com/story/adspirer/"
+      }
+    },
+    {
+      "id": 345,
+      "boardId": 371,
+      "title": "DropMyPage：HTML/PDF转短链加二维码",
+      "what": "将HTML页面或PDF文件转换为短链接和二维码，免费版7天过期无需注册，Pro版$9.99/月支持永久链接与内容编辑不重印二维码。",
+      "moneyLogic": "个人/小团队为获取永久可编辑的短链接和二维码付费订阅，解决免费版7天失效与内容不可改的痛点。",
+      "incomeEvidence": "作者自述：上线33天获首个陌生付费用户$9.99/月，站点日访客约20人。",
+      "cost": "谨慎估算：域名$10-15/年、静态托管$0-5/月（Cloudflare Pages/Workers）、短链服务自建或第三方API约$0-20/月、二维码生成库免费，合计约$20-50/月（含开发时间机会成本未计）。",
+      "timeCost": "原文未给工时；估算初期开发1-2周（AI辅助），后续每周数小时处理滥用、账单与迭代。",
+      "risks": "牵引力极小（日访<50）、免费静态托管+短链服务替代品多、用户上传违规内容导致滥用与托管法律责任、单一创始人维护压力大。",
+      "firstStep": "今天用Cloudflare Workers + KV在1小时内搭建MVP：前端上传HTML/PDF→生成短码存KV→返回短链与二维码图片，部署后发X/Reddit测试需求。",
+      "matchScore": 65,
+      "matchReason": "你擅长内容站与AI自动化流水线，工具站属同类流量变现赛道可复用SEO与部署经验，但需补足SaaS运营与合规风控短板。",
+      "categoryId": 6,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Slap Alert（转述创始人Atul在X自述）",
+        "grade": "C",
+        "url": "https://slapalert.com/blog/whats-working-2026-12-03"
+      }
+    },
+    {
+      "id": 346,
+      "boardId": 369,
+      "title": "Codédex：游戏化编程学习平台",
+      "what": "提供250+小时免费编程课程，采用游戏化方式吸引Gen Z学习者，Club会员制$9.99/月解锁进阶内容与社区",
+      "moneyLogic": "学习者按月订阅Club会员（$9.99/月）获取进阶课程、项目实战与社区特权；免费课程作为获客漏斗",
+      "incomeEvidence": "TrustMRR经Stripe核验（2026-11-27）：近30天收入$66,376、近12个月$885,776、累计$1,563,242、MRR $79,042、6,311活跃订阅、MRR环比-3.3%；创始人自称约200万用户",
+      "cost": "原文未披露具体成本；2022年单人起步，后获约100万美元pre-seed融资，估算主要投入为课程内容制作、开发与服务器。",
+      "timeCost": "创始人全职投入，早期单人全栈开发+内容制作，融资后建团队分工；原文未给具体工时，定性为全职高强度投入",
+      "risks": "已获融资非纯自举，面临Codecademy、freeCodeCamp等巨头竞争，AI编程工具（如Cursor、Copilot）可能降低传统编程学习需求，MRR近30天下滑3.3%显示增长放缓",
+      "firstStep": "今天注册Codédex免费账号体验前3门课程，拆解其游戏化关卡设计与会员转化路径，产出竞品分析文档。",
+      "matchScore": 65,
+      "matchReason": "用户擅长内容站与AI自动化内容生产，可复用于编程教程生产与SEO获客，但缺系统化课程设计与社区运营经验",
+      "categoryId": 15,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Webhunter（引TrustMRR/Stripe核验）",
+        "grade": "A",
+        "url": "https://webhunter.io/en/stories/codedex"
+      }
+    },
+    {
+      "id": 347,
+      "boardId": 375,
+      "title": "Gojiberry：先人工验证再产品化的B2B外联",
+      "what": "基于购买意图信号挖掘高意向线索并自动化个性化外联的B2B SaaS，先以人工服务验证需求再开发产品。",
+      "moneyLogic": "B2B企业按月/年订阅付费，因工具能缩短销售周期、提升线索转化率，直接关联营收增长。",
+      "incomeEvidence": "作者自述：2025年12月达到$27k MRR、当月销售额$35,000（Indie Hackers 2026-01-15访谈）。",
+      "cost": "谨慎估算：启动期$0-$5k（人工+虚拟助理工时、基础SaaS订阅、域名服务器），未含创始人时间成本。",
+      "timeCost": "原文未给精确工时；早期整夏人工加虚拟助理手动搜索验证，产品化后转为团队运营维护。",
+      "risks": "LinkedIn平台反自动化规则收紧导致封号/限流；垃圾信息与隐私合规风险；意图数据质量波动；AI销售赛道竞争激烈；团队运营非单人可复制。",
+      "firstStep": "今天在Indie Hackers原文阅读完整访谈，提取创始人早期人工验证的具体SOP（线索筛选标准、外联话术模板、VA管理流程），记录为可执行清单。",
+      "matchScore": 40,
+      "matchReason": "用户擅长中文内容站与小游戏，缺乏英文B2B销售域知识、LinkedIn生态经验及海外企业服务资源，核心壁垒不匹配。",
+      "categoryId": 24,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers创始人访谈",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/validating-via-services-before-building-a-27k-mrr-product-7FrT6FXChPOiUK4PbXFp"
+      }
+    },
+    {
+      "id": 348,
+      "boardId": 376,
+      "title": "Umlaut Consulting：先卖咨询再养产品",
+      "what": "为组织提供数据/AI战略、治理及组织变革咨询，按天/半天工时计费，不做固定价项目。",
+      "moneyLogic": "企业客户为解决数据/AI战略落地、治理合规、组织变革等高阶问题付费，按专家工时采购专业服务。",
+      "incomeEvidence": "作者自述：创业几个月内月服务收入超$15k（非SaaS MRR）",
+      "cost": "谨慎估算：$1k-5k（公司注册、工具订阅、基础营销），原文未披露启动成本。",
+      "timeCost": "全职投入，每周40-60小时（含客户交付、获客开发、多项目上下文切换），原文未给精确工时。",
+      "risks": "高度依赖创始人30年个人经验与人脉，难以规模化；30天账期压垮现金流；获客依赖个人品牌而非可复用渠道；上下文切换成本高限制并行项目数。",
+      "firstStep": "今天在Indie Hackers阅读原文完整访谈，并列出Günter的定价模式与获客渠道细节。",
+      "matchScore": 35,
+      "matchReason": "用户背景为内容站与小游戏开发，缺乏企业级数据/AI战略咨询所需的深厚行业经验与高管人脉。",
+      "categoryId": 25,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers创始人访谈",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/services/building-a-15k-mrr-services-company-to-fund-saas-development-7f368CGtm39oHEoUQPYt"
       }
     }
   ],
@@ -8427,6 +8786,54 @@ window.FALLBACK_DATA = {
       "source": {
         "name": "北京日报（新浪转载）",
         "url": "https://k.sina.com.cn/article_5426766895_14375e42f0010325dr.html"
+      }
+    },
+    {
+      "id": 67,
+      "boardId": 87,
+      "title": "闲鱼卖境外模型账号/API Key/Token额度等灰产类目",
+      "reason": "闲鱼AI服务里明确被禁的包括：境外模型账号买卖/租赁/共享、API Key与代理、Token/额度售卖、越狱、去除AI标识、深度伪造、代写论文等。官方口径下卖家月均成交额仅897元，靠灰产类目冲量面临下架封号与资金风险；正道是卖可交付成果（如PPT、建站）而非工具操作与账号额度。",
+      "categoryId": 1,
+      "issueDate": "2026-12-30",
+      "source": {
+        "name": "掘金",
+        "url": "https://juejin.cn/post/7719780758466347071"
+      }
+    },
+    {
+      "id": 68,
+      "boardId": 86,
+      "title": "小红书心理/情感测试冒充诊断、绝对承诺与倒卖IP图包",
+      "reason": "情绪交互测试虽火，但心理/情感类测试页必须写清“纯属趣味娱乐/情绪参考”，绝不能碰医疗诊断和绝对承诺词；倒卖带IP版权的固定图包同样是红线，应改成用户传自己照片定制或原创视觉。商品详情还要提前写清使用环境边界，上线前用自己手机测完整链接，避免违规下架与差评退款。",
+      "categoryId": 3,
+      "issueDate": "2026-12-30",
+      "source": {
+        "name": "BnoAI博客",
+        "url": "https://blog.bnoai.com/docs/get-money/commerce/xiaohongshu/xhs-virtual-product-52w-three-new-plays-30-directions"
+      }
+    },
+    {
+      "id": 69,
+      "boardId": 85,
+      "title": "公众号非真人自动化创作/矩阵批量发文吃流量主",
+      "reason": "2026年3月27日微信运营规范新增“非真人自动化创作行为”条款：不得用AI、脚本、接口替代真人完成创作或发布，也不得传播这类教程；违规内容限流或删除，账号可能被限制甚至封禁。AI只能辅助查资料、润色、纠错。靠AI批量矩阵号吃流量主的打法已是明确违规，且小账号实测首日700+阅读仅2.78元，别按晒出的高收益预期。",
+      "categoryId": 7,
+      "issueDate": "2026-12-30",
+      "source": {
+        "name": "Sheep5",
+        "url": "https://sheep5.net/archives/26121819"
+      }
+    },
+    {
+      "id": 70,
+      "boardId": 84,
+      "title": "“先学后付/免息分期”AI培训贷：假招聘引流再卖岗前培训",
+      "reason": "套路是假招聘先贬低能力、再卖“岗前培训”，把消费贷包装成先学后付/免息分期，承诺接单还贷、兼职覆盖月供；培训公司与贷款公司分离，包就业/包接单承诺不写进合同，课程或接单落空后贷款仍要还，还伴随高额违约金与退费纠纷。例中学费约2.3万元、入职后月还约2000元、利息数千元。先交钱/先背债才让做的，一律按红线避开。",
+      "categoryId": 15,
+      "issueDate": "2026-12-30",
+      "source": {
+        "name": "腾讯云开发者社区",
+        "url": "https://developer.cloud.tencent.com.cn/article/2822404"
       }
     }
   ]

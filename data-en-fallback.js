@@ -1,7 +1,7 @@
 window.FALLBACK_DATA_EN = {
   "site": "Money Project Library",
   "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
-  "exportedAt": "2026-12-27T10:40:00+08:00",
+  "exportedAt": "2026-12-30T10:40:00+08:00",
   "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
   "categories": [
     {
@@ -326,6 +326,13 @@ window.FALLBACK_DATA_EN = {
       "id": 24,
       "date": "2026-12-27",
       "projectCount": 15,
+      "warningCount": 4,
+      "status": "done"
+    },
+    {
+      "id": 25,
+      "date": "2026-12-30",
+      "projectCount": 16,
       "warningCount": 4,
       "status": "done"
     }
@@ -7320,7 +7327,7 @@ window.FALLBACK_DATA_EN = {
       "matchReason": "AI content pipelines and content site experience are highly reusable.",
       "categoryId": 24,
       "issueDate": "2026-12-27",
-      "featured": true,
+      "featured": false,
       "source": {
         "name": "Clownfish",
         "grade": "A",
@@ -7633,6 +7640,358 @@ window.FALLBACK_DATA_EN = {
         "name": "The AI Receipts",
         "grade": "A",
         "url": "https://theaireceipts.com/blog/how-much-does-abmaxx-make/"
+      }
+    },
+    {
+      "id": 333,
+      "boardId": 383,
+      "title": "《Little Cat Fishing》: 910,000 users only yielded ¥49 in ad revenue share",
+      "what": "Former accountant with no programming background used AI coding tools to develop 9 mini-games/tools, accumulating 910,000 users, peak single title 430,000 players, 2,000,000+ opens",
+      "moneyLogic": "Monetized via platform ad revenue share: users watch ads while playing, platform shares ad revenue with developer; no buyout or other monetization enabled.",
+      "incomeEvidence": "Author states: one platform ad share ¥38.03, another platform same month ¥11.19, total ¥49.22; non-product income later landed AI Builder role at ¥10k-15k/month",
+      "cost": "Approx ¥410 (¥380 token top-up plus ¥30 WeChat Mini Program certification fee), plus 1.9 billion tokens consumed; platform migration, software copyright, and ad threshold costs calculated separately.",
+      "timeCost": "Developed in spare time, original text gives no specific hours, part-time exploratory investment",
+      "risks": "Platform ad rules tightening/revenue share changes; engine migration (e.g., to WeChat Mini Games/TapTap/overseas) high technical cost, same name taken; token costs grow with volume; minor user/anti-addiction compliance; IP ownership and co-creation revenue share undefined; no buyout monetization channel",
+      "firstStep": "Today review retention/ad fill-rate data for 9 products including 《Little Cat Fishing》, and compare account opening thresholds and revenue share rules across WeChat Mini Games/Quick Apps/Douyin Mini Games",
+      "matchScore": 85,
+      "matchReason": "User has mini-game dev experience and AI automation pipeline capability, can directly reuse tech stack and distribution channels",
+      "categoryId": 5,
+      "issueDate": "2026-12-30",
+      "featured": true,
+      "source": {
+        "name": "AI Radar (repost from SiliconStar Pro/AI Story Project)",
+        "grade": "B",
+        "url": "https://news.aiplanet.live/items/vi4kqlaqwynuwnj7ix8ee78b0"
+      }
+    },
+    {
+      "id": 334,
+      "boardId": 380,
+      "title": "Xianyu AI PPT Service: Selling Deliverables, Not Tool Operation",
+      "what": "Sell AI-generated deliverables (PPTs, code, comic drama storyboards, etc.) on Xianyu; the core value proposition is judgment and deliverable quality, not mere tool operation.",
+      "moneyLogic": "Buyers pay to save time, lack professional skills, or seek higher completion quality; unit price ¥800-1500/order (PPT case), wallpaper-type low-price items only ¥6.6/order.",
+      "incomeEvidence": "Xianyu official H1 2026 data (cited in article): 9.816 million AI service orders, +157% YoY, average monthly seller GMV ¥897; case example: Hangzhou admin staff doing AI PPT service at ¥800-1500/order, 2 orders on weekends, each order ≤3 hours.",
+      "cost": "Near-zero cost: existing computer/network, AI tool subscriptions (free tiers usable), no deposit to open Xianyu store. Conservative estimate: first month including tool membership ~¥100-300.",
+      "timeCost": "Case shows ≤3 hours/order, can take 2 orders on weekends; daily including communication/revisions ~1-2 hours/order, flexible and controllable.",
+      "risks": "Platform rule tightening on virtual service categories, low-price competition squeezing unit prices, large hidden hours for revisions and customer service communication, risk of account throttling/banning.",
+      "firstStep": "Register/activate Xianyu account today, list 'AI professional PPT/proposal/report service', price from ¥299, showcase 3-5 high-quality samples generated with free models.",
+      "matchScore": 85,
+      "matchReason": "You're familiar with AI tools and automation pipelines, skilled at content production, can directly reuse skills for high-ticket delivery, avoiding the low-price wallpaper red ocean.",
+      "categoryId": 1,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Juejin (citing Xianyu official data)",
+        "grade": "B",
+        "url": "https://juejin.cn/post/7719780758466347071"
+      }
+    },
+    {
+      "id": 335,
+      "boardId": 374,
+      "title": "Actorle: Daily Guess-the-Actor Browser Mini-Game",
+      "what": "Browser mini-game where you guess the actor's name from their filmography list, Wordle-style daily puzzle gameplay",
+      "moneyLogic": "Free to play, monetized through display ads; early on accepted donations of ~$1,000/3 months",
+      "incomeEvidence": "Article cites founder's figures: ad revenue $4,000/month, 10,000 DAU, D30 retention 45%, revenue doubled after switching ad providers; early 3 months donations ~$1,000.",
+      "cost": "Estimated very low: domain and hosting ~$10-50/month, development took 3 days of personal time, minimal maintenance.",
+      "timeCost": "Minimal maintenance, ~1-2 hours/week handling ad config, data updates, bug fixes",
+      "risks": "2022 viral discovery window closed, clone competitors easily replicated, heavy reliance on single ad provider revenue, potential film/TV data/IP copyright risks",
+      "firstStep": "Build prototype today: replicate core gameplay (daily puzzle + filmography hints) with existing tech stack, integrate TMDB API for actor/work data, deploy to static hosting and add test ad slots",
+      "matchScore": 85,
+      "matchReason": "User has mini-game portal operation experience and development skills, AI automation pipeline can reuse content production and promotion, extremely high fit",
+      "categoryId": 5,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Case Distillery",
+        "grade": "C",
+        "url": "https://www.casedistillery.com/issue-059"
+      }
+    },
+    {
+      "id": 336,
+      "boardId": 378,
+      "title": "Dense Discovery: Solo-curated weekly newsletter monetized via sponsorships",
+      "what": "Solo-curated weekly newsletter by Kai Brach, covering design, tech, culture, art, cities, sustainability; 403 issues published, 36,000+ subscribers, 63% open rate.",
+      "moneyLogic": "Brands buy primary sponsorship slots ($649/issue) and classified ad slots ($89/issue/slot) for exposure; readers support via paid Friends membership ($22/44/88/year, same benefits).",
+      "incomeEvidence": "Public pricing: primary sponsorship from $649/issue, classified ads from $89/slot, Friends membership $22/44/88/year; founder never disclosed revenue, article estimates $70k-$90k/year, not verified income.",
+      "cost": "Conservative estimate: domain/email service/tool subscriptions ~$200-500/year; no team costs, main investment is time.",
+      "timeCost": "Original gave no precise hours; solo weekly curation, writing, sending, and sponsor liaison, ongoing weekly commitment.",
+      "risks": "Taste moat requires years to build; sponsor demand fluctuates with budgets; email list needs regular cleaning for deliverability; solo bottleneck limits scaling, high key-person risk.",
+      "firstStep": "Today: register a Substack/Beehiiv account, import 50 seed readers, set column templates, publish issue 0 as test.",
+      "matchScore": 80,
+      "matchReason": "You have Chinese content/news site experience (Moyu Zahuodian, Chigua Site), skilled with AI tools and automated pipelines for content production, directly reusable for topic selection, layout, distribution.",
+      "categoryId": 7,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "QuidProQuo case study",
+        "grade": "B",
+        "url": "https://quidproquo.cc/posts/career/2026-08-26-dense-discovery-deliberate-small-en/"
+      }
+    },
+    {
+      "id": 337,
+      "boardId": 382,
+      "title": "iZBOT: Income Baseline for a Solo Part-Time Platformer",
+      "what": "A fast-paced platformer developed part-time by solo developer Daniel Spruce over ~1.5 years intermittently, typically investing 2-3 hours per evening, released on Steam/Humble/itch.io.",
+      "moneyLogic": "Players pay a one-time fee of $9.99 (often discounted to 80-90% of list price), and the developer earns revenue through revenue shares from stores like Steam, Humble, and itch.io.",
+      "incomeEvidence": "Gross revenue from Steam/Humble/itch.io slightly under $4,000 (before store fees and refunds), the vast majority from Steam, itch.io only 1 sale (per author).",
+      "cost": "Approx. $1,000 (including art refresh, ad spend, licenses, platform fees, excluding own labor), original text gives specific figures.",
+      "timeCost": "~1.5 years of intermittent development, typically 2-3 hours per evening, weekends irregular.",
+      "risks": "Insufficient differentiation leads to homogenized competition; high paid ads CAC; deep discounts train users to wait for sales; Steam discovery mechanism makes exposure difficult.",
+      "firstStep": "Today, open Steamworks backend to study pricing discount curves and tag combinations for IZBOT-like platformers, record launch price, lowest discount, and review count for top 10 competitors.",
+      "matchScore": 75,
+      "matchReason": "User owns DOIN mini-game portal and has mini-game development experience, plus familiarity with AI tools and automation pipelines, can directly reuse development and distribution experience.",
+      "categoryId": 5,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Developer postmortem (original 2017, data re-verified 2026)",
+        "grade": "C",
+        "url": "https://ruxar.com/blog/posts/izbot-indie-game-postmortem.html"
+      }
+    },
+    {
+      "id": 338,
+      "boardId": 381,
+      "title": "Teacher Digital Planner: Content Traffic + Brand Partnerships",
+      "what": "A 6th-grade teacher turned their needed digital planner into a $27 product, built followers through consistent content posting, and monetized by selling planners, paid newsletters, and brand partnerships.",
+      "moneyLogic": "Followers pay for $27 digital planner to solve planning pain points; brands pay for partnerships to reach teacher/parent audiences",
+      "incomeEvidence": "Author self-reports Dec total income $6,385.40: shop $3,426.22, 3 Substacks $384.18, brand partnerships $1,575, monthly brand partner $1,000; followers 12/3 208→12/29 3,576, planner sold 160+ copies",
+      "cost": "Conservative estimate $0-100 (incl. Canva/Notion subscriptions, domain, payment fees; original gave no costs)",
+      "timeCost": "Daily fragmented time (outside teaching job), ~250 posts in 33 days, incl. content creation, product refinement, community management",
+      "risks": "Platform algorithm dependency (X/Substack traffic uncontrollable), viral spread not replicable, brand partnerships 40% share with single client $1,000/mo high risk, limited teacher day-job time, previous digital product failures",
+      "firstStep": "Today use off-the-shelf design tools to build a digital planner prototype for teachers/parents, price reference $27, post pre-sale on social media and newsletter to test demand.",
+      "matchScore": 75,
+      "matchReason": "User excels at content site ops and AI content production pipeline, directly reusable for digital product promotion and bulk content creation",
+      "categoryId": 3,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Author Substack self-report",
+        "grade": "C",
+        "url": "https://whatitactuallytakes.substack.com/p/i-made-6385-in-december-heres-the"
+      }
+    },
+    {
+      "id": 339,
+      "boardId": 377,
+      "title": "Revenue Rulebreaker: Solo Founder Paid Newsletter",
+      "what": "Ghost paid newsletter + podcast run by Lex Roman, deep-diving solo founder business models, $99/year, started with 75 members at end of 2024, reached 505 active paying members by end of 2026.",
+      "moneyLogic": "Readers pay annual subscription for deep case study breakdowns; auxiliary income from sponsors, paid events, guest author revenue share, offline meetup tickets.",
+      "incomeEvidence": "Author states: 2026-12-13 year-end report 505 active paying members, $99/year, rough estimate ~$4,166/mo gross (actual net differs with discounts/bundles); author states MRR not yet enough to cover full-time salary + business costs; paid subscriptions are largest revenue source.",
+      "cost": "Original did not disclose costs; no funding, no full-time employees, no own infrastructure, estimated mainly newsletter platform, domain, and email service fees.",
+      "timeCost": "Founder works full-time, content output is weekly newsletter + irregular podcast + community management, high labor intensity.",
+      "risks": "Long trust-building cycle, annual billing masks churn, high content production labor intensity hard to outsource, single founder key-person risk, niche audience ceiling low.",
+      "firstStep": "Today build MVP newsletter with Ghost (or Substack), pick 3 domestic indie developer cases you know well to write first deep-dive issue, send to existing reader group to test willingness to pay.",
+      "matchScore": 75,
+      "matchReason": "You have Chinese content site operations experience and AI content production pipeline, can directly reuse topic selection/production/distribution capabilities, but language audience and monetization model differences require localization adaptation.",
+      "categoryId": 7,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Solo Founder Bulletin (citing its year-end report)",
+        "grade": "B",
+        "url": "https://cmlonder.com/radar/solo-founder/2026-12-24/"
+      }
+    },
+    {
+      "id": 340,
+      "boardId": 370,
+      "title": "Podcasts To Text: Podcast Link to Transcript Tool",
+      "what": "Paste a podcast link to automatically generate transcripts with speaker labels, chapter summaries, show notes, and social media promotional copy",
+      "moneyLogic": "Podcast creators and content teams pay monthly subscriptions to save manual transcription time and obtain repurposing material",
+      "incomeEvidence": "TrustMRR verified via Stripe (2026-12-25): MRR $1,460, 95 active subscriptions, last 30 days collected $1,392, cumulative $11,619; listed for sale at $55,000 (from 2026-12-21)",
+      "cost": "Original did not disclose costs; solo operation, estimated mainly server and model API fees, monthly average ~$100-300.",
+      "timeCost": "Founder runs solo full-time, daily focus on product iteration and SEO content maintenance",
+      "risks": "Transcription space extremely crowded (Otter/Descript/platform-native transcription), third-party podcast copyright compliance risk, very small scale (MRR<$1.5k), founder listed for sale with strong intent, inconsistency between marketing claims and privacy terms (claims zero ads but references Google Ads cookie)",
+      "firstStep": "Sign up for free tier today (30 min/month), test transcription quality and speaker diarization, and analyze its SEO keyword sources",
+      "matchScore": 75,
+      "matchReason": "High fit with AI tool vertical, solo SEO acquisition reusable with content site experience, free models can lower inference costs",
+      "categoryId": 2,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Aiolum (citing TrustMRR/Stripe verification)",
+        "grade": "A",
+        "url": "https://aiolum.com/story/podcasts-to-text/"
+      }
+    },
+    {
+      "id": 341,
+      "boardId": 379,
+      "title": "Xiaohongshu AI Beauty Test: Low-Price Report Single Link Volume Push",
+      "what": "Sell digital product 'upload selfie → fixed rule scoring → generate report' on Xiaohongshu store, claims no AI API needed, auto-delivery, unit price ¥0.98, 174,000 units sold cumulatively in 82 days.",
+      "moneyLogic": "Buyers (mainly young women) pay ¥0.98/unit for beauty evaluation report, satisfying curiosity/social sharing needs; store owner gets margin after platform commission.",
+      "incomeEvidence": "Article breakdown: account 663 followers, store open 82 days, total store sales 174,000 units, current single link 104,000 units (¥0.98/unit); revenue ~¥170,000 estimated by article at ¥0.98, not audited profit.",
+      "cost": "Conservative estimate ¥0–500 (including store deposit, material creation, auto-delivery script maintenance), original article did not disclose costs.",
+      "timeCost": "Original article gave no hours; early stage used 335 notes for topic testing and traffic, estimated 1-2 hours daily later for product selection and comment section maintenance.",
+      "risks": "1) Appearance anxiety content easily triggers platform governance throttling/bans; 2) Collecting user selfies involves biometric privacy compliance risk; 3) Top positions occupied, 27 similar links total only 14,000 units, most sales <100, long tail extremely hard to scale; 4) Claiming psychological/medical efficacy faces compliance penalties.",
+      "firstStep": "Today spend 1 hour on Xiaohongshu searching 'beauty scoring/test beauty' top 20 product links, record price, sales, comment keywords, assess if entry gap still exists.",
+      "matchScore": 72,
+      "matchReason": "You excel at content site operations and AI automation pipelines, can reuse topic testing → batch production → auto-delivery model, but track is already red ocean with high compliance risk.",
+      "categoryId": 3,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "AI Partner",
+        "grade": "C",
+        "url": "https://ipd.me/articles/655"
+      }
+    },
+    {
+      "id": 342,
+      "boardId": 373,
+      "title": "Tangy TD: Solo 4-Year Pixel Tower Defense Game",
+      "what": "Solo developer Cakez spent about 4 years developing a pixel-art tower defense game, livestreaming and documenting progress, launched on Steam on March 9, 2026 at $9.99",
+      "moneyLogic": "Players pay $9.99 to buy the game outright, developer earns revenue via Steam and other platform revenue splits; first week brought 28,000 sales thanks to community and virality built through livestreaming.",
+      "incomeEvidence": "First week: 28,078 units sold, gross revenue $245,123, net $197,847 (media reports citing PC Gamer etc., not independently verified); livestream claim of $600,000+ net profit in one month (self-reported, treat with caution)",
+      "cost": "Original did not disclose cash costs; main cost is ~4 years of development time, plus art, audio, engine, and launch expenses (estimated).",
+      "timeCost": "~4 years of development while livestreaming progress; original gave no daily hours, represents long-term full-time-level commitment.",
+      "risks": "High sunk cost from 4-year dev cycle; Steam discovery relies on unstable viral spread; tower defense genre highly competitive; solo full-stack dev energy ceiling; subsequent long-tail sales uncertain",
+      "firstStep": "Today search 'Tangy TD' on Steam, study its store page, tags, reviews, and update logs, deconstruct its viral spread nodes and community ops tactics",
+      "matchScore": 70,
+      "matchReason": "User has mini-game dev experience and portal ops experience; AI automation pipeline reusable for game asset generation and content marketing; core skills highly transferable",
+      "categoryId": 5,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Sean & Von (citing PC Gamer etc.)",
+        "grade": "B",
+        "url": "https://seanandvon.com/stories/tangy-td-a-solo-developer-s-four-year-tower-defense-game-earns-245-123-in-its-fi"
+      }
+    },
+    {
+      "id": 343,
+      "boardId": 372,
+      "title": "LaunchShots: Free App Screenshot Builder Tool",
+      "what": "Free browser-based generation of App Store/Google Play screenshots, offering 17 device frames, copy editing, 25-language auto-translation, ZIP bundle export, no watermark, no registration required, screenshots processed locally without upload, plus a free MCP server for Claude/ChatGPT/Cursor integration.",
+      "moneyLogic": "No paid subscriptions; relies solely on voluntary user Support payments (processed via Dodo Payments).",
+      "incomeEvidence": "ProofEarn verified via Dodo Payments: 2026-11-29 to 12-29 single month $250 (from 1 payment/1 customer); 2026-06-18 to 12-29 cumulative $302. Listed for sale at $2,500.",
+      "cost": "Extremely low dev/maintenance cost (pure frontend static site + MCP server), conservatively estimated domain and server at ~$10-20/month.",
+      "timeCost": "Original text gives no hours; already live, estimated maintenance effort low, ~1-2 hours/week for feedback and iteration.",
+      "risks": "Free product has no stable cash flow; Support payment model highly unreliable (only 1 order/month); single customer contributes 100% revenue; project listed for sale at $2,500, seller may stop maintenance or monetization difficult after transfer.",
+      "firstStep": "Today open the source link to test the full flow (upload screenshots, select device frames, edit copy, one-click translate, export ZIP), and configure its MCP server in Cursor to verify usability.",
+      "matchScore": 70,
+      "matchReason": "User excels at AI toolchains and automation pipelines; this project includes an MCP server for direct integration into existing workflows, and as a lightweight browser-based tool site with minimal ops costs, can leverage existing operational experience.",
+      "categoryId": 2,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "ProofEarn (Dodo Payments verified)",
+        "grade": "A",
+        "url": "https://proofearn.com/launchshots"
+      }
+    },
+    {
+      "id": 344,
+      "boardId": 368,
+      "title": "Adspirer: MCP Tool That Lets AI Assistants Operate Ad Accounts",
+      "what": "Uses the MCP protocol to let AI assistants like ChatGPT/Claude directly operate ad platform accounts such as Google/Meta/LinkedIn/TikTok/Amazon, enabling automated operations including keyword research, campaign creation, budget adjustments, and wasteful spend troubleshooting.",
+      "moneyLogic": "Advertisers/media buyers pay monthly subscriptions to purchase tool invocation credits, using AI to replace manual ad backend operations, saving time and optimizing ROI.",
+      "incomeEvidence": "TrustMRR verified via Stripe: Feb 2026 $1,073, Mar $21,553, Apr $36,411, May $56,108, Jun through 29th $68,747; last synced 2026-06-29, MRR $54,684, 742 active subscriptions, prior 30 days collected $70,229, cumulative $183,917; Stripe key expired after 2026-06-29, no verification data.",
+      "cost": "Original text does not disclose startup costs; estimated main costs are domain, server, and model/API call fees, plus development time for integrating each ad platform's API.",
+      "timeCost": "Maintained by 1-2 full-time people, requires continuous adaptation to multi-platform API changes, handling approval/compliance, and customer support.",
+      "risks": "Ad platforms launching native automation features as substitutes, API permission tightening/approval failures, advertisers unwilling to entrust real budgets to AI, income data expired half a year ago cannot verify current status, team extremely small with weak risk resistance.",
+      "firstStep": "Today register Google/Meta/TikTok/Amazon ad developer accounts, apply for API permissions and read each platform's MCP/Function Calling integration docs, assess technical feasibility and approval timeline.",
+      "matchScore": 70,
+      "matchReason": "User is proficient in AI toolchains and automation pipelines; MCP protocol development can directly reuse existing skill set, only ad platform API integration and compliance are new challenges.",
+      "categoryId": 2,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Aiolum (citing TrustMRR/Stripe verification)",
+        "grade": "A",
+        "url": "https://aiolum.com/story/adspirer/"
+      }
+    },
+    {
+      "id": 345,
+      "boardId": 371,
+      "title": "DropMyPage: Convert HTML/PDF to Short Links with QR Codes",
+      "what": "Converts HTML pages or PDF files into short links and QR codes. Free version expires in 7 days with no registration required; Pro version at $9.99/month supports permanent links and content editing without reprinting QR codes.",
+      "moneyLogic": "Individuals/small teams subscribe for permanent, editable short links and QR codes, solving the pain points of free version's 7-day expiry and uneditable content.",
+      "incomeEvidence": "Author states: acquired first stranger paying user at $9.99/month after 33 days live, site gets ~20 daily visitors.",
+      "cost": "Conservative estimate: domain $10-15/year, static hosting $0-5/month (Cloudflare Pages/Workers), self-hosted or third-party short link API ~$0-20/month, QR code library free, total ~$20-50/month (dev time opportunity cost not included).",
+      "timeCost": "Original gave no hours; estimated initial dev 1-2 weeks (AI-assisted), then a few hours weekly for abuse handling, billing, and iteration.",
+      "risks": "Very little traction (daily visits <50), many free static hosting + short link alternatives, user-uploaded illicit content causing abuse and hosting legal liability, high maintenance burden on solo founder.",
+      "firstStep": "Today build MVP in 1 hour with Cloudflare Workers + KV: frontend uploads HTML/PDF → generate short code stored in KV → return short link and QR code image; after deploy, post on X/Reddit to test demand.",
+      "matchScore": 65,
+      "matchReason": "You excel at content sites and AI automation pipelines; tool sites belong to the same traffic monetization track where you can reuse SEO and deployment experience, but need to shore up SaaS operations and compliance risk control gaps.",
+      "categoryId": 6,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Slap Alert (retelling founder Atul's self-report on X)",
+        "grade": "C",
+        "url": "https://slapalert.com/blog/whats-working-2026-12-03"
+      }
+    },
+    {
+      "id": 346,
+      "boardId": 369,
+      "title": "Codédex: Gamified Programming Learning Platform",
+      "what": "Offers 250+ hours of free programming courses, uses gamification to attract Gen Z learners, Club membership at $9.99/month unlocks advanced content and community",
+      "moneyLogic": "Learners subscribe monthly to Club membership ($9.99/month) for advanced courses, project practice, and community perks; free courses serve as acquisition funnel",
+      "incomeEvidence": "TrustMRR verified via Stripe (2026-11-27): last 30 days revenue $66,376, last 12 months $885,776, cumulative $1,563,242, MRR $79,042, 6,311 active subscribers, MRR MoM -3.3%; founder claims ~2 million users",
+      "cost": "Original text does not disclose specific costs; started solo in 2022, later raised ~$1M pre-seed funding, estimated main investments in course content production, development, and servers.",
+      "timeCost": "Founder invested full-time, early solo full-stack development + content production, built team with division of labor after funding; original text gives no specific hours, qualitatively full-time high-intensity investment",
+      "risks": "Already funded, not pure bootstrapping; faces competition from giants like Codecademy and freeCodeCamp; AI coding tools (e.g., Cursor, Copilot) may reduce demand for traditional programming learning; MRR down 3.3% in last 30 days signals slowing growth",
+      "firstStep": "Register for a free Codédex account today, experience the first 3 courses, deconstruct its gamified level design and membership conversion path, produce a competitor analysis document.",
+      "matchScore": 65,
+      "matchReason": "User excels at content sites and AI-automated content production, reusable for programming tutorial production and SEO acquisition, but lacks systematic course design and community operations experience",
+      "categoryId": 15,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Webhunter (citing TrustMRR/Stripe verification)",
+        "grade": "A",
+        "url": "https://webhunter.io/en/stories/codedex"
+      }
+    },
+    {
+      "id": 347,
+      "boardId": 375,
+      "title": "Gojiberry: Manual Validation First, Then Productization B2B Outreach",
+      "what": "A B2B SaaS that mines high-intent leads based on purchase intent signals and automates personalized outreach, starting with manual service to validate demand before building the product.",
+      "moneyLogic": "B2B companies pay monthly/annual subscriptions because the tool shortens sales cycles and improves lead conversion rates, directly tying to revenue growth.",
+      "incomeEvidence": "Author self-reported: reached $27k MRR in December 2025, with $35,000 in sales that month (Indie Hackers interview dated 2026-01-15).",
+      "cost": "Conservative estimate: $0-$5k startup (manual + virtual assistant hours, basic SaaS subscriptions, domain/server), excluding founder time cost.",
+      "timeCost": "Original text gives no precise hours; early stage involved full summer of manual search and validation by founder plus VAs, then shifted to team operations/maintenance after productization.",
+      "risks": "LinkedIn anti-automation rule tightening causing bans/throttling; spam and privacy compliance risks; intent data quality fluctuations; fierce competition in AI sales space; team operations not replicable by solo founder.",
+      "firstStep": "Read the full Indie Hackers interview today, extract the founder's specific SOPs for early manual validation (lead filtering criteria, outreach script templates, VA management process), and document as an executable checklist.",
+      "matchScore": 40,
+      "matchReason": "User excels at Chinese content sites and mini-games but lacks English B2B sales domain knowledge, LinkedIn ecosystem experience, and overseas enterprise service resources — core moats don't match.",
+      "categoryId": 24,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers Founder Interview",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/tech/validating-via-services-before-building-a-27k-mrr-product-7FrT6FXChPOiUK4PbXFp"
+      }
+    },
+    {
+      "id": 348,
+      "boardId": 376,
+      "title": "Umlaut Consulting: Sell Consulting First, Then Build Product",
+      "what": "Provides data/AI strategy, governance, and organizational change consulting to organizations, billing by day/half-day hours, no fixed-price projects.",
+      "moneyLogic": "Enterprise clients pay to solve high-level issues like data/AI strategy implementation, governance compliance, and organizational change, procuring professional services by expert hours.",
+      "incomeEvidence": "Author states: monthly service revenue exceeded $15k within a few months of starting (non-SaaS MRR)",
+      "cost": "Conservative estimate: $1k-5k (company registration, tool subscriptions, basic marketing); original text did not disclose startup costs.",
+      "timeCost": "Full-time commitment, 40-60 hours/week (including client delivery, client acquisition, multi-project context switching); original text gave no exact hours.",
+      "risks": "Heavily dependent on founder's 30 years of personal experience and network, difficult to scale; 30-day payment terms strain cash flow; client acquisition relies on personal brand rather than reusable channels; high context-switching costs limit parallel project count.",
+      "firstStep": "Read the full original interview on Indie Hackers today, and list Günter's pricing model and client acquisition channel details.",
+      "matchScore": 35,
+      "matchReason": "User background is content sites and mini-game development, lacking the deep industry experience and executive network required for enterprise data/AI strategy consulting.",
+      "categoryId": 25,
+      "issueDate": "2026-12-30",
+      "featured": false,
+      "source": {
+        "name": "Indie Hackers Founder Interview",
+        "grade": "C",
+        "url": "https://www.indiehackers.com/post/services/building-a-15k-mrr-services-company-to-fund-saas-development-7f368CGtm39oHEoUQPYt"
       }
     }
   ],
@@ -8427,6 +8786,54 @@ window.FALLBACK_DATA_EN = {
       "source": {
         "name": "Beijing Daily (reprinted via Sina)",
         "url": "https://k.sina.com.cn/article_5426766895_14375e42f0010325dr.html"
+      }
+    },
+    {
+      "id": 67,
+      "boardId": 87,
+      "title": "Xianyu selling overseas model accounts/API Keys/Token quotas and other gray-market categories",
+      "reason": "Xianyu's AI services explicitly prohibit: overseas model account trading/renting/sharing, API Keys and proxies, Token/quota sales, jailbreaking, removing AI watermarks, deepfakes, ghostwriting papers, etc. According to official figures, sellers' average monthly GMV is only ¥897; relying on gray-market categories for volume faces risks of delisting, account bans, and fund freezes; the legitimate path is selling deliverable results (e.g., PPTs, website building) rather than tool operations and account quotas.",
+      "categoryId": 1,
+      "issueDate": "2026-12-30",
+      "source": {
+        "name": "Juejin",
+        "url": "https://juejin.cn/post/7719780758466347071"
+      }
+    },
+    {
+      "id": 68,
+      "boardId": 86,
+      "title": "Xiaohongshu Psychological/Emotional Tests Impersonating Diagnosis, Absolute Promises, and Reselling IP Image Packs",
+      "reason": "Although emotional interactive tests are popular, psychological/emotional test pages must clearly state 'for entertainment/emotional reference only' and must never touch medical diagnosis or absolute promise language; reselling fixed image packs with IP copyright is equally a red line and should be changed to users uploading their own photos for customization or original visuals. Product details must also specify usage environment boundaries upfront; test the complete link on your own phone before launch to avoid violations, takedowns, and negative reviews/refunds.",
+      "categoryId": 3,
+      "issueDate": "2026-12-30",
+      "source": {
+        "name": "BnoAI Blog",
+        "url": "https://blog.bnoai.com/docs/get-money/commerce/xiaohongshu/xhs-virtual-product-52w-three-new-plays-30-directions"
+      }
+    },
+    {
+      "id": 69,
+      "boardId": 85,
+      "title": "WeChat Official Account non-human automated creation / matrix bulk posting for traffic monetization",
+      "reason": "On March 27, 2026, WeChat Operating Standards added a \"non-human automated creation behavior\" clause: AI, scripts, or APIs must not be used to replace real humans in creation or publishing, nor may such tutorials be disseminated; violating content will be throttled or deleted, and accounts may be restricted or even banned. AI can only assist with research, polishing, and proofreading. The tactic of using AI bulk matrix accounts for traffic monetization is now explicitly a violation, and small-account real testing showed first-day 700+ reads yielded only ¥2.78 — don't base expectations on the high earnings people show off.",
+      "categoryId": 7,
+      "issueDate": "2026-12-30",
+      "source": {
+        "name": "Sheep5",
+        "url": "https://sheep5.net/archives/26121819"
+      }
+    },
+    {
+      "id": 70,
+      "boardId": 84,
+      "title": "\"Learn Now, Pay Later / Interest-Free Installment\" AI Training Loan: Fake Recruitment Lures Then Sells Pre-Job Training",
+      "reason": "The scheme uses fake recruitment to first undermine abilities, then sells \"pre-job training,\" packaging consumer loans as learn-now-pay-later / interest-free installments, promising order income to repay loans and side gigs to cover monthly payments; the training company and loan company are separate entities, with guaranteed employment / guaranteed order promises not written into contracts, leaving loans still due when courses or orders fall through, accompanied by high penalties and refund disputes. In the example, tuition was about ¥23,000, post-entry monthly repayment about ¥2,000, interest several thousand yuan. Anything requiring payment first / debt first before work is a red line to avoid.",
+      "categoryId": 15,
+      "issueDate": "2026-12-30",
+      "source": {
+        "name": "Tencent Cloud Developer Community",
+        "url": "https://developer.cloud.tencent.com.cn/article/2822404"
       }
     }
   ]
