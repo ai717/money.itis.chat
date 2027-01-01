@@ -1,7 +1,7 @@
 {
  "site": "搞钱项目库",
  "subject": "真实搞钱项目拆解：赚钱逻辑、收入证据、成本、风险与第一步",
- "exportedAt": "2026-12-30T10:40:00+08:00",
+ "exportedAt": "2027-01-01T10:40:00+08:00",
  "source": "Muse 空间 gao-qian-xiang-mu 的 getState 结构化导出",
  "categories": [
   {
@@ -334,6 +334,13 @@
    "date": "2026-12-30",
    "projectCount": 16,
    "warningCount": 4,
+   "status": "done"
+  },
+  {
+   "id": 26,
+   "date": "2027-01-01",
+   "projectCount": 14,
+   "warningCount": 2,
    "status": "done"
   }
  ],
@@ -7657,7 +7664,7 @@
    "matchReason": "用户具备小游戏开发经验与AI自动化流水线能力，可直接复用技术栈与分发渠道",
    "categoryId": 5,
    "issueDate": "2026-12-30",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "AI Radar（转硅星人Pro/AI故事计划）",
     "grade": "B",
@@ -7992,6 +7999,314 @@
     "name": "Indie Hackers创始人访谈",
     "grade": "C",
     "url": "https://www.indiehackers.com/post/services/building-a-15k-mrr-services-company-to-fund-saas-development-7f368CGtm39oHEoUQPYt"
+   }
+  },
+  {
+   "id": 349,
+   "boardId": 388,
+   "title": "Slashspace：无限画布AI对话桌面应用",
+   "what": "桌面端无限画布AI对话应用，用户自带API Key，一次性付费与年费并行",
+   "moneyLogic": "重度AI用户为多模型并行对话与上下文管理付费，年费89美元",
+   "incomeEvidence": "TrustMRR读Stripe核验：累计134247美元，近30天994美元，MRR283美元33订阅；创始人自述改一次性付费后六个月约80000美元",
+   "cost": "创始人自述运营约50美元/月托管加约200美元编码工具",
+   "timeCost": "开发数月上线，之后每周约10小时维护",
+   "risks": "一次性收入无续费垫子，曝光停收入停；依赖模型厂商政策；桌面分发与跨平台维护成本",
+   "firstStep": "今日体验同类无限画布工具，拆解交互与模型适配架构出MVP清单",
+   "matchScore": 85,
+   "matchReason": "AI工具重度用户且有自动化流水线，可快速验证",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": true,
+   "source": {
+    "name": "Clownfish",
+    "grade": "A",
+    "url": "https://clownfish101.com/en/chart/articles/slashspace-one-time-sales-restart"
+   }
+  },
+  {
+   "id": 350,
+   "boardId": 395,
+   "title": "内容站挂牌行情：中位2.4倍年利润要价",
+   "what": "把已盈利内容站按年净利倍数挂牌出售，或买入靠广告联盟经营",
+   "moneyLogic": "买家为已有搜索流量与广告联盟收入付倍数价",
+   "incomeEvidence": "2027-01-01样本12站：中位月净利9936美元、中位利润率86%、中位2.4倍年利润要价；要价非成交价",
+   "cost": "样本中位要价228628美元、最低96188美元",
+   "timeCost": "样本挂牌每周1-25小时不等，中位站维护较轻",
+   "risks": "要价非成交；搜索算法与联盟佣金变动；流量集中与外链质量需尽调",
+   "firstStep": "本周筛3-5个挂牌站并用尽调清单核流量收入来源",
+   "matchScore": 78,
+   "matchReason": "已有中文内容站与AI流水线，出售或买入都可复用",
+   "categoryId": 8,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "AcqScout",
+    "grade": "B",
+    "url": "https://www.acqscout.com/businesses-for-sale/model/content-site"
+   }
+  },
+  {
+   "id": 351,
+   "boardId": 393,
+   "title": "AI Agent用例目录站加每日通讯卖广告位",
+   "what": "AI Agent用例目录站配套每日通讯推送精选用例，卖广告位",
+   "moneyLogic": "工具厂商买周广告位精准触达AI落地人群",
+   "incomeEvidence": "创始人自述近一月广告收入1800美元、周广告位约500美元，未独立核实；5431订阅打开率28.1%",
+   "cost": "原文未披露；自建最小闭环约数千元域名服务器与采集脚本",
+   "timeCost": "冷启动2-3周，后续每周8-12小时维护",
+   "risks": "收入未核实；依赖既有粉丝基础；广告预算随AI热度波动",
+   "firstStep": "今天抓取50个高质量用例生成首期通讯草稿测打开率",
+   "matchScore": 78,
+   "matchReason": "契合中文资讯站与自动化采集流水线",
+   "categoryId": 7,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Solo Business Review",
+    "grade": "C",
+    "url": "https://solo.subme.me/en/i/na-tool-guide-newsletter-aqxj"
+   }
+  },
+  {
+   "id": 352,
+   "boardId": 391,
+   "title": "闲鱼AI文案代写服务",
+   "what": "闲鱼上架多款AI辅助文案服务，大模型初稿加人工改稿交付",
+   "moneyLogic": "个人小商家付低单价买省时体面文案",
+   "incomeEvidence": "个案自报28天67单5840元单均约87元；源文提醒近六成AI副业月入不到800元",
+   "cost": "近乎零，只用现成AI工具与闲鱼账号",
+   "timeCost": "每晚约2小时接单改稿",
+   "risks": "单价低量不稳；同质化竞争；账号限流断单；退款维权",
+   "firstStep": "今天上架一款29.9元文案优化服务并挂链接试单",
+   "matchScore": 78,
+   "matchReason": "契合中文写作加AI流水线，零成本变现",
+   "categoryId": 1,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "副业日报 fuyeribao",
+    "grade": "C",
+    "url": "https://fuyeribao.com/zh/daily/2026-12-30.html"
+   }
+  },
+  {
+   "id": 353,
+   "boardId": 387,
+   "title": "SiteSeeker：AI挖掘无网站商家并生成样站推销",
+   "what": "扫描无网站本地商家线索，用AI生成样站，建站服务商拿样站推销成单",
+   "moneyLogic": "建站服务商订阅29/49/99美元/月获取线索与AI样站",
+   "incomeEvidence": "TrustMRR经Stripe核验2026-12-16：52订阅、MRR1670美元、累计20854美元、峰值3246美元；单笔1700美元成交为创始人转述未核",
+   "cost": "原文未披露；第三方估算基础约165美元，AI建站工具约10-40美元/月",
+   "timeCost": "一人全职运营，预计每周40-50小时",
+   "risks": "线索数据合规；AI样站质量决定成单；单人关键人风险；MRR已从峰值回落",
+   "firstStep": "本周对50个无网站本地商家生成样站，测试推销转化",
+   "matchScore": 78,
+   "matchReason": "有AI建站流水线可复用样站环节",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "副业日报 fuyeribao",
+    "grade": "A",
+    "url": "https://fuyeribao.com/en/guides/siteseeker-local-leads-52-subs.html"
+   }
+  },
+  {
+   "id": 354,
+   "boardId": 384,
+   "title": "DevHunt：开发者工具目录站卖付费上架位",
+   "what": "建立垂直领域开发者工具目录站，向工具开发者收取上架费与赞助费",
+   "moneyLogic": "工具开发者付费获取曝光与SEO外链；赞助商买首页/分类页展示位获精准流量",
+   "incomeEvidence": "创始人自报：近30天毛销售额13711美元（截至2026-12-23），累计227145美元；17个赞助、28次升级、200+付费上架；58276订阅者。毛销售额非净利润。",
+   "cost": "原文未披露；复制版约0-200美元/月（域名、静态托管、收款工具），主要成本是三年冷启动时间",
+   "timeCost": "冷启动3-6个月，之后每周10-15小时维护运营",
+   "risks": "创始人自报未经审计；目录站依赖SEO，付费上架易触发搜索引擎惩罚；赛道竞争激烈，需持续产出内容维持权重",
+   "firstStep": "本周用AI流水线生成首批50条结构化工具卡片，搭建演示站验证收录与排名",
+   "matchScore": 78,
+   "matchReason": "有中文内容站与AI自动化流水线，可低成本生产目录内容",
+   "categoryId": 6,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "B",
+    "url": "https://opcreport.cn/opc-report-2026-12-31-1319/"
+   }
+  },
+  {
+   "id": 355,
+   "boardId": 397,
+   "title": "ScreenshotOne：网页截图API订阅服务",
+   "what": "开发者调用的网页截图API，按调用量订阅分级",
+   "moneyLogic": "开发者团队为自动化截图、归档监控付费订阅",
+   "incomeEvidence": "创始人自述2026年9月MRR约36000美元、11月下旬33500美元，1000+付费客户，基础版17美元/月，月流失7-9%",
+   "cost": "原文未披露；无融资单人运营，渲染基础设施为主要支出",
+   "timeCost": "单人全职持续运营与SEO内容",
+   "risks": "SEO获客停滞下滑；流失率高；大厂与自建方案替代；单人单点故障",
+   "firstStep": "今日试用其免费额度，对比自建方案成本出决策表",
+   "matchScore": 72,
+   "matchReason": "AI自动化流水线可集成截图能力，有SEO经验",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Webhunter",
+    "grade": "C",
+    "url": "https://webhunter.io/en/stories/screenshotone"
+   }
+  },
+  {
+   "id": 356,
+   "boardId": 390,
+   "title": "小红书心理测试数字产品自动化变现",
+   "what": "AI生成趣味心理测试题部署静态网页，小红书图文引流，店铺自动发货",
+   "moneyLogic": "用户付1-3元买单次测试报告，靠低价冲动消费与不断出新题",
+   "incomeEvidence": "转述账号3462粉丝332天29万单，按均价2元估算约58万元（非后台）；单链接0.98元已售7.2万+（页面销量）",
+   "cost": "约几十元/年域名，静态托管可用免费额度",
+   "timeCost": "冷启动2-4周，后续每周5-10小时出新题与复盘",
+   "risks": "数据转述未核后台；同质化判重限流；站外引流违规；低价需大流量",
+   "firstStep": "今天跑10个测试选题并部署一个静态测试页验证",
+   "matchScore": 72,
+   "matchReason": "有小红书图文与AI建站流水线，闭环边际成本低",
+   "categoryId": 3,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "ZetaKnow转述X帖",
+    "grade": "C",
+    "url": "https://zetaknow.com/post/x-2137707637596946741"
+   }
+  },
+  {
+   "id": 357,
+   "boardId": 386,
+   "title": "Krumzi - AI可编辑分层设计工具",
+   "what": "AI生成可编辑分层平面设计，可经MCP在ChatGPT/Claude中调用",
+   "moneyLogic": "19-89美元/月订阅加49美元30天通行证，用户为效率与可编辑源文件付费",
+   "incomeEvidence": "TrustMRR读Polar核验2026-12-09：MRR2270美元、79订阅，近30天2740美元，2026年3-12月共11973美元",
+   "cost": "原文未披露启动成本；挂牌要价95000美元非成交价",
+   "timeCost": "自建MVP约3-6个月，运营每周10-20小时",
+   "risks": "MRR规模小；MCP依赖第三方平台政策；AI设计赛道竞争激烈；挂牌估值溢价高",
+   "firstStep": "并行跑一周自建原型验证可编辑分层输出，并核其财务与流失数据",
+   "matchScore": 72,
+   "matchReason": "契合AI工具与内容生产流水线，可接入现有管线",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Aiolum",
+    "grade": "A",
+    "url": "https://aiolum.com/story/krumzi/"
+   }
+  },
+  {
+   "id": 358,
+   "boardId": 392,
+   "title": "Etsy Canva/网站模板数字产品店",
+   "what": "在Etsy卖Canva教练模板与网站模板，Pinterest与Etsy Ads引流",
+   "moneyLogic": "教练创作者为省设计时间买模板，靠长尾SEO持续出单",
+   "incomeEvidence": "作者自述2026年4131美元108单同比降42%，累计17477.74美元254单，头号模板1319美元46单",
+   "cost": "原文未披露；刊登费、设计工具与广告测试为主要支出",
+   "timeCost": "制作模板数周，上线后每周5-10小时优化",
+   "risks": "依赖平台算法与广告成本；收入下滑；模板同质化易被复制；头部款集中",
+   "firstStep": "本周做一套细分模板上架测试并配Pinterest引流图",
+   "matchScore": 65,
+   "matchReason": "有模板制作与内容站引流基础",
+   "categoryId": 3,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "En Route with Emily (Substack)",
+    "grade": "C",
+    "url": "https://enroutewithemily.substack.com/p/my-2026-etsy-digital-product-numbers"
+   }
+  },
+  {
+   "id": 359,
+   "boardId": 389,
+   "title": "AI写歌定制接单",
+   "what": "用AI音乐工具按需创作求婚曲、生日歌等定制歌曲并接单交付",
+   "moneyLogic": "个人客户为情感表达付定制费，播放分成作长尾",
+   "incomeEvidence": "公开报道未独立审计：前两月47.2元、第三月1500元、一首求婚曲3000元，与3980元学费相抵约+567.2元；40多首歌每月几百元播放收益",
+   "cost": "案例学费3980元加工具会员；先做样曲验证可近乎零启动",
+   "timeCost": "日均2-4小时制作沟通，单曲1-3小时",
+   "risks": "幸存者偏差；版权合规；工具门槛降低致价格战；先交培训费风险",
+   "firstStep": "今天用AI音乐工具生成3首同主题样曲建作品集，先别买课",
+   "matchScore": 65,
+   "matchReason": "可复用AI生成与内容分发，需补音乐审美与客户沟通",
+   "categoryId": 22,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "APURE OPC案例库",
+    "grade": "C",
+    "url": "http://apure.top/cases/"
+   }
+  },
+  {
+   "id": 360,
+   "boardId": 396,
+   "title": "兼职CMO咨询+付费社群+播客组合模式",
+   "what": "B2B兼职CMO咨询加播客通讯与付费社群组合变现",
+   "moneyLogic": "企业付咨询费，会员付社群月费，赞助商买受众触达",
+   "incomeEvidence": "自述2026年预计收入约110000美元，赞助加社群约占32.5%，社群MRR约1300美元；收入非利润未核实",
+   "cost": "原文未披露；建站邮件播客社群工具首年约数千美元",
+   "timeCost": "内容社群约2天/周，总工时3.5-4天/周",
+   "risks": "依赖个人品牌人脉难复制；社群规模小；内容需长周期积累",
+   "firstStep": "梳理现有受众画像，测试一个垂直付费社群选题",
+   "matchScore": 55,
+   "matchReason": "有内容站社群资产，但B2B咨询人脉与播客能力缺口大",
+   "categoryId": 16,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Clownfish",
+    "grade": "C",
+    "url": "https://clownfish101.com/en/chart/articles/kaletka-fewer-days-same-revenue"
+   }
+  },
+  {
+   "id": 361,
+   "boardId": 385,
+   "title": "Kupkaike：AI选品工具扫描主流平台生成数字产品包",
+   "what": "扫描Etsy、Gumroad、Shopify与KDP找数字产品空位，并生成指南、工作簿、封面与销售文案等产品包",
+   "moneyLogic": "数字产品创作者付费订阅或购买选品报告与成品包，解决选品难、做包慢",
+   "incomeEvidence": "Indie Hackers Stripe核验：2026年3-9月累计1468美元；2026-10-30近30天仅45美元，明显衰退",
+   "cost": "原文未披露；用AI编程工具自建约20-200美元/月工具费加域名托管",
+   "timeCost": "MVP开发2-3周，上线后每周约10-15小时维护",
+   "risks": "收入衰退；依赖平台数据合规风险高；无护城河，大模型原生工具可替代；全自动生成同质化被平台惩罚",
+   "firstStep": "今天写最小原型抓取Etsy某细分类目Top100，输出CSV验证可行性",
+   "matchScore": 55,
+   "matchReason": "契合AI流水线与数字产品雷达，但收入衰退与合规风险拉低分数",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-18-1605/"
+   }
+  },
+  {
+   "id": 362,
+   "boardId": 394,
+   "title": "家居无绳灯Shopify店挂牌#99084",
+   "what": "收购家居无绳灯Shopify店，接手短视频引流、邮件营销与3PL供应链",
+   "moneyLogic": "欧美消费者为设计与无绳便利付费，短视频加邮件复购获客",
+   "incomeEvidence": "挂牌口径年收入364560美元、年净利53332美元、利润率15%、1.8倍要价，平台已审核",
+   "cost": "要价95997美元，库存通常不含价内需另备货款",
+   "timeCost": "卖家自述约20小时/周做内容广告邮件",
+   "risks": "短视频流量单一；利润率薄；库存垫资；接手内容产出不确定",
+   "firstStep": "今日查看完整挂牌财务与流量拆解并索要近90天广告后台",
+   "matchScore": 45,
+   "matchReason": "跨境电商经验有限，利润率薄且依赖单一流量",
+   "categoryId": 18,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers",
+    "grade": "A",
+    "url": "https://empireflippers.com/listing/99084/"
    }
   }
  ],
@@ -8834,6 +9149,30 @@
    "source": {
     "name": "腾讯云开发者社区",
     "url": "https://developer.cloud.tencent.com.cn/article/2822404"
+   }
+  },
+  {
+   "id": 71,
+   "boardId": 90,
+   "title": "小红书测试品同质化搬运与站外引流",
+   "reason": "照搬题目图片触发判重限流，私信引流违规，临时链接发货失效；须原创重写站内成交绑自有域名",
+   "categoryId": 3,
+   "issueDate": "2027-01-01",
+   "source": {
+    "name": "ZetaKnow转述X帖",
+    "url": "https://zetaknow.com/post/x-2137707637596946741"
+   }
+  },
+  {
+   "id": 72,
+   "boardId": 89,
+   "title": "漏斗未跑通就买流量投放",
+   "reason": "避坑条：1093美元广告换63节免费试听0销售，免费渠道付费转化未验证前不要买流量",
+   "categoryId": 15,
+   "issueDate": "2027-01-01",
+   "source": {
+    "name": "副业日报 fuyeribao",
+    "url": "https://fuyeribao.com/zh/daily/2026-12-30.html"
    }
   }
  ]

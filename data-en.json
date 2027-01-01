@@ -1,7 +1,7 @@
 {
  "site": "Money Project Library",
  "subject": "Real money-making projects, deconstructed: how they make money, income evidence, costs and first steps",
- "exportedAt": "2026-12-30T10:40:00+08:00",
+ "exportedAt": "2027-01-01T10:40:00+08:00",
  "source": "Structured getState export from the Muse space gao-qian-xiang-mu",
  "categories": [
   {
@@ -334,6 +334,13 @@
    "date": "2026-12-30",
    "projectCount": 16,
    "warningCount": 4,
+   "status": "done"
+  },
+  {
+   "id": 26,
+   "date": "2027-01-01",
+   "projectCount": 14,
+   "warningCount": 2,
    "status": "done"
   }
  ],
@@ -7657,7 +7664,7 @@
    "matchReason": "User has mini-game dev experience and AI automation pipeline capability, can directly reuse tech stack and distribution channels",
    "categoryId": 5,
    "issueDate": "2026-12-30",
-   "featured": true,
+   "featured": false,
    "source": {
     "name": "AI Radar (repost from SiliconStar Pro/AI Story Project)",
     "grade": "B",
@@ -7992,6 +7999,314 @@
     "name": "Indie Hackers Founder Interview",
     "grade": "C",
     "url": "https://www.indiehackers.com/post/services/building-a-15k-mrr-services-company-to-fund-saas-development-7f368CGtm39oHEoUQPYt"
+   }
+  },
+  {
+   "id": 349,
+   "boardId": 388,
+   "title": "Slashspace: Infinite Canvas AI Chat Desktop App",
+   "what": "Desktop infinite canvas AI chat app, users bring their own API Key, one-time payment and annual subscription in parallel",
+   "moneyLogic": "Heavy AI users pay for multi-model parallel chat and context management, annual fee $89",
+   "incomeEvidence": "TrustMRR reads Stripe verified: cumulative $134247, last 30 days $994, MRR $283 with 33 subscriptions; founder states ~$80000 in six months after switching to one-time payment",
+   "cost": "Founder states operations ~$50/month hosting plus ~$200 coding tools",
+   "timeCost": "Developed for several months before launch, then ~10 hours/week maintenance",
+   "risks": "One-time revenue has no renewal cushion, exposure stops means income stops; dependent on model vendor policies; desktop distribution and cross-platform maintenance costs",
+   "firstStep": "Today experience similar infinite canvas tools, deconstruct interaction and model adaptation architecture for MVP checklist",
+   "matchScore": 85,
+   "matchReason": "Heavy AI tool user with automation pipeline, can validate quickly",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": true,
+   "source": {
+    "name": "Clownfish",
+    "grade": "A",
+    "url": "https://clownfish101.com/en/chart/articles/slashspace-one-time-sales-restart"
+   }
+  },
+  {
+   "id": 350,
+   "boardId": 395,
+   "title": "Content site listing market: median 2.4x annual profit asking price",
+   "what": "List profitable content sites for sale at annual net profit multiples, or buy and operate via ad networks",
+   "moneyLogic": "Buyers pay a multiple for existing search traffic and ad network revenue",
+   "incomeEvidence": "2027-01-01 sample of 12 sites: median monthly net profit $9936, median profit margin 86%, median 2.4x annual profit asking price; asking price not sale price",
+   "cost": "Sample median asking price $228628, minimum $96188",
+   "timeCost": "Sample listings range 1-25 hours/week, median sites require lighter maintenance",
+   "risks": "Asking price not sale price; search algorithm and affiliate commission changes; traffic concentration and backlink quality require due diligence",
+   "firstStep": "This week screen 3-5 listed sites and verify traffic revenue sources with due diligence checklist",
+   "matchScore": 78,
+   "matchReason": "Existing Chinese content sites and AI pipelines, reusable whether selling or buying",
+   "categoryId": 8,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "AcqScout",
+    "grade": "B",
+    "url": "https://www.acqscout.com/businesses-for-sale/model/content-site"
+   }
+  },
+  {
+   "id": 351,
+   "boardId": 393,
+   "title": "AI Agent Use Case Directory Site with Daily Newsletter Selling Ad Slots",
+   "what": "AI Agent use case directory site paired with daily newsletter pushing curated use cases, selling ad slots",
+   "moneyLogic": "Tool vendors buy weekly ad slots to precisely reach AI implementation audience",
+   "incomeEvidence": "Founder claims near one month ad revenue $1800, weekly ad slot ~$500, not independently verified; 5431 subscribers open rate 28.1%",
+   "cost": "Original undisclosed; self-build minimal loop approx several thousand CNY domain server and scraping scripts",
+   "timeCost": "Cold start 2-3 weeks, ongoing 8-12 hours per week maintenance",
+   "risks": "Revenue unverified; relies on existing fan base; ad budgets fluctuate with AI hype",
+   "firstStep": "Today scrape 50 high-quality use cases generate first newsletter draft test open rate",
+   "matchScore": 78,
+   "matchReason": "Fits Chinese info site with automated scraping pipeline",
+   "categoryId": 7,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Solo Business Review",
+    "grade": "C",
+    "url": "https://solo.subme.me/en/i/na-tool-guide-newsletter-aqxj"
+   }
+  },
+  {
+   "id": 352,
+   "boardId": 391,
+   "title": "Xianyu AI Copywriting Service",
+   "what": "List multiple AI-assisted copywriting services on Xianyu, deliver with LLM first draft plus human revision",
+   "moneyLogic": "Individual small merchants pay low unit price for time-saving, professional copy",
+   "incomeEvidence": "Self-reported case: 67 orders in 28 days, ¥5840 total, avg ~¥87 per order; source notes nearly 60% of AI side hustles earn under ¥800/month",
+   "cost": "Near zero, only uses existing AI tools and Xianyu account",
+   "timeCost": "~2 hours per evening for orders and revisions",
+   "risks": "Low unit price, unstable volume; homogenized competition; account throttling order loss; refund disputes",
+   "firstStep": "List a ¥29.9 copy optimization service today and post link for test orders",
+   "matchScore": 78,
+   "matchReason": "Fits Chinese writing + AI pipeline, zero-cost monetization",
+   "categoryId": 1,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Side Hustle Daily fuyeribao",
+    "grade": "C",
+    "url": "https://fuyeribao.com/zh/daily/2026-12-30.html"
+   }
+  },
+  {
+   "id": 353,
+   "boardId": 387,
+   "title": "SiteSeeker: AI Digs Up Website-Less Merchants and Generates Demo Sites for Pitching",
+   "what": "Scan leads for local businesses without websites, use AI to generate demo sites, web agencies pitch with demo sites to close deals",
+   "moneyLogic": "Web agencies subscribe at $29/49/99 per month for leads and AI demo sites",
+   "incomeEvidence": "TrustMRR verified via Stripe 2026-12-16: 52 subscriptions, MRR $1,670, cumulative $20,854, peak $3,246; single $1,700 deal claimed by founder, unverified",
+   "cost": "Original undisclosed; third-party estimates base ~$165, AI site builder tools ~$10-40/month",
+   "timeCost": "Solo full-time operation, estimated 40-50 hours/week",
+   "risks": "Lead data compliance; AI demo site quality determines conversions; solo key-person risk; MRR declined from peak",
+   "firstStep": "This week generate demo sites for 50 website-less local businesses, test pitch conversion",
+   "matchScore": 78,
+   "matchReason": "Have AI site-building pipeline reusable for demo-site step",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "副业日报 fuyeribao",
+    "grade": "A",
+    "url": "https://fuyeribao.com/en/guides/siteseeker-local-leads-52-subs.html"
+   }
+  },
+  {
+   "id": 354,
+   "boardId": 384,
+   "title": "DevHunt: Developer Tools Directory Site Selling Paid Listing Slots",
+   "what": "Build a vertical developer tools directory site, charging tool developers listing fees and sponsorship fees",
+   "moneyLogic": "Tool developers pay for exposure and SEO backlinks; sponsors buy homepage/category page display slots for targeted traffic",
+   "incomeEvidence": "Founder self-reported: $13,711 gross sales in last 30 days (as of 2026-12-23), $227,145 cumulative; 17 sponsorships, 28 upgrades, 200+ paid listings; 58,276 subscribers. Gross sales ≠ net profit.",
+   "cost": "Original undisclosed; clone version ~$0-200/month (domain, static hosting, payment tools), main cost is 3-year cold start time",
+   "timeCost": "Cold start 3-6 months, then 10-15 hours/week maintenance and operations",
+   "risks": "Founder self-reported, unaudited; directory site relies on SEO, paid listings risk search engine penalties; fierce competition, requires continuous content production to maintain authority",
+   "firstStep": "This week use AI pipeline to generate first 50 structured tool cards, build demo site to verify indexing and ranking",
+   "matchScore": 78,
+   "matchReason": "Has Chinese content site and AI automation pipeline, can produce directory content at low cost",
+   "categoryId": 6,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "B",
+    "url": "https://opcreport.cn/opc-report-2026-12-31-1319/"
+   }
+  },
+  {
+   "id": 355,
+   "boardId": 397,
+   "title": "ScreenshotOne: Webpage Screenshot API Subscription Service",
+   "what": "Webpage screenshot API for developers, tiered subscription by call volume",
+   "moneyLogic": "Developer teams pay for subscriptions to automate screenshots and archival monitoring",
+   "incomeEvidence": "Founder states Sept 2026 MRR ~$36,000, late Nov $33,500, 1,000+ paying customers, basic plan $17/month, monthly churn 7-9%",
+   "cost": "Original undisclosed; bootstrapped solo operation, rendering infrastructure is main expense",
+   "timeCost": "Solo full-time ongoing operations and SEO content",
+   "risks": "SEO acquisition stalled and declining; high churn; replacement by big-tech and self-built solutions; solo single point of failure",
+   "firstStep": "Try its free tier today, compare self-build costs to produce decision matrix",
+   "matchScore": 72,
+   "matchReason": "AI automation pipelines can integrate screenshot capability, has SEO experience",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Webhunter",
+    "grade": "C",
+    "url": "https://webhunter.io/en/stories/screenshotone"
+   }
+  },
+  {
+   "id": 356,
+   "boardId": 390,
+   "title": "Xiaohongshu Psychological Test Digital Product Automated Monetization",
+   "what": "AI generates fun psychological test questions deployed as static webpages, Xiaohongshu image-text content drives traffic, shop auto-delivers",
+   "moneyLogic": "Users pay ¥1-3 for single test report, relying on low-price impulse purchases and continuous new questions",
+   "incomeEvidence": "Reposted account 3,462 followers 332 days 290K orders, estimated ~¥580K at avg ¥2 (not backend); single link ¥0.98 sold 72K+ (page sales)",
+   "cost": "~dozens of ¥/year domain, static hosting can use free tier",
+   "timeCost": "Cold start 2-4 weeks, then 5-10 hours/week for new questions and review",
+   "risks": "Reposted data not verified against backend; homogenization duplicate detection throttling; off-platform traffic violation; low price needs high traffic",
+   "firstStep": "Today run 10 test topics and deploy one static test page to validate",
+   "matchScore": 72,
+   "matchReason": "Have Xiaohongshu image-text and AI site-building pipeline, closed loop with low marginal cost",
+   "categoryId": 3,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "ZetaKnow reposted X post",
+    "grade": "C",
+    "url": "https://zetaknow.com/post/x-2137707637596946741"
+   }
+  },
+  {
+   "id": 357,
+   "boardId": 386,
+   "title": "Krumzi - AI Editable Layered Design Tool",
+   "what": "AI generates editable layered flat designs, callable via MCP in ChatGPT/Claude",
+   "moneyLogic": "$19-89/month subscription plus $49 30-day pass, users pay for efficiency and editable source files",
+   "incomeEvidence": "TrustMRR read Polar verification 2026-12-09: MRR $2270, 79 subscriptions, last 30 days $2740, Mar-Dec 2026 total $11973",
+   "cost": "Original text did not disclose startup cost; listed asking price $95000 not transaction price",
+   "timeCost": "Self-built MVP ~3-6 months, operations 10-20 hours/week",
+   "risks": "Small MRR scale; MCP depends on third-party platform policies; AI design track highly competitive; listed valuation premium high",
+   "firstStep": "Run self-built prototype for a week in parallel to verify editable layered output, and verify its financial and churn data",
+   "matchScore": 72,
+   "matchReason": "Fits AI tools and content production pipeline, can integrate into existing pipeline",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Aiolum",
+    "grade": "A",
+    "url": "https://aiolum.com/story/krumzi/"
+   }
+  },
+  {
+   "id": 358,
+   "boardId": 392,
+   "title": "Etsy Canva/Website Template Digital Product Shop",
+   "what": "Sell Canva coach templates and website templates on Etsy, drive traffic via Pinterest and Etsy Ads",
+   "moneyLogic": "Coach creators buy templates to save design time, sustained sales via long-tail SEO",
+   "incomeEvidence": "Author states 2026: $4131, 108 orders, down 42% YoY; cumulative $17477.74, 254 orders; top template $1319, 46 orders",
+   "cost": "Original not disclosed; listing fees, design tools, and ad testing are main expenses",
+   "timeCost": "Template creation takes weeks, 5-10 hours/week optimization after launch",
+   "risks": "Dependent on platform algorithms and ad costs; revenue decline; template homogenization easily copied; concentration in top sellers",
+   "firstStep": "This week create a niche template, launch test, and make Pinterest traffic-driving images",
+   "matchScore": 65,
+   "matchReason": "Have template creation and content site traffic-driving foundation",
+   "categoryId": 3,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "En Route with Emily (Substack)",
+    "grade": "C",
+    "url": "https://enroutewithemily.substack.com/p/my-2026-etsy-digital-product-numbers"
+   }
+  },
+  {
+   "id": 359,
+   "boardId": 389,
+   "title": "AI Songwriting Custom Orders",
+   "what": "Use AI music tools to create custom songs like proposal songs, birthday songs on demand, and take orders for delivery",
+   "moneyLogic": "Individual clients pay customization fees for emotional expression, playback revenue sharing as long tail",
+   "incomeEvidence": "Public reports not independently audited: first two months ¥47.2, third month ¥1500, one proposal song ¥3000, offset against ¥3980 tuition ≈ +¥567.2; 40+ songs earning a few hundred yuan monthly from playback revenue",
+   "cost": "Case tuition ¥3980 plus tool membership; make sample songs first to validate, near-zero startup",
+   "timeCost": "Daily average 2-4 hours production and communication, 1-3 hours per song",
+   "risks": "Survivorship bias; copyright compliance; tool barriers lowering leading to price wars; risk of paying training fees upfront",
+   "firstStep": "Today use AI music tools to generate 3 sample songs on same theme to build portfolio, don't buy course first",
+   "matchScore": 65,
+   "matchReason": "Can reuse AI generation and content distribution, need to supplement music aesthetics and client communication",
+   "categoryId": 22,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "APURE OPC Case Library",
+    "grade": "C",
+    "url": "http://apure.top/cases/"
+   }
+  },
+  {
+   "id": 360,
+   "boardId": 396,
+   "title": "Part-time CMO Consulting + Paid Community + Podcast Combo Model",
+   "what": "B2B part-time CMO consulting combined with podcast newsletter and paid community for monetization",
+   "moneyLogic": "Companies pay consulting fees, members pay community monthly fees, sponsors buy audience reach",
+   "incomeEvidence": "Self-reported projected 2026 revenue ~$110,000, sponsorship + community ~32.5%, community MRR ~$1,300; revenue not profit, unverified",
+   "cost": "Original did not disclose; website/email/podcast/community tools first year ~several thousand dollars",
+   "timeCost": "Content/community ~2 days/week, total hours 3.5-4 days/week",
+   "risks": "Relies on personal brand/network, hard to replicate; small community scale; content requires long-term accumulation",
+   "firstStep": "Map existing audience personas, test one vertical paid community topic",
+   "matchScore": 55,
+   "matchReason": "Has content site community assets, but large gaps in B2B consulting network and podcast capability",
+   "categoryId": 16,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Clownfish",
+    "grade": "C",
+    "url": "https://clownfish101.com/en/chart/articles/kaletka-fewer-days-same-revenue"
+   }
+  },
+  {
+   "id": 361,
+   "boardId": 385,
+   "title": "Kupkaike: AI product-selection tool scans mainstream platforms to generate digital product bundles",
+   "what": "Scans Etsy, Gumroad, Shopify, and KDP to find digital product gaps and generates bundles including guides, workbooks, covers, and sales copy",
+   "moneyLogic": "Digital product creators pay subscriptions or buy product-selection reports and ready-made bundles, solving the hard-to-find-niche and slow-bundle-creation problems",
+   "incomeEvidence": "Indie Hackers Stripe verified: cumulative $1,468 from March-September 2026; only $45 in the last 30 days as of 2026-10-30, clear decline",
+   "cost": "Original undisclosed; self-built with AI coding tools ~$20-200/month tool fees plus domain hosting",
+   "timeCost": "MVP development 2-3 weeks, ~10-15 hours/week maintenance after launch",
+   "risks": "Revenue decline; high platform data compliance risk; no moat, replaceable by native LLM tools; fully auto-generated homogenization risks platform penalties",
+   "firstStep": "Today write a minimal prototype scraping Etsy niche category Top 100, output CSV to validate feasibility",
+   "matchScore": 55,
+   "matchReason": "Aligns with AI pipeline and digital product radar, but revenue decline and compliance risk drag down score",
+   "categoryId": 2,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "OPC Report",
+    "grade": "A",
+    "url": "https://opcreport.cn/opc-report-2026-12-18-1605/"
+   }
+  },
+  {
+   "id": 362,
+   "boardId": 394,
+   "title": "Home Cordless Lamp Shopify Store Listing #99084",
+   "what": "Acquire home cordless lamp Shopify store, take over short video traffic, email marketing, and 3PL supply chain",
+   "moneyLogic": "Western consumers pay for design and cordless convenience; short video plus email repeat purchases acquire customers",
+   "incomeEvidence": "Listing shows annual revenue $364560, annual net profit $53332, 15% margin, 1.8x asking price, platform verified",
+   "cost": "Asking price $95997, inventory typically not included, separate inventory capital needed",
+   "timeCost": "Seller claims ~20 hours/week on content, ads, email",
+   "risks": "Single short video traffic source; thin margins; inventory capital tied up; uncertain content production after takeover",
+   "firstStep": "Today review full listing financials and traffic breakdown and request last 90 days ad backend",
+   "matchScore": 45,
+   "matchReason": "Limited cross-border e-commerce experience, thin margins and single traffic source dependency",
+   "categoryId": 18,
+   "issueDate": "2027-01-01",
+   "featured": false,
+   "source": {
+    "name": "Empire Flippers",
+    "grade": "A",
+    "url": "https://empireflippers.com/listing/99084/"
    }
   }
  ],
@@ -8834,6 +9149,30 @@
    "source": {
     "name": "Tencent Cloud Developer Community",
     "url": "https://developer.cloud.tencent.com.cn/article/2822404"
+   }
+  },
+  {
+   "id": 71,
+   "boardId": 90,
+   "title": "Xiaohongshu Test Product Homogenized Reposting and Off-Platform Traffic Diversion",
+   "reason": "Directly copying titles and images triggers duplicate detection and throttling; DM traffic diversion violates rules; temporary fulfillment links expire; must rewrite originally and close sales on-platform bound to own domain.",
+   "categoryId": 3,
+   "issueDate": "2027-01-01",
+   "source": {
+    "name": "ZetaKnow relay of X post",
+    "url": "https://zetaknow.com/post/x-2137707637596946741"
+   }
+  },
+  {
+   "id": 72,
+   "boardId": 89,
+   "title": "Buying paid traffic before funnel is validated",
+   "reason": "Pitfall avoidance: $1,093 in ads yielded 63 free trial sessions with 0 sales; don't buy traffic before free-channel paid conversion is validated",
+   "categoryId": 15,
+   "issueDate": "2027-01-01",
+   "source": {
+    "name": "Side Hustle Daily fuyeribao",
+    "url": "https://fuyeribao.com/zh/daily/2026-12-30.html"
    }
   }
  ]
